@@ -1,6 +1,6 @@
 # Release Notes
 
-This patch release completes the back-end work of access control implementation so that APIs cannot be accessed without proper authorization. It also resolves a number of bugs.
+This patch release completes the back-end work of access control implementation so that APIs cannot be accessed without proper authorization. It also resolves several bugs, particularly the Reset Password link, and adds the ability to customize default roles via CSV.
 
 Code commits for this patch release impact multiple AudiovisulaMetadataPlatform repositories, and are bundled together into a series of 1.0.1 packages. Installation instructions are available in the amp_bootstrap repository.
 
@@ -43,7 +43,6 @@ Code commits for this patch release impact multiple AudiovisulaMetadataPlatform 
 | add AC to BagController                                                                               | AMP-2883  |
 | Transcript HMGM is including   port number in proxied install                                         | AMP-2864  |
 | Edit workflows buttons no   longer appear for admin                                                   | AMP-2855  |
-| Galaxy loses track of jobs   that are running when it is restarted                                    | AMP-2854  |
 | Account approval generates the   wrong URL when proxied                                               | AMP-2852  |
 | Getting 400 error when   creating an new item right after creating its parent collection              | AMP-2848  |
 | Unit Viewer can create/edit   items if previously navigated to a Unit with higher level permissions   | AMP-2847  |
@@ -54,6 +53,4 @@ Code commits for this patch release impact multiple AudiovisulaMetadataPlatform 
 | Disable marked endpoints that   are not used                                                          | AMP-2718  |
 | Create Whisper and partial   workflow documentation on wiki                                           | AMP-2671  |
 | API /account/validate is not   doing anything                                                         | AMP-2651  |
-| General pages - permissions                                                                           | AMP-2523  |
-| Investigate and impl entry   point for permission checking logic for repositories                     | AMP-2366  |
 | Reset Password is failing                                                                             | AMP-2226  |
