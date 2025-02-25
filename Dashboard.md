@@ -39,7 +39,7 @@ or descending order. Users are additionally able to export the data
 displayed on the Dashboard as a CSV file for easier analysis in software
 outside of AMP.
 
-[![](attachments/683706307/730595437.png)]
+![](attachments/683706307/730595437.png)
 
 ## Dashboard Columns & Customization {#Dashboard-DashboardColumns&Customization}
 
