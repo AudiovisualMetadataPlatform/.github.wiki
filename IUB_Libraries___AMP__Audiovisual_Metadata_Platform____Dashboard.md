@@ -1,26 +1,15 @@
-:::::::::::::::: {#page}
-:::::::::::: {#main .aui-page-panel}
-:::: {#main-header}
-::: {#breadcrumb-section}
+
 1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
 2.  [AMP: Audiovisual Metadata Platform](683706341.html)
 3.  [Documentation](Documentation_683706281.html)
 4.  [AMP User Guide & Glossary](683706318.html)
 5.  [AMP User Guide](AMP-User-Guide_683706353.html)
-:::
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Dashboard ]{#title-text} {#title-heading .pagetitle}
-::::
 
-::::::::: {#content .view}
-::: page-metadata
-Created by [ user-4968d]{.author}, last modified on Jan 23, 2023
-:::
+# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Dashboard ]
 
-:::: {#main-content .wiki-content .group}
 Page Sections:
 
-::: {.toc-macro .rbtoc1740497960116}
 -   [What is the Dashboard?](#Dashboard-WhatistheDashboard?)
 -   [Dashboard Columns &
     Customization](#Dashboard-DashboardColumns&Customization)
@@ -36,9 +25,9 @@ Page Sections:
     -   [Scenario #3: User wants to see a contact sheet for a couple of
         items that were submitted in a certain time/date
         template.](#Dashboard-Scenario#3:Userwantstoseeacontactsheetforacoupleofitemsthatweresubmittedinacertaintime/datetemplate.)
-:::
 
-## What is the Dashboard? {#Dashboard-WhatistheDashboard?}
+
+## What is the Dashboard?<a id='Dashboard-WhatistheDashboard?'></a>
 
 The Dashboard allows users to track the progress of files submitted to a
 workflow as well as to view the output results of the submissions once
@@ -50,16 +39,7 @@ or descending order. Users are additionally able to export the data
 displayed on the Dashboard as a CSV file for easier analysis in software
 outside of AMP.
 
-[![](attachments/683706307/730595437.png){.confluence-embedded-image
-draggable="false" width="1519"
-image-src="attachments/683706307/730595437.png"
-unresolved-comment-count="0" linked-resource-id="730595437"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="DashboardAMP.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
+[![](attachments/683706307/730595437.png)]{.confluence-embedded-file-wrapper
 .confluence-embedded-manual-size}
 
 ## Dashboard Columns & Customization {#Dashboard-DashboardColumns&Customization}
@@ -337,7 +317,7 @@ draggable="false" image-src="attachments/683706307/720929047.png"
 unresolved-comment-count="0" linked-resource-id="720929047"
 linked-resource-version="1" linked-resource-type="attachment"
 linked-resource-default-alias="Collections_popup.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
+base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
 linked-resource-content-type="image/png"
 linked-resource-container-id="683706307"
 linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
@@ -352,7 +332,7 @@ draggable="false" image-src="attachments/683706307/720929046.png"
 unresolved-comment-count="0" linked-resource-id="720929046"
 linked-resource-version="1" linked-resource-type="attachment"
 linked-resource-default-alias="Workflow_filter.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
+base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
 linked-resource-content-type="image/png"
 linked-resource-container-id="683706307"
 linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
