@@ -63,32 +63,12 @@ The user can customize which attributes are shown or hidden in the
 dashboard via the \"Show/Hide Columns\" dropdown. This dropdown can be
 found to the right of the filter buttons.
 
-[![](attachments/683706307/730595438.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="48"
-image-src="attachments/683706307/730595438.png"
-unresolved-comment-count="0" linked-resource-id="730595438"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Show_Hide_Button.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/730595438.png)
 
 Once clicked, \"Show/Hide Columns\" will display a dropdown with each
 column name listed next to a checkbox. 
 
-[![](attachments/683706307/730595439.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="250"
-image-src="attachments/683706307/730595439.png"
-unresolved-comment-count="0" linked-resource-id="730595439"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Show_Hide_Options.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/730595439.png)
 
 To change the status of a column, click the box next to the column name.
 The box will have a blue checkmark next to the columns that are shown
@@ -98,17 +78,7 @@ Once the box is clicked the column should immediately change.
 
 ## Filters {#Dashboard-Filters}
 
-[![](attachments/683706307/730595440.png){.confluence-embedded-image
-draggable="false" height="94"
-image-src="attachments/683706307/730595440.png"
-unresolved-comment-count="0" linked-resource-id="730595440"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="AMPFilters.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}\
+![](attachments/683706307/730595440.png)]\
 
 The filter buttons indicate which attributes you are able to filter by.\
 
@@ -119,17 +89,7 @@ filter the dashboard results.
 
 In the image below, the user is attempting to filter by collections.
 
-[![](attachments/683706307/717390866.png){.confluence-embedded-image
-draggable="false" width="1315"
-image-src="attachments/683706307/717390866.png"
-unresolved-comment-count="0" linked-resource-id="717390866"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="AMP_Dashboard_FilterPopup.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/717390866.png)
 
 In this window you can choose to either type in the collection name or
 select a collection from the provided list. Once you have clicked the
@@ -139,15 +99,7 @@ the filter to the Dashboard.
 When changes are applied, you will see a box next to the label
 \"Currently Filtered By\" displaying your active filters.
 
-*[![](attachments/683706307/717390867.png){.confluence-embedded-image
-draggable="false" image-src="attachments/683706307/717390867.png"
-unresolved-comment-count="0" linked-resource-id="717390867"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="AMP_Dashboard_CurrentFilter.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}*
+*[![](attachments/683706307/717390867.png)]*
 
 More filters may be applied through the same process listed above. To
 remove a filter click the \"x\" in the top left corner of the labeled
@@ -166,62 +118,22 @@ deactivated submissions will not be available in the dashboard.
 
 For easy readability, the workflow statuses are color-coded as follows:
 
-[![](attachments/683706307/704545186.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="42"
-image-src="attachments/683706307/704545186.png"
-unresolved-comment-count="0" linked-resource-id="704545186"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="complete.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size} 
+![](attachments/683706307/704545186.png)] 
 
 **Complete** - The output file has successfully been generated by AMP.
 
-[![](attachments/683706307/704545187.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" width="140"
-image-src="attachments/683706307/704545187.png"
-unresolved-comment-count="0" linked-resource-id="704545187"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Scheduled.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/704545187.png)
 
 **Schedule** - The workflow step that will generate this output file is
 scheduled in the workflow queue.
 
-[![](attachments/683706307/704545188.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="39"
-image-src="attachments/683706307/704545188.png"
-unresolved-comment-count="0" linked-resource-id="704545188"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="PAused.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/704545188.png)
 
 **Paused** - The workflow step that will generate this output file has
 been temporarily paused, most likely because of an error on a prior
 step. 
 
-[![](attachments/683706307/704545189.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="40"
-image-src="attachments/683706307/704545189.png"
-unresolved-comment-count="0" linked-resource-id="704545189"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="error.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/704545189.png)
 
 **Error** - There was an issue while processing the file.
 
@@ -240,34 +152,14 @@ figure out precisely what went wrong.
 
 \
 
-[![](attachments/683706307/720929064.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="38"
-image-src="attachments/683706307/720929064.png"
-unresolved-comment-count="0" linked-resource-id="720929064"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="ShowRelevantToggle.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929064.png)
 
 Use this toggle to reduce the number of results/outputs displayed in the
 Dashboard by hiding "irrelevant" entries. AMP considers irrelevant any
 Workflow output that the user unchecked when creating the workflow. See
 this example:
 
-[![](attachments/683706307/720929065.png){.confluence-embedded-image
-draggable="false" height="250"
-image-src="attachments/683706307/720929065.png"
-unresolved-comment-count="0" linked-resource-id="720929065"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="OutputToggle.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929065.png)
 
 The general rule is that AMP does not display in the Dashboard the
 unchecked outputs when the toggle is set to *Show Relevant Results
@@ -295,77 +187,31 @@ collection manager uses the Dashboard feature provided by AMP. 
 To find the transcription, the collection manager filters by collection
 using the filter options at the top of the page.
 
-[![](attachments/683706307/720929045.png){.confluence-embedded-image
-draggable="false" height="156"
-image-src="attachments/683706307/720929045.png"
-unresolved-comment-count="0" linked-resource-id="720929045"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Dashboard_Filters.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929045.png)
 
 The \"collection\" filter will have a pop up search window where the
 collection manager will select the collection they wish to use to narrow
 down the search.
 
-[![](attachments/683706307/720929047.png){.confluence-embedded-image
-draggable="false" image-src="attachments/683706307/720929047.png"
-unresolved-comment-count="0" linked-resource-id="720929047"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Collections_popup.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
+![](attachments/683706307/720929047.png)
 
 The collection manager wants to narrow down their search based on
 workflow so they utilize the filter labeled \"workflow\". Once clicked a
 search window will appear and the collection manager will select
 \"Speech Segmentation and NER.\"
 
-[![](attachments/683706307/720929046.png){.confluence-embedded-image
-draggable="false" image-src="attachments/683706307/720929046.png"
-unresolved-comment-count="0" linked-resource-id="720929046"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Workflow_filter.png"
-base-url="https://github.com/AudiovisualMetadataPlatform/.github/wiki"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
+![](attachments/683706307/720929046.png)
 
 The active filters will appear at the top of the Dashboard screen when
 in use.
 
-[![](attachments/683706307/720929048.png){.confluence-embedded-image
-draggable="false" height="201"
-image-src="attachments/683706307/720929048.png"
-unresolved-comment-count="0" linked-resource-id="720929048"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="DashActiveFilters.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929048.png)
 
 Once they have narrowed down their search, the collection manager clicks
 the link listed under the "Output" column. The file will then be
 downloaded and viewable by the collection manager.
 
-[![](attachments/683706307/720929049.png){.confluence-embedded-image
-draggable="false" height="193"
-image-src="attachments/683706307/720929049.png"
-unresolved-comment-count="0" linked-resource-id="720929049"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Output_Column.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929049.png)
 
 \
 
@@ -375,31 +221,13 @@ A collection manager wants to view the output of their facial
 recognition workflow using the AMP Dashboard. To narrow their search,
 the collection manager uses the Workflow filter.
 
-[![](attachments/683706307/720929045.png){.confluence-embedded-image
-draggable="false" height="156"
-image-src="attachments/683706307/720929045.png"
-unresolved-comment-count="0" linked-resource-id="720929045"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Dashboard_Filters.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929045.png)
 
 Within the workflow's filter search, the collection manager types
 "facial recognition" into the search bar and checks the box next to the
 option that comes up.
 
-[![](attachments/683706307/720929050.png){.confluence-embedded-image
-draggable="false" image-src="attachments/683706307/720929050.png"
-unresolved-comment-count="0" linked-resource-id="720929050"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Wrkflow_FacialRecognition.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
+![](attachments/683706307/720929050.png)
 
 Once checked all files that were under the facial recognition workflow
 will appear. The collection manager can then click on the output link
@@ -407,17 +235,7 @@ associated with their file.
 
 \
 
-[![](attachments/683706307/720929051.png){.confluence-embedded-image
-draggable="false" height="250"
-image-src="attachments/683706307/720929051.png"
-unresolved-comment-count="0" linked-resource-id="720929051"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Output_FR.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929051.png)
 
 ### **Scenario #3**: **User wants to see a contact sheet for a couple of items that were submitted in a certain time/date template.** {#Dashboard-Scenario#3:Userwantstoseeacontactsheetforacoupleofitemsthatweresubmittedinacertaintime/datetemplate.}
 
@@ -427,74 +245,31 @@ filters at the top of the dashboard labeled \"Date Range\". Once
 clicked, a box will appear providing a space for the user to enter the
 date range they are looking for. 
 
-[![](attachments/683706307/720929053.png){.confluence-embedded-image
-draggable="false" height="250"
-image-src="attachments/683706307/720929053.png"
-unresolved-comment-count="0" linked-resource-id="720929053"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="DateRange_Filter.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929053.png)
 
 Once submitted, the Dashboard will show all workflow results under this
 date range.
 
-[![](attachments/683706307/720929054.png){.confluence-embedded-image
-draggable="false" image-src="attachments/683706307/720929054.png"
-unresolved-comment-count="0" linked-resource-id="720929054"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="Files in Date Range.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper}
+![](attachments/683706307/720929054.png)
 
 To sort the files from ascending date
 
-[![](attachments/683706307/720929056.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="48"
-image-src="attachments/683706307/720929056.png"
-unresolved-comment-count="0" linked-resource-id="720929056"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="AscendingDate.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929056.png)
 
 \
 
 to descending date
 
-[![](attachments/683706307/720929057.png){.confluence-embedded-image
-.confluence-thumbnail draggable="false" height="48"
-image-src="attachments/683706307/720929057.png"
-unresolved-comment-count="0" linked-resource-id="720929057"
-linked-resource-version="1" linked-resource-type="attachment"
-linked-resource-default-alias="DecendingDate.png"
-base-url="https://uisapp2.iu.edu/confluence-prd"
-linked-resource-content-type="image/png"
-linked-resource-container-id="683706307"
-linked-resource-container-version="16"}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706307/720929057.png)
 
 the user will click the \"Date\" column title.
 
 \
 
 \
-::::
 
-::::: {.pageSection .group}
-::: pageSectionHeader
 ## Attachments: {#attachments .pageSectionTitle}
-:::
 
-::: {.greybox align="left"}
 ![](images/icons/bullet_blue.gif){height="8" width="8"}
 [amp_dashboard.png](attachments/683706307/683707192.png) (image/png)\
 ![](images/icons/bullet_blue.gif){height="8" width="8"} [AMP Dashboard
@@ -567,18 +342,7 @@ Range.png](attachments/683706307/720929054.png) (image/png)\
 (image/png)\
 ![](images/icons/bullet_blue.gif){height="8" width="8"}
 [AMPFilters.png](attachments/683706307/730595440.png) (image/png)\
-:::
-:::::
-:::::::::
-::::::::::::
 
-::::: {#footer role="contentinfo"}
-:::: {.section .footer-body}
 Document generated by Confluence on Feb 25, 2025 10:39
 
-::: {#footer-logo}
 [Atlassian](https://www.atlassian.com/)
-:::
-::::
-:::::
-::::::::::::::::
