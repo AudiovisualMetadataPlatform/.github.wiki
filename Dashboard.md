@@ -1,9 +1,9 @@
 
 1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
 2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation.md)
-4.  [AMP User Guide & Glossary](683706318.html)
-5.  [AMP User Guide](AMP_User_Guide.md)
+3.  [Documentation](Documentation)
+4.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
+5.  [AMP User Guide](AMP_User_Guide)
 
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Dashboard ]
