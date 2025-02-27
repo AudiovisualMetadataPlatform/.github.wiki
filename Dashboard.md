@@ -174,7 +174,7 @@ MGMs and audio extraction that are *Scheduled*.
 Here are three example scenarios to demonstrate a few ways to use the
 Dashboard\'s features in AMP.
 
-### **Scenario #1**: **A collection manager wishes to view one of the transcriptions their students had previously corrected. ** <a id='Dashboard-Scenario#1:Acollectionmanagerwishestoviewoneofthetranscriptionstheirstudentshadpreviouslycorrected.'></a>
+### Scenario #1: A collection manager wishes to view one of the transcriptions their students had previously corrected.<a id='Dashboard-Scenario#1:Acollectionmanagerwishestoviewoneofthetranscriptionstheirstudentshadpreviouslycorrected.'></a>
 
 A collection manager at a large university uses the AMP tool to generate
 transcriptions for the university collections' audiovisual materials.
@@ -212,7 +212,7 @@ downloaded and viewable by the collection manager.
 ![](attachments/683706307/720929049.png)
 
 
-### **Scenario #2**: **The Collection manager wants to view facial recognition.** <a id='Dashboard-Scenario#2:TheCollectionmanagerwantstoviewfacialrecognition.'></a>
+### Scenario #2: The Collection manager wants to view facial recognition. <a id='Dashboard-Scenario#2:TheCollectionmanagerwantstoviewfacialrecognition.'></a>
 
 A collection manager wants to view the output of their facial
 recognition workflow using the AMP Dashboard. To narrow their search,
@@ -233,7 +233,7 @@ associated with their file.
 
 ![](attachments/683706307/720929051.png)
 
-### **Scenario #3**: **User wants to see a contact sheet for a couple of items that were submitted in a certain time/date template.** <a id='Dashboard-Scenario#3:Userwantstoseeacontactsheetforacoupleofitemsthatweresubmittedinacertaintime/datetemplate.'></a>
+### Scenario #3: User wants to see a contact sheet for a couple of items that were submitted in a certain time/date template. <a id='Dashboard-Scenario#3:Userwantstoseeacontactsheetforacoupleofitemsthatweresubmittedinacertaintime/datetemplate.'></a>
 
 From the Dashboard the user would like to filter by date and time to
 find his submitted items. To accomplish this, the user utilizes the
@@ -263,77 +263,77 @@ the user will click the \"Date\" column title.
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [amp_dashboard.png](attachments/683706307/683707192.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"} [AMP Dashboard
+![](images/icons/bullet_blue.gif) [AMP Dashboard
 Base.png](attachments/683706307/704545184.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"} [AMP
+![](images/icons/bullet_blue.gif) [AMP
 Sorting.png](attachments/683706307/704545185.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [complete.png](attachments/683706307/704545186.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Scheduled.png](attachments/683706307/704545187.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [PAused.png](attachments/683706307/704545188.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [error.png](attachments/683706307/704545189.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMP_Dashboard_Update.png](attachments/683706307/717390862.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMP_Dashboard_ShowhideButton.png](attachments/683706307/717390863.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMP_Dashboard_ShowHide.png](attachments/683706307/717390864.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [image2022-9-8_15-35-50.png](attachments/683706307/717390865.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMP_Dashboard_FilterPopup.png](attachments/683706307/717390866.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMP_Dashboard_CurrentFilter.png](attachments/683706307/717390867.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Dashboard_Filters.png](attachments/683706307/720929045.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Workflow_filter.png](attachments/683706307/720929046.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Collections_popup.png](attachments/683706307/720929047.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [DashActiveFilters.png](attachments/683706307/720929048.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Output_Column.png](attachments/683706307/720929049.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Wrkflow_FacialRecognition.png](attachments/683706307/720929050.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Output_FR.png](attachments/683706307/720929051.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [DateRange_Filter.png](attachments/683706307/720929053.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"} [Files in Date
+![](images/icons/bullet_blue.gif) [Files in Date
 Range.png](attachments/683706307/720929054.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AscendingDate.png](attachments/683706307/720929056.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [DecendingDate.png](attachments/683706307/720929057.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [ShowRelevantToggle.png](attachments/683706307/720929064.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [OutputToggle.png](attachments/683706307/720929065.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [DashboardAMP.png](attachments/683706307/730595437.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Show_Hide_Button.png](attachments/683706307/730595438.png) (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [Show_Hide_Options.png](attachments/683706307/730595439.png)
 (image/png)\
-![](images/icons/bullet_blue.gif){height="8" width="8"}
+![](images/icons/bullet_blue.gif)
 [AMPFilters.png](attachments/683706307/730595440.png) (image/png)\
 
 Document generated by Confluence on Feb 25, 2025 10:39
