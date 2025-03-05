@@ -5,7 +5,7 @@
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : For System Administrators ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
--   [Access Control](Access-Control_768835896.html)
+-   [Access Control](Access-Control)
 -   [Known Issues](Known-Issues_770048326.html)
 -   [Search](Search_850460798.html)
 -   [Set up a Task Manager for Human
