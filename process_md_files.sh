@@ -15,6 +15,8 @@ for filename in ./*.md; do
     perl -0777 -i.bak -pe 's/{\.confluence-embedded-image[^}]*}//gs' "$filename"
     # Remove all blocks that begin with {. and end with }
     perl -0777 -i.bak -pe 's/{\..*?}//gs' "$filename"
+    # Remove other non-useful content blocks such as {style=...}, {height=...}, and {linked-resource-id=...}
+    perl -0777 -i.bak -pe 's/{(style|height|linked-resource-id).*?}//gs' "$filename"
     # strip the final ] character after image (when preceded by ) character ) at end of lina
     sed -i.bak 's/)\]$/)/' "$filename"
     # Strip atlassian URL

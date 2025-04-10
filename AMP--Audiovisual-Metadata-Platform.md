@@ -45,21 +45,9 @@ the project, how to install the application, and a recorded demo.
 -   [AMPPD Final Project
     Report](https://hdl.handle.net/2022/26989), December 2021
 -   [AMP (Phase 3) Mellon Grant Proposal
-    Narrative](attachments/683706341/683707029.pdf){linked-resource-id="683707029"
-    linked-resource-version="2" linked-resource-type="attachment"
-    linked-resource-default-alias="AMP Phase 3 Mellon Grant Proposal Narrative.pdf"
-    nice-type="PDF Document"
-    linked-resource-content-type="application/pdf"
-    linked-resource-container-id="683706341"
-    linked-resource-container-version="51"} (2021-2022)
+    Narrative](attachments/683706341/683707029.pdf) (2021-2022)
 -   [AMPPD (Phase 2) Mellon Grant Proposal
-    Narrative](attachments/683706341/683706865.pdf){linked-resource-id="683706865"
-    linked-resource-version="1" linked-resource-type="attachment"
-    linked-resource-default-alias="AMPPD proposal narrative public version.pdf"
-    nice-type="PDF Document"
-    linked-resource-content-type="application/pdf"
-    linked-resource-container-id="683706341"
-    linked-resource-container-version="51"} (2018-2021)
+    Narrative](attachments/683706341/683706865.pdf) (2018-2021)
 -   [Audiovisual Metadata Platform (AMP) Planning Project: Progress
     Report and Next
     Steps](http://hdl.handle.net/2022/21982). 2018. [Dunn, Jon
