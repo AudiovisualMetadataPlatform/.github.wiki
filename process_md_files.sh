@@ -13,6 +13,8 @@ for filename in ./*.md; do
     sed -i.bak 's/^\[\(!.*\)/\1/' "$filename"
     # remove the {.cofluence-embedded-image ... } block from after image link across multiple lines
     perl -0777 -i.bak -pe 's/{\.confluence-embedded-image[^}]*}//gs' "$filename"
+    # Remove all blocks that begin with {. and end with }
+    perl -0777 -i.bak -pe 's/{\..*?}//gs' "$filename"
     # strip the final ] character after image (when preceded by ) character ) at end of lina
     sed -i.bak 's/)\]$/)/' "$filename"
     # Strip atlassian URL
@@ -23,8 +25,8 @@ for filename in ./*.md; do
     sed -i.bak 's/{height="8" width="8"}//g' "$filename"
 
     ## TODO recreate the perl command to strip the other {} content block I forgot to add here
-    ## TODO figure out syntax error
-
+    ## TODO lots of links to other wiki pages are broken, making it hard to navigate from top level pages ex: For System Administrators, to children pages
+    ## Need to clean up things that look like (Known-Issues_770048326.html) to look like (Known-Issues)
 
     # To make header navigation work, need to fix all the nav links
     sed -i.bak 's/Documentation_683706281\.html/Documentation/g' "$filename"
