@@ -23,12 +23,10 @@ for filename in ./*.md; do
     sed -i.bak 's|(https://www\.atlassian\.com/)||g' "$filename"
     # covert {# ... } to anchor tags that Github actually understands
     sed -i.bak 's/{#\([^}]*\)}/<a id='\''\1'\''><\/a>/g' "$filename"
-    # strip styling around list of attachments that is not rendered
-    sed -i.bak 's/{height="8" width="8"}//g' "$filename"
-
-    ## TODO recreate the perl command to strip the other {} content block I forgot to add here
+    
     ## TODO lots of links to other wiki pages are broken, making it hard to navigate from top level pages ex: For System Administrators, to children pages
     ## Need to clean up things that look like (Known-Issues_770048326.html) to look like (Known-Issues)
+    ## TO DO links to attachments are not working
 
     # To make header navigation work, need to fix all the nav links
     sed -i.bak 's/Documentation_683706281\.html/Documentation/g' "$filename"
