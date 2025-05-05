@@ -26,7 +26,8 @@ for filename in ./*.md; do
     
     ## TODO lots of links to other wiki pages are broken, making it hard to navigate from top level pages ex: For System Administrators, to children pages
     ## Need to clean up things that look like (Known-Issues_770048326.html) to look like (Known-Issues)
-    ## TO DO links to attachments are not working
+    ## This looks for any pattern _*.html and removes everything starting at the underscore. Md page names contain only dashes, not underscores
+    sed -i.bak 's/\(.*\)_.*\.html/\1/' "$filename"
 
     # To make header navigation work, need to fix all the nav links
     sed -i.bak 's/Documentation_683706281\.html/Documentation/g' "$filename"

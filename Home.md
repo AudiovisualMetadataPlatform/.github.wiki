@@ -2,8 +2,6 @@
 
 # ![Home Page](images/icons/contenttypes/home_page_16.png) [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP: Audiovisual Metadata Platform ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 07, 2023
-
 ![](attachments/683706341/683706849.jpg)]
 
 AMP, or Audiovisual Metadata Platform, is an open source software
@@ -37,7 +35,7 @@ Initiative](https://mdpi.iu.edu/)[ (MDPI).]
 ## Getting Started with AMP <a id='AMP:AudiovisualMetadataPlatform-GettingStartedwithAMP'></a>
 
 Considering trying AMP out? Our [Getting Started
-page](Getting-Started-with-AMP_768836498.html) provides an overview of
+page](Getting-Started-with-AMP) provides an overview of
 the project, how to install the application, and a recorded demo.
 
 ## Project Background Information <a id='AMP:AudiovisualMetadataPlatform-ProjectBackgroundInformation'></a>
