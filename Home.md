@@ -68,8 +68,6 @@ the project, how to install the application, and a recorded demo.
 -   [WGBH American Archive of Public Broadcasting Mellon
     Grant](https://www.wgbh.org/foundation/press/wgbh-awarded-750-000-grant-by-the-andrew-w-mellon-foundation-to-support-the-american-archive-of-public-broadcasting)
 
-\
-
 ## Technical Information <a id='AMP:AudiovisualMetadataPlatform-TechnicalInformation'></a>
 
 -   [GitHub
@@ -77,14 +75,13 @@ the project, how to install the application, and a recorded demo.
 
 -   [Metadata Generation Mechanisms](MGMs-Metadata-Generation-Mechanisms)
 
--   [Documentation](Documentation)*\
-    *
+-   [Documentation](Documentation)
 
 ## Partners and Funders <a id='AMP:AudiovisualMetadataPlatform-PartnersandFunders'></a>
 
-![](attachments/683706341/696451230.png)]
+![](attachments/683706341/696451230.png)
 
-![](attachments/683706341/683706859.jpg)][![](attachments/683706341/683706855.jpg)][![](attachments/683706341/683706867.png)][![](attachments/683706341/683706861.jpg)]
+![](attachments/683706341/683706859.jpg)![](attachments/683706341/683706855.jpg)![](attachments/683706341/683706867.png)![](attachments/683706341/683706861.jpg)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
