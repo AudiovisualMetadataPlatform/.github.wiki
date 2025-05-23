@@ -13,7 +13,6 @@
 ## Available Pages: <a id='available-pages .pageSectionTitle'></a>
 
 -   [AMP: Audiovisual Metadata Platform](Home)
-    ![](images/icons/contenttypes/home_page_16.png)
     -   [Our Team](Our-Team)
 
     <!-- -->

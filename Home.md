@@ -1,6 +1,6 @@
 1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
 
-# ![Home Page](images/icons/contenttypes/home_page_16.png) [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP: Audiovisual Metadata Platform ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP: Audiovisual Metadata Platform ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 ![](attachments/683706341/683706849.jpg)]
 
