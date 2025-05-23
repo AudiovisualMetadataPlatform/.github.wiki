@@ -8,11 +8,6 @@
             -   [Demos and Meeting
                 Recordings](Demos-and-Meeting-Recordings)
 
-            <!-- -->
-
-            -   [Sprint documents](Sprint-documents)
-
-
         -   [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
             -   [AMP User Guide](AMP-User-Guide)
                 -   [Introduction](Introduction)
