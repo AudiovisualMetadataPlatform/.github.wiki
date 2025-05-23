@@ -1,15 +1,3 @@
-# [Space Details:]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
-
-  ------------- -----------------------------------------------------
-  Key           AMP
-  Name          IUB Libraries - AMP (Audiovisual Metadata Platform)
-  Description   
-  Created by    jsissom (Jan 24, 2019)
-  ------------- -----------------------------------------------------
-
-\
-\
-
 ## Available Pages: <a id='available-pages .pageSectionTitle'></a>
 
 -   [AMP: Audiovisual Metadata Platform](Home)
