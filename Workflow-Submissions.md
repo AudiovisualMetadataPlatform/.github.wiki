@@ -6,9 +6,9 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow Submissions ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 05, 2023
+Emily] on Sep 05, 2023
 
-[ ]{.confluence-embedded-file-wrapper .confluence-embedded-manual-size}
+[ ]
 
 Once files have been ingested, they can be submitted to a workflow. If
 you have selected an intermediary workflow, *Intermediary Files* will be
@@ -23,9 +23,7 @@ convenience, each *Item* has an \"add all files\" button that adds every
 box. Once files have been selected, they can either be submitted
 directly to a workflow or saved as a bundle.
 
-[[![](attachments/683706295/683706986.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+[[![](attachments/683706295/683706986.png)]]
 
 \
 
@@ -48,8 +46,7 @@ When using an intermediary file, only intermediary files from a single
 content file can be submitted to the workflow at a time. A user cannot
 run an intermediary workflow on multiple content files at the same time.
 
-![](attachments/683706295/755695825.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706295/755695825.png)]
 
 \
 
@@ -67,13 +64,9 @@ submit files to workflows in all units in the bundle. 
 
 \
 
-[[![](attachments/683706295/683706980.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+[[![](attachments/683706295/683706980.png)]]
 
-[[![](attachments/683706295/683707193.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+[[![](attachments/683706295/683707193.png)]]
 
 \
 
@@ -91,14 +84,12 @@ collection name, item name, file ID, filename, and file label.
 
 \
 
-[[![](attachments/683706295/683707194.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+[[![](attachments/683706295/683707194.png)]]
 
 \
 
 Please see [Supplemental Files in
-Workflows](Supplemental-Files-in-Workflows_698746670.html) for
+Workflows](Supplemental-Files-in-Workflows) for
 information on workflows that require supplemental files as input along
 with the media file.
 

@@ -18,8 +18,7 @@ that collection-named sub-directory, which must be done before the batch
 ingest is uploaded through an SFTP client. Instructions for [how to
 properly transfer files with an SFTP client such as Cyberduck can be
 found
-here](https://wiki.dlib.indiana.edu/display/AMP/Transferring+files+to+the+AMP+Dropbox){.external-link
-rel="nofollow"}. A user can combine in a single batch manifest items for
+here](https://wiki.dlib.indiana.edu/display/AMP/Transferring+files+to+the+AMP+Dropbox). A user can combine in a single batch manifest items for
 different collections, and all the media files need to exist in the
 sub-directory that corresponds to the collection it belongs. The batch
 ingest should not duplicate an item, nor primary nor supplementary files
@@ -38,8 +37,7 @@ Excel, Google Sheets, LibreOffice Calc, or other spreadsheet software.
 
 The following is a sample of a batch manifest:
 
-![](attachments/683706375/683707199.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706375/683707199.png)]
 
 #### Collection name <a id='BatchManifest-Collectionname'></a>
 
@@ -84,7 +82,7 @@ combination of Collection, Item/External ID, and Primary File Label.
 File names are unique within an item, but not across items (that is, two
 distinct items can have the same primary filename).
 
-[*Warning*]{.underline}: if a batch manifest includes 2 lines with the
+[*Warning*]: if a batch manifest includes 2 lines with the
 same value in the Primary file column for different items in the same
 collection, the validation step will let it pass, but the ingestion
 process will have a runtime error because in the dropbox there can only

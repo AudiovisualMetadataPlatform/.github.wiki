@@ -24,11 +24,9 @@
 -   Dependencies
     -   The source code, dependencies, and documentation for building
         and running Kaldi in a singularity container can be found
-        here: [https://github.com/AudiovisualMetadataPlatform/kaldi-pua-singularity](https://github.com/AudiovisualMetadataPlatform/kaldi-pua-singularity){.external-link
-        rel="nofollow"}.  To run in HPC, batch tools for transporting
+        here: [https://github.com/AudiovisualMetadataPlatform/kaldi-pua-singularity](https://github.com/AudiovisualMetadataPlatform/kaldi-pua-singularity).  To run in HPC, batch tools for transporting
         and running batch jobs can be found
-        here: [https://github.com/AudiovisualMetadataPlatform/hpc_batch](https://github.com/AudiovisualMetadataPlatform/hpc_batch){.external-link
-        rel="nofollow"}\
+        here: [https://github.com/AudiovisualMetadataPlatform/hpc_batch](https://github.com/AudiovisualMetadataPlatform/hpc_batch)\
         \
 -   Running the tool
     -   The tool can be invoked from Galaxy UI as other tools. User
@@ -50,7 +48,7 @@
 
 -   Output
     -   Json file conforming to schema located here [MGM -
-        Speech-to-text](MGM---Speech-to-text_683706415.html)
+        Speech-to-text](MGM---Speech-to-text)
 
 \
 

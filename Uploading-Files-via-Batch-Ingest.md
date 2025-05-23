@@ -6,13 +6,11 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Uploading Files via Batch Ingest ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Brandon]{.editor} on Oct 30, 2023
+Brandon] on Oct 30, 2023
 
 \
 
-[[![](attachments/683706308/683706988.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+[[![](attachments/683706308/683706988.png)]]
 
 The Batch Ingest feature is how files are uploaded to AMP. To use the
 Batch Ingest, you will need to create a batch manifest in CSV format,
@@ -84,7 +82,7 @@ combination of Collection, Item/External ID, and Content File Label.
 File names are unique within an item, but not necessarily across items
 (that is, two distinct items can have the same content filename).
 
-[*Warning*]{.underline}: if a batch manifest includes two lines with the
+[*Warning*]: if a batch manifest includes two lines with the
 same value in the Content File column for different items in the same
 collection, the validation step will let it pass, but the ingestion
 process will have a runtime error because in the dropbox there can only
@@ -103,9 +101,9 @@ associated with the same item within the same collection. 
 This field may be left blank. When provided, it will be displayed as the
 file description in AMP.
 
-## [Note: supplemental files currently cannot be uploaded via Batch Ingest because now the Suppl File Category is required and the batch ingest process cannot handle it.]{style="color: rgb(255,0,0);"} <a id='UploadingFilesviaBatchIngest-Note:supplementalfilescurrentlycannotbeuploadedviaBatchIngestbecausenowtheSupplFileCategoryisrequiredandthebatchingestprocesscannothandleit.'></a>
+## [Note: supplemental files currently cannot be uploaded via Batch Ingest because now the Suppl File Category is required and the batch ingest process cannot handle it.] <a id='UploadingFilesviaBatchIngest-Note:supplementalfilescurrentlycannotbeuploadedviaBatchIngestbecausenowtheSupplFileCategoryisrequiredandthebatchingestprocesscannothandleit.'></a>
 
-## [Use the User Interface to upload your supplemental files.]{style="color: rgb(255,0,0);"} <a id='UploadingFilesviaBatchIngest-UsetheUserInterfacetouploadyoursupplementalfiles.'></a>
+## [Use the User Interface to upload your supplemental files.] <a id='UploadingFilesviaBatchIngest-UsetheUserInterfacetouploadyoursupplementalfiles.'></a>
 
 ### Supplemental File fields <a id='UploadingFilesviaBatchIngest-SupplementalFilefields'></a>
 

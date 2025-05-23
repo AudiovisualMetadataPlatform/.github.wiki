@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Speech-to-Text ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 07, 2023
+Emily] on Sep 07, 2023
 
 
 -   [Inputs](#SpeechtoText-Inputs)
@@ -98,7 +98,7 @@ Parameters: 
 
 [*UPDATE: As of summer 2023, Kaldi is no longer included in the AMP
 application, as it did not provide good results and there were problems
-with the build.*]{style="color: rgb(255,0,0);"}
+with the build.*]
 
 Kaldi is an open-source application for transcription. The AMP
 implementation transcribes English language speech and produces results
@@ -119,7 +119,7 @@ Parameters: 
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"}
     for an explanation of what each output option means.
 -   If your audio includes long segments of silence and/or music, it may
@@ -151,8 +151,7 @@ their university's web accessibility requirements. They first send the
 videos through a speech-to-text workflow, then download the WebVTT files
 for upload into their video streaming service.
 
-![](attachments/711721398/711721640.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721398/711721640.png)]
 
 **Notes**
 
@@ -174,7 +173,7 @@ files through a speech-to-text \> NER workflow, then export the NER
 results in a CSV file which they open in Excel to find the names they
 are looking for. 
 
-![](attachments/711721398/768835826.png)]{.confluence-embedded-file-wrapper}
+![](attachments/711721398/768835826.png)]
 
 **Notes**
 
@@ -197,7 +196,7 @@ are looking for. 
 There is one test in the AMP MGM Evaluation module for evaluating the
 accuracy of speech-to-text MGMs. 
 
-### [**Word error rate** ]{style="color: rgb(33,37,41);"} <a id='SpeechtoText-Worderrorrate'></a>
+### [**Word error rate** ] <a id='SpeechtoText-Worderrorrate'></a>
 
 [*Word error rate* measures speech-to-text accuracy by aligning the
 generated transcript against a ground truth transcription and
@@ -210,13 +209,13 @@ Related to WER, *character error rate* (CER) is similar to WER, but
 based on characters. *Word information loss* (WIL) measures the
 proportion of word information lost in a transcription, and *word
 information processed* (WIP) measures the inverse of
-WIL.]{style="color: rgb(33,37,41);"}
+WIL.]
 
-**[Scores generated]{style="color: rgb(33,37,41);"}**
+**[Scores generated]**
 
 -   **Word error rate (WER):** The [proportion of transcription errors
     that the MGM makes relative to the number of words spoken
-    ]{style="color: rgb(51,51,51);"}
+    ]
 -   **Character error rate (CER):** Similar to WER, but calculated by
     characters. This can be a useful measure when spelling is not as
     important to quality for your use case, as homophone errors will
@@ -379,11 +378,10 @@ Qualitative measures
 
 ### Sample output <a id='SpeechtoText-Sampleoutput'></a>
 
-**Sample output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {      
     "media": {
             "filename": "myfile.wav",

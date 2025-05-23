@@ -29,11 +29,10 @@ Speech-to-Text \> Transcript Editor \> Forced Aligner
 
 ### JSON Schema <a id='MGMForcedAlignment-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
  
 }
@@ -41,11 +40,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMForcedAlignment-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
 
 }
@@ -58,8 +56,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## Gentle <a id='MGMForcedAlignment-Gentle'></a>
 
 **Official documentation:**
-[Gentle](https://github.com/lowerquality/gentle){.external-link
-rel="nofollow"} on Github
+[Gentle](https://github.com/lowerquality/gentle) on Github
 
 **Language:** REST API or Python on command line
 
@@ -82,7 +79,7 @@ Two options for installation:
 ### Parameters <a id='MGMForcedAlignment-Parameters'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 Audio (mp3, wav, possibly other formats) and transcript (plain text).
 
@@ -90,7 +87,7 @@ Audio (mp3, wav, possibly other formats) and transcript (plain text).
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 curl -F "audio=@audio.mp3" -F "transcript=@words.txt" "http://localhost:8765/transcriptions?async=false"# ORpython3 align.py audio.mp3 words.txt
 ```
 
@@ -98,7 +95,7 @@ curl -F "audio=@audio.mp3" -F "transcript=@words.txt" "http://localhost:8765/tra
 
 **Gentle Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {
 "transcript": "Now, let me looking at the Congress, uh, as one of the institutions in trouble, uh, to some degree, not the same degree as others, perhaps, but still part of the whole mail.",
 "words": [
@@ -170,14 +167,14 @@ curl -F "audio=@audio.mp3" -F "transcript=@words.txt" "http://localhost:8765/tra
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMForcedAlignment-ExampleOutput.1'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Evaluation summary <a id='MGMForcedAlignment-Evaluationsummary'></a>

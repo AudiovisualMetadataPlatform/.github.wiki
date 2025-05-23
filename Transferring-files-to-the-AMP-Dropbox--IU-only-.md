@@ -5,17 +5,15 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Transferring files to the AMP Dropbox (IU only) ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Lynema, Emily]{.editor} on Sep 05, 2023
+Lynema, Emily] on Sep 05, 2023
 
 Before a batch ingest can transfer the files to the database that the
 workflows pulls data from, all media files need to be uploaded to the
 AMP Dropbox. To do this one must have an SFTP client such as
-[Cyberduck](https://cyberduck.io/){.external-link rel="nofollow"} (Mac
+[Cyberduck](https://cyberduck.io/) (Mac
 or Windows), [Cyberduck
-Portable](https://www.thumbapps.org/2016/05/Cyberduck-FTP-client-portable.html){.external-link
-rel="nofollow"} (Mac or Windows), or
-[WinSCP](https://winscp.net/eng/index.php){.external-link
-rel="nofollow"} (Windows).
+Portable](https://www.thumbapps.org/2016/05/Cyberduck-FTP-client-portable.html) (Mac or Windows), or
+[WinSCP](https://winscp.net/eng/index.php) (Windows).
 
 The steps illustrated below will be similar between all programs but may
 appear differently depending on the client being used. For this example,
@@ -29,8 +27,7 @@ Drive. Click the Open Connection button in the top left corner of the
 program, or use the keyboard shortcut Ctrl + O. One this is clicked a
 new window with a drop-down menu will appear. Select Google Drive.
 
-![](attachments/683706283/683707211.png?effects=drop-shadow)]{.confluence-embedded-file-wrapper
-.image-center-wrapper .confluence-embedded-manual-size}
+![](attachments/683706283/683707211.png?effects=drop-shadow)]
 
 Connect using the your Google account information and navigate to where
 the media files that will be added to the AMP Dropbox are contained.
@@ -44,8 +41,7 @@ new window for your SFTP client. From there, you will need to be sure
 that your connection selection is using SFTP (SSH File Transfer
 Protocol), which is selected from the drop-down menu. 
 
-![](attachments/683706283/754517306.png)]{.confluence-embedded-file-wrapper
-.image-center-wrapper .confluence-embedded-manual-size}
+![](attachments/683706283/754517306.png)]
 
 To batch ingest files to the test server, the server connection must be
 filled in as: **liger.dlib.indiana.edu**. For the production server,
@@ -62,8 +58,7 @@ personal folder. In the top middle of the program window there is a
 navigation bar that opens as a drop-down menu. Open this and click the
 root folder which is labelled as \"/\".
 
-![](attachments/683706283/683707220.png)]{.confluence-embedded-file-wrapper
-.image-center-wrapper .confluence-embedded-manual-size}
+![](attachments/683706283/683707220.png)]
 
 Once you have navigated to / there should be several folder options
 presented. You will open the \"srv\" folder, followed by the
@@ -77,8 +72,7 @@ Unit/*CollectionFolderName***. If you accidentally open the wrong
 folder, use the navigation bar to either reset your path or go up one
 folder.
 
-![](attachments/683706283/754517308.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706283/754517308.png)]
 
 From here, simply open the collection folder that you are going to be
 adding files to and move on to the final step.
@@ -96,8 +90,7 @@ there. 
 
 After transferring your files over to the Dropbox, you will be ready to
 move on to [making a batch
-manifest](https://wiki.dlib.indiana.edu/display/AMP/Batch+Manifest+-+this+is+a+work+in+progress+page){.external-link
-rel="nofollow"} to prepare the files to be put into Galaxy.
+manifest](https://wiki.dlib.indiana.edu/display/AMP/Batch+Manifest+-+this+is+a+work+in+progress+page) to prepare the files to be put into Galaxy.
 
 \
 

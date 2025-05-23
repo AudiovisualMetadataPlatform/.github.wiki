@@ -29,11 +29,10 @@
 
 ### JSON Schema <a id='MGMEvaluationTemplate-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
  
 }
@@ -41,11 +40,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMEvaluationTemplate-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
 
 }
@@ -76,7 +74,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ### Parameters <a id='MGMEvaluationTemplate-Parameters'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 \
 
@@ -84,14 +82,14 @@ formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMEvaluationTemplate-ExampleOutput'></a>
 
 **Tool Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Other evaluated tools <a id='MGMEvaluationTemplate-Otherevaluatedtools'></a>
@@ -126,14 +124,14 @@ formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMEvaluationTemplate-ExampleOutput.1'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Evaluation summary <a id='MGMEvaluationTemplate-Evaluationsummary'></a>

@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Vocabulary Tagging. ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ user-4968d]{.editor} on Oct 14, 2022
+by [ user-4968d] on Oct 14, 2022
 
 -   About
     -   The Vocabulary Tagging tool is a python adapter which takes in a

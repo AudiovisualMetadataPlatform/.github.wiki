@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : NER Editor HMGM ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d]{.editor} on Feb 28, 2023
+user-93e8d] on Feb 28, 2023
 
 -   [Inputs](#NEREditorHMGM-Inputs)
 -   [Output Formats](#NEREditorHMGM-OutputFormats)
@@ -32,8 +32,8 @@ uploaded as an intermediary file
 
 ## **Output Formats** <a id='NEREditorHMGM-OutputFormats'></a>
 
--   *[amp_entities_corrected:]{style="color: rgb(33,37,41);"}*[ Entities
-    in AMP JSON format corrected]{style="color: rgb(33,37,41);"}
+-   *[amp_entities_corrected:]*[ Entities
+    in AMP JSON format corrected]
 
 \
 
@@ -55,7 +55,7 @@ also to add new ones.
     file is located is used by HMGM tools to create work tickets for the
     reviewers. The workflow, then, sits at this node until the review is
     completed in AMP. See [Transcript Editor
-    HMGM](Transcript-Editor-HMGM_714048064.html) for details.\
+    HMGM](Transcript-Editor-HMGM) for details.\
 
 ## **Use Cases and Example Workflows** <a id='NEREditorHMGM-UseCasesandExampleWorkflows'></a>
 
@@ -63,7 +63,7 @@ also to add new ones.
 
 A collection has already generated and corrected a transcript and would
 like to generate and correct a list of named entities. 
-![](attachments/714048066/736231715.png)]{.confluence-embedded-file-wrapper}
+![](attachments/714048066/736231715.png)]
 
 \
 
@@ -72,7 +72,7 @@ like to generate and correct a list of named entities. 
 ## **AMP JSON Output** <a id='NEREditorHMGM-AMPJSONOutput'></a>
 
 See [Named Entity Recognition -
-NER](Named-Entity-Recognition---NER_731710126.html) for format detailed
+NER](Named-Entity-Recognition---NER) for format detailed
 information.
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>

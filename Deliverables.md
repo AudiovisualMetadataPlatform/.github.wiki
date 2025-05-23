@@ -7,9 +7,7 @@
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Deliverables ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[[[![](attachments/683706304/683707191.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{style="color: rgb(23,43,77);"}
+[[[![](attachments/683706304/683707191.png)]]]
 
 [The Deliverables page allows users to toggle whether or not a given
 output is placed in an export bag to be delivered to another system.
@@ -17,7 +15,7 @@ Presently, the only feature is toggling individual completed workflow
 steps to be delivered. As at this point in the pilot stage, AMP does not
 have any system to deliver metadata to, this feature does not have much
 functionality. However, it will play a very important role in the final
-product]{style="color: rgb(23,43,77);"}
+product]
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

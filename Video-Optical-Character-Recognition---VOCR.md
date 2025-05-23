@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Video Optical Character Recognition - VOCR ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d]{.editor} on Jan 31, 2023
+user-93e8d] on Jan 31, 2023
 
 -   [Inputs](#VideoOpticalCharacterRecognitionVOCR-Inputs)
 -   [Output
@@ -31,18 +31,18 @@ Video file
 ## **Output Formats** <a id='VideoOpticalCharacterRecognitionVOCR-OutputFormats'></a>
 
 -   [*amp_vocr*: VOCR texts, timestamps, and bounding coordinates  in
-    AMP JSON format (see below)]{style="color: rgb(33,37,41);"}
+    AMP JSON format (see below)]
 -   [*amp_vocr_dedupe*: VOCR output in AMP JSON format with same or
     similar text from consecutive frames
-    deduplicated]{style="color: rgb(33,37,41);"}
+    deduplicated]
 -   [*amp_vocr_csv*: VOCR output from AMP JSON in CSV format, suitable
     for opening in a spreadsheet\
-    ]{style="color: rgb(33,37,41);"}
+    ]
 -   [*azure_video_index*: Raw output from Azure Video Indexer containing
-    VOCR data]{style="color: rgb(33,37,41);"}
+    VOCR data]
 -   [*azure_artifact_ocr*: Raw output from Azure Video Indexer
     containing detailed bounding coordinates for VOCR
-    output]{style="color: rgb(33,37,41);"}
+    output]
 
 **MGMs in AMP**
 
@@ -77,7 +77,7 @@ Parameters: 
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"} for
     an explanation of what each output option means.
 -   **Azure Video Indexer** does not work well on black and white video
@@ -99,8 +99,7 @@ VTT transcript.
 
 \
 
-![](attachments/711721895/712935198.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721895/712935198.png)]
 
 Notes:
 
@@ -119,25 +118,24 @@ texts along with a contact sheet of frames of texts detected in the
 video and their corresponding timestamps that they can use as reference
 as they're adding metadata to the records. 
 
-![](attachments/711721895/712935199.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721895/712935199.png)]
 
 Notes:
 
 -   [In this example, the collection manager is using Azure for video
     OCR. Because Azure rolls all of its video tools into one service,
     the rights specialist must add
-    the ]{style="color: rgb(23,43,77);"}**Azure Video Indexer**[ step
-    first and then add ]{style="color: rgb(23,43,77);"}**Azure Video
+    the ]**Azure Video Indexer**[ step
+    first and then add ]**Azure Video
     OCR**[ to convert the video OCR data
-    from ]{style="color: rgb(23,43,77);"}**Azure Video Indexer**[ into
+    from ]**Azure Video Indexer**[ into
     AMP JSON for further conversion. Azure Video Indexer also outputs an
     Azure Artifact OCR file which includes additional data that is
     needed to create the AMP JSON
-    output. ]{style="color: rgb(23,43,77);"}
+    output. ]
 -   [This example shows two final outputs for the workflow--contact
     sheets with a thumbnail for each instance of on-screen text and the
-    same data output into a CSV file.]{style="color: rgb(23,43,77);"}
+    same data output into a CSV file.]
 
 ## **Evaluating Video OCR MGMs** <a id='VideoOpticalCharacterRecognitionVOCR-EvaluatingVideoOCRMGMs'></a>
 
@@ -278,7 +276,7 @@ as they're adding metadata to the records. 
   frames\[\*\].objects                      list                               required         List of instances in the frame containing text.
   frames\[\*\].objects\[\*\]                object                             required         An instance in the frame containing text.
   frames\[\*\].objects\[\*\].text           string                             required         The text within the instance.
-  frames\[\*\].objects\[\*\].language       string                             optional         The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation){.external-link rel="nofollow"} code, ex. "en-US").
+  frames\[\*\].objects\[\*\].language       string                             optional         The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation) code, ex. "en-US").
   frames\[\*\].objects\[\*\].score          object                             optional         A confidence or relevance score for the text.
   frames\[\*\].objects\[\*\].score.type     string (confidence \| relevance)   required         The type of score, confidence or relevance. 
   frames\[\*\].objects\[\*\].score.value    number                             required         The score value, typically a number in the range of 0-1.
@@ -293,11 +291,10 @@ as they're adding metadata to the records. 
 
 ### Sample output <a id='VideoOpticalCharacterRecognitionVOCR-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.mov",

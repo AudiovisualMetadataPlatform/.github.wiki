@@ -11,13 +11,11 @@
 Items can be created, viewed, and edited using the Item Page.**\
 **
 
-![](attachments/683706236/730595462.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706236/730595462.png)]
 
 ## **Item Page** <a id='Items-ItemPage'></a>
 
-**[![](attachments/683706236/683707185.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}**
+**[![](attachments/683706236/683707185.png)]**
 
 Note the breadcrumbs on the top right of the page. They allow you to go
 back to the pages with data for the Unit Details or Collection Details
@@ -26,8 +24,7 @@ for the Unit or Collection where this item belongs.
 You get to the *Item* page by clicking the *View* button corresponding
 to the desired Item on the *Collection Items* section on the
 *Collection* page (see
-[Collections](https://wiki.dlib.indiana.edu/display/AMP/Collections){.external-link
-rel="nofollow"}). On the top of the *Item* page is the *Item Details*
+[Collections](https://wiki.dlib.indiana.edu/display/AMP/Collections)). On the top of the *Item* page is the *Item Details*
 section showing the item\'s attribute data. The bottom part of the page
 is the *Files* section, which shows the list of files that constitute
 the item. If you choose to edit the attribute data of the item, you
@@ -59,10 +56,9 @@ file by mistake, you will have to re-upload it.
 
 Similar to previous sections, to create an item click the *Create New
 Item* button on the top right of the *Collection Items* section of the
-*Collection* page (see [Collections](Collections_683706256.html)).\
+*Collection* page (see [Collections](Collections)).\
 
-![](attachments/683706236/683707189.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}\
+![](attachments/683706236/683707189.png)]\
 
 Once clicked, the link should bring you to a form titled "Item Details".
 

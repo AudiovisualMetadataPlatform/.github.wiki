@@ -47,8 +47,7 @@ AMP 1.0.0 release, the 5 global roles have a set of default permissions
 that cannot be customized.
 
 To learn what permissions are available to each role, view the
-[ac_role_action.csv](https://github.com/AudiovisualMetadataPlatform/amppd/blob/master/src/main/resources/db/ac_role_action.csv){.external-link
-rel="nofollow"} spreadsheet. The spreadsheet contains a list of
+[ac_role_action.csv](https://github.com/AudiovisualMetadataPlatform/amppd/blob/master/src/main/resources/db/ac_role_action.csv) spreadsheet. The spreadsheet contains a list of
 permissions (actions) and the lowest level role that is able to complete
 that action. There is a hierarchy of roles as numbered above, where the
 Unit Manager role is the highest level role and the Unit Viewer is the
@@ -57,8 +56,7 @@ the \"create item\" action in the spreadsheet, all higher-level roles
 (Unit Manager, Collection Manager, and Collection Staff) can also
 perform that action.
 
-![](attachments/768835896/768835952.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835952.png)]
 
 The next release of AMP will allow system administrators to configure
 the ac_role_action.csv sheet in order to customize which roles have the
@@ -67,12 +65,7 @@ various permissions.
 For more information about what the different permissions actually
 control within the AMP user interface, see the spreadsheet with the
 [descriptions of all
-permissions](attachments/768835896/768835942.csv){linked-resource-id="768835942"
-linked-resource-version="2" linked-resource-type="attachment"
-linked-resource-default-alias="ac_action_with_comments.csv"
-linked-resource-content-type="text/csv"
-linked-resource-container-id="768835896"
-linked-resource-container-version="10"} (actions) within AMP as of the
+permissions](attachments/768835896/768835942.csv) (actions) within AMP as of the
 1.0.0 release.
 
 ## Assign Users to Roles <a id='AccessControl-AssignUserstoRoles'></a>
@@ -81,21 +74,18 @@ To assign users to either global or unit level roles, a user with
 Administrator or Unit Manager privileges should navigate to a specific
 unit and select the \"Assign Roles\" button.
 
-![](attachments/768835896/768835916.jpeg)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835916.jpeg)]
 
 In the Select User box, search for system users via first name, last
 name, or username. The system will suggest existing users. Select the
 correct user from the drop-down and click Add.
 
-![](attachments/768835896/768835917.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835917.png)]
 
 Don\'t forget to select a role for the user and click Save below the
 list of users to save your changes.
 
-![](attachments/768835896/768835918.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835918.png)]
 
 To un-assign a user from a role, simply un-check the box next to the
 role and click Save.
@@ -111,8 +101,7 @@ each unit, a user with Administrator or Unit Manager privileges should
 navigate to a specific unit and select the \"Unit Roles Settings\"
 button.
 
-![](attachments/768835896/768835911.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835911.png)]
 
 Use check boxes to turn on specific permissions for the Unit Staff
 and/or Unit Helper role. Note that users assigned to these roles will
@@ -120,13 +109,11 @@ have no permissions by default, only those that are activated here. Look
 for these permissions in the sample spreadsheet to learn more about what
 they do.
 
-![](attachments/768835896/768835912.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835912.png)]
 
 When you are done, click Save at the bottom of the list of permissions.
 
-![](attachments/768835896/768835913.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/768835896/768835913.png)]
 
 The Unit Staff and Unit Helper roles will not be available to assign to
 users (and will not exist in the database) until you configure and save
@@ -142,12 +129,7 @@ it requires using the edit item page in the user interface.
 
 A few specific recommendations for assigning permissions are included in
 the [list of all
-permissions](attachments/768835896/768835942.csv){linked-resource-id="768835942"
-linked-resource-version="2" linked-resource-type="attachment"
-linked-resource-default-alias="ac_action_with_comments.csv"
-linked-resource-content-type="text/csv"
-linked-resource-container-id="768835896"
-linked-resource-container-version="10"}.
+permissions](attachments/768835896/768835942.csv).
 
 \
 

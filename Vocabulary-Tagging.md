@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Vocabulary Tagging ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d]{.editor} on Jan 17, 2023
+user-93e8d] on Jan 17, 2023
 
 -   [Inputs](#VocabularyTagging-Inputs)
 -   [Output Formats](#VocabularyTagging-OutputFormats)
@@ -43,7 +43,7 @@ for occurrences of the vocabulary entries provided by the user.
 -   The .txt file with the list of words to tag should be uploaded to
     AMP as a Supplemental File of type *Vocabulary.*
 -   See the [Supplemental Files in
-    Workflows](Supplemental-Files-in-Workflows_698746670.html) page for
+    Workflows](Supplemental-Files-in-Workflows) page for
     details on how to use Supplemental files in workflows.\
 
 ## **Use Cases and Example Workflows** <a id='VocabularyTagging-UseCasesandExampleWorkflows'></a>
@@ -54,8 +54,7 @@ for occurrences of the vocabulary entries provided by the user.
 A collection manager has received a request for content with references
 to *John Doe* in the lecture series.
 
-![](attachments/712934028/729448729.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/712934028/729448729.png)]
 
 **Notes:**
 
@@ -71,11 +70,10 @@ to *John Doe* in the lecture series.
 
 ## **Sample Output** <a id='VocabularyTagging-SampleOutput'></a>
 
-[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: text; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 Word,Start
 john doe,00:01:23.680
 doe,00:03:32.820

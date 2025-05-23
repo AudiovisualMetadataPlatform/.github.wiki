@@ -91,7 +91,7 @@ it would use however many are available to the process.
 
 I modified Galaxy\'s job_conf.xml to use Torque:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 <?xml version="1.0"?>
 <job_conf>
     <plugins workers="1">
@@ -111,8 +111,7 @@ check the queuing system, not how many current tasks can be run.
 
 The galaxy workflow is this:
 
-![](attachments/689439755/689439773.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/689439755/689439773.png)]
 
 AWS_Transcribe is a cloud-based MGM and it uses the LWLW protocol, the
 rest run synchronously  The AWS Transcript to WebVTT and AWS Comprehend
@@ -128,8 +127,7 @@ The first few nodes finished quickly, each sequentially within their
 workflow, never exceeding four jobs running concurrently.  When AWS
 Transcribe came up, the queue looked like this:
 
-![](attachments/689439755/689439775.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/689439755/689439775.png)]
 
 There are 6 jobs running even though I limited the CPU count to 4 --
 that\'s because async jobs have a cpu load of 0 -- so they\'re basically
@@ -140,8 +138,7 @@ WebVTT MGMs are synchronous, so they obeyed the 4 CPU limit.  Galaxy has
 scheduled both of these nodes from the workflow because from its
 perspective, there\'s nothing stopping them from running.
 
-![](attachments/689439755/689439777.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/689439755/689439777.png)]
 
 After about 20 minutes all six workflow invocations had completed
 without error.
@@ -165,7 +162,7 @@ information about the submitted jobs.  The process\'s standard error and
 standard out are accumulated here for the asynchronous jobs because they
 are run repeatedly and all of the logs need to be kept. 
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 amp_params:
   aproto: lwlw
   async: false
@@ -205,7 +202,7 @@ equivalent to SQL\'s exclusive-row-level-locking. All of this lock
 management is wrapped in functions so it can be used as part of a python
 content manager:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 with QueuedJob(jobid) as job:   # wait for an exclusive lock for that job metadata
     job.parse_script(args.script)   # the data is updated by this method
     job.status(QueuedJob.QUEUED)    # and this one
@@ -215,7 +212,7 @@ print(job.jobid) # we still have a copy of the data.
 
 Or it can be managed directly with the code:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 job = QueuedJob(jobid)  # read the data
 job.release_file() # but immediately release the lock for others
 ```
@@ -231,7 +228,7 @@ how it terminated, short of a python interpreter bug).  So a program
 that needs to be the only one (aka The Highlander), the program can call
 the process_lock function:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 if not process_lock(job.job_lockfile()):        
     logging.debug(f"Someone else is working on job {jobid}")
     return
@@ -291,7 +288,7 @@ effectively comment out the whole command.
 So, for the aws_transcribe tool to use LWLW instead of running
 synchronously, the command in the XML was modified to this:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
   <command detect_errors="exit_code"><![CDATA[
     '$__tool_directory__/mgm_python.sif' '$__tool_directory__/aws_transcribe.py' '$input_audio' '$aws_transcript' --audio_format '$audio_format' --bucket '$s3_bucket
 ' --directory '$s3_directory' --lwlw &&

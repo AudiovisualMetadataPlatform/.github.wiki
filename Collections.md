@@ -11,21 +11,20 @@
 Collections are exist within a Unit. **\
 **
 
-## **[![](attachments/683706256/730595460.png)]{.confluence-embedded-file-wrapper .confluence-embedded-manual-size} ** <a id='Collections-'></a>
+## **[![](attachments/683706256/730595460.png)] ** <a id='Collections-'></a>
 
 They are viewed and edited using the *Collection* page.
 
 ## **Collection page** <a id='Collections-Collectionpage'></a>
 
-![](attachments/683706256/683707214.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706256/683707214.png)]
 
 Note the breadcrumbs on the top right that allow you to go back to the
 *Unit Details* for the unit where this collection belongs.
 
 You get to the *Collection* page by clicking the *View* button
 corresponding to the desired collection on the *Unit Collections*
-section on the *Unit* page (see [Units](Units_683706257.html)). On the
+section on the *Unit* page (see [Units](Units)). On the
 top of the *Collection* page is the *Collection Details* section showing
 the collection\'s attribute data. The bottom part of the page is the
 *Collection Items* section, which shows the list of items that belong to
@@ -37,25 +36,24 @@ When the list of *Collection Items* is long, you may find it helpful to
 use the search feature accessible via the *Search Items* button on the
 top right of the *Collection Items* section. The *Search* modal that
 pops up behaves similarly to the modal described
-[here](Units_683706257.html). Once you have found your *Item*, you can
+[here](Units). Once you have found your *Item*, you can
 use its corresponding *View* button to access the *Item* Information.
 You can also create a new item within this collection by clicking on the
-*Create New Item* button. See the [Items](Items_683706236.html) page for
+*Create New Item* button. See the [Items](Items) page for
 details.
 
 ## **Create New Collection** <a id='Collections-CreateNewCollection'></a>
 
 To create a new collection select "Create New Collection" on the upper
 right hand side of the *Unit Collections* section (see
-[Units](Units_683706257.html)).\
+[Units](Units)).\
 
 The link should take you to the Collection Details form where you can
 name the collection, give your collection a description, and indicate
 the task manager you will use (Jira or Trello) to manage the Human MGM
 tasks.
 
-![](attachments/683706256/683707066.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706256/683707066.png)]
 
 Similar to the Unit Details form, some fields are not available for the
 user to edit. Created By, Modified By, Date Created, and Modified Date

@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Vocabulary Tagging. ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ user-4968d]{.editor} on Oct 14, 2022
+by [ user-4968d] on Oct 14, 2022
 
 -   [Category description and use
     cases](#MGMVocabularyTagging.-Categorydescriptionandusecases)
@@ -21,8 +21,7 @@ case: giving content warnings about offensive terms.
 
 ### Workflow example: <a id='MGMVocabularyTagging.-Workflowexample:'></a>
 
-![](attachments/683706418/683707010.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706418/683707010.png)]
 
 Speech-to-text  → Vocabulary Tagging
 
@@ -37,7 +36,7 @@ CSV with word, timestamp (default sorted by word, then timestamp).\
 ## Custom tool <a id='MGMVocabularyTagging.-Customtool'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 A list of terms to flag (one per line)
 
@@ -45,7 +44,7 @@ A list of terms to flag (one per line)
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 word, time
 potato, 7
 potato, 15.6

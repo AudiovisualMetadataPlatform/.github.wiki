@@ -5,11 +5,10 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Glossary ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 07, 2023
+Emily] on Sep 07, 2023
 
 [Under
-construction](https://docs.google.com/document/d/1tt0OyxZYtqmCpdOGGVFcNKfoD0Pdx39u0E4qEGeu8nQ/edit?pli=1){.external-link
-rel="nofollow"}
+construction](https://docs.google.com/document/d/1tt0OyxZYtqmCpdOGGVFcNKfoD0Pdx39u0E4qEGeu8nQ/edit?pli=1)
 
 **Item** - A bibliographic item. It contains metadata and A/V binary
 content, potentially multiple *content files*. *Items* belong to a

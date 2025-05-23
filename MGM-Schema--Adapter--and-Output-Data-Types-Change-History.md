@@ -48,7 +48,7 @@ When a [new AMP data type is added to Galaxy, and it has non standard
 extensions (such as video, music, speech, transcript, ner), we need to
 add those to the data type list that AMP manages (MediaServiceImpl),
 they will be converted to standard extension such as txt, html, json,
-wav etc. which browsers can handle. ]{style="color: rgb(23,43,77);"}
+wav etc. which browsers can handle. ]
 
 ## MGM Adapter Changes <a id='MGMSchema,Adapter,andOutputDataTypesChangeHistory-MGMAdapterChanges'></a>
 

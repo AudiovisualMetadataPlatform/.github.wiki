@@ -5,98 +5,75 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Resources ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(jacksutt)]{.editor} on Jan 13, 2020
+(jacksutt)] on Jan 13, 2020
 
 ## Galaxy <a id='Resources-Galaxy'></a>
 
--   [Galaxy Community Hub](https://galaxyproject.org/){.external-link
-    rel="nofollow"}
+-   [Galaxy Community Hub](https://galaxyproject.org/)
     -   [Get
-        Galaxy](https://galaxyproject.org/admin/get-galaxy/){.external-link
-        rel="nofollow"}
+        Galaxy](https://galaxyproject.org/admin/get-galaxy/)
 -   [Galaxy
-    Documentation](https://docs.galaxyproject.org/en/master/){.external-link
-    rel="nofollow"}
+    Documentation](https://docs.galaxyproject.org/en/master/)
     -   [Galaxy
-        API](https://docs.galaxyproject.org/en/master/api/api.html){.external-link
-        rel="nofollow"}
+        API](https://docs.galaxyproject.org/en/master/api/api.html)
     -   [blend4j
-        API](http://galaxyproject.github.io/blend4j/apidocs/){.external-link
-        rel="nofollow"}
+        API](http://galaxyproject.github.io/blend4j/apidocs/)
 -   Galaxy Tools
     -   [Galaxy Tool XML
-        File](https://docs.galaxyproject.org/en/master/dev/schema.html){.external-link
-        rel="nofollow"}
+        File](https://docs.galaxyproject.org/en/master/dev/schema.html)
     -   [Galaxy Tools
-        Cheatsheet](https://github.com/shiltemann/cheatsheets/blob/master/galaxy-tools.md#tests){.external-link
-        rel="nofollow"} 
+        Cheatsheet](https://github.com/shiltemann/cheatsheets/blob/master/galaxy-tools.md#tests) 
     -   [CLI Utilities for tools
-        development](https://github.com/galaxyproject/planemo){.external-link
-        rel="nofollow"}
+        development](https://github.com/galaxyproject/planemo)
     -   [Best Practices for creating
-        tools](https://planemo.readthedocs.io/en/latest/standards/docs/best_practices.html){.external-link
-        rel="nofollow"} 
+        tools](https://planemo.readthedocs.io/en/latest/standards/docs/best) 
     -   [Tools Dev How Do
-        I](https://planemo.readthedocs.io/en/latest/writing_how_do_i.html){.external-link
-        rel="nofollow"}
+        I](https://planemo.readthedocs.io/en/latest/writing_how_do)
 -   [Galaxy Data
-    Types](https://galaxyproject.org/admin/datatypes/){.external-link
-    rel="nofollow"}
+    Types](https://galaxyproject.org/admin/datatypes/)
 -   Getting help
     -   [Galaxy chat
-        room](https://gitter.im/galaxyproject/Lobby/){.external-link
-        rel="nofollow"}
+        room](https://gitter.im/galaxyproject/Lobby/)
     -   [Galaxy Community
-        Help](https://help.galaxyproject.org/){.external-link
-        rel="nofollow"}
+        Help](https://help.galaxyproject.org/)
 
 ## Workflow Engines <a id='Resources-WorkflowEngines'></a>
 
--   [Apache Airflow](https://airflow.apache.org/){.external-link
-    rel="nofollow"}
+-   [Apache Airflow](https://airflow.apache.org/)
 
 \
 
 ## Metadata Models <a id='Resources-MetadataModels'></a>
 
 [LAPPS Interchange
-Format](https://wiki.lappsgrid.org/interchange/){.external-link
-rel="nofollow"}
+Format](https://wiki.lappsgrid.org/interchange/)
 
 [The Language Application Grid Web Service Exchange
-Vocabulary](https://www.researchgate.net/publication/315029982_The_LAPPS_Interchange_Format){.external-link
-rel="nofollow"}
+Vocabulary](https://www.researchgate.net/publication/315029982_The_LAPPS_Interchange_Format)
 
 [LIF Dependency
-Structure](https://wiki.lappsgrid.org/interchange/dependencies.html){.external-link
-rel="nofollow"}
+Structure](https://wiki.lappsgrid.org/interchange/dependencies.html)
 
 [MMIF
-github](https://github.com/clamsproject/mmif/tree/master/specifications/draft){.external-link
-rel="nofollow"}
+github](https://github.com/clamsproject/mmif/tree/master/specifications/draft)
 
 [IIIF Presentation 3
-spec](https://iiif.io/api/presentation/3.0/){.external-link
-rel="nofollow"}
+spec](https://iiif.io/api/presentation/3.0/)
 
 ### MiCO references <a id='Resources-MiCOreferences'></a>
 
 [MiCO Metadata
-Model](https://mico-project.bitbucket.io/vocabs/mmm/2.0/documentation/){.external-link
-rel="nofollow"}
+Model](https://mico-project.bitbucket.io/vocabs/mmm/2.0/documentation/)
 
 [MiCO Metadata Model -
-Terms](https://mico-project.bitbucket.io/vocabs/mmmterms/2.0/documentation/){.external-link
-rel="nofollow"}
+Terms](https://mico-project.bitbucket.io/vocabs/mmmterms/2.0/documentation/)
 
 [MiCO Metadata Model v2 -
-blog](https://www.mico-project.eu/a-new-look-for-the-mico-metadata-model/){.external-link
-rel="nofollow"}
+blog](https://www.mico-project.eu/a-new-look-for-the-mico-metadata-model/)
 
 [Specifications and Models for Cross-Media Extraction, Metadata
 Publishing, Querying and Recommendations: Version
-I](https://www.mico-project.eu/wp-content/uploads/2015/11/Dx.2.1-spec_nov_15_gesamt.pdf){.external-link
-rel="nofollow"}
+I](https://www.mico-project.eu/wp-content/uploads/2015/11/Dx.2.1-spec_nov_15_gesamt.pdf)
 
 \
 

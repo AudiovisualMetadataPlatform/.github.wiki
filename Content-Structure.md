@@ -18,8 +18,7 @@ represented by a Unit. In a single-tenant implementation, Unit can be
 used to organize content separately for each unit within an
 organization.
 
-![](attachments/683706300/730595456.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706300/730595456.png)]
 
 \
 

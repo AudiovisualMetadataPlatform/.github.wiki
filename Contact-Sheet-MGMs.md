@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Contact Sheet MGMs ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying]{.editor} on Apr 27, 2022
+by [ Feng, Ying] on Apr 27, 2022
 
 -   About
     -   The Contact Sheet MGMs are python based tools that take in a

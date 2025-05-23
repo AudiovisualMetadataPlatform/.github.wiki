@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Shot Detection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying]{.editor} on Jun 01, 2022
+by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMShotDetection-Categorydescriptionandusecases)
@@ -23,8 +23,7 @@ by [ Feng, Ying]{.editor} on Jun 01, 2022
 
 ### Workflow example: <a id='MGMShotDetection-Workflowexample:'></a>
 
-![](attachments/683706233/683707223.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706233/683707223.png)]
 
 # Output standard <a id='MGMShotDetection-Outputstandard'></a>
 
@@ -46,11 +45,10 @@ by [ Feng, Ying]{.editor} on Jun 01, 2022
 
 ### JSON Schema <a id='MGMShotDetection-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -138,11 +136,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMShotDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myvideo.mp4",
@@ -198,7 +195,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ### Parameters <a id='MGMShotDetection-Parameters'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 \
 
@@ -206,35 +203,33 @@ formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMShotDetection-ExampleOutput'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ## PySceneDetect <a id='MGMShotDetection-PySceneDetect'></a>
 
 **Official
-documentation:** [https://pyscenedetect.readthedocs.io/](https://pyscenedetect.readthedocs.io/){.external-link
-rel="nofollow"}
+documentation:** [https://pyscenedetect.readthedocs.io/](https://pyscenedetect.readthedocs.io/)
 
 **Language:** Python
 
 **Description:** PySceneDetect [is an open-source command-line
 application and Python library
-for ]{style="color: rgb(64,64,64);"}detecting scene changes in videos. 
+for ]detecting scene changes in videos. 
 
 **Cost:** Free (open source)
 
 **Social impact:** 
 
 **Notes:** See also [this Colab
-notebook](https://colab.research.google.com/drive/1MYBsypoEL2tCLvazMSZKEEJqn9oAq90t#scrollTo=Zi7VM4P656S5){.external-link
-rel="nofollow"}.
+notebook](https://colab.research.google.com/drive/1MYBsypoEL2tCLvazMSZKEEJqn9oAq90t#scrollTo=Zi7VM4P656S5).
 
 ### Installation & requirements <a id='MGMShotDetection-Installation&requirements.1'></a>
 
@@ -251,18 +246,17 @@ run from the command line and the output reshaped to our JSON format:
 
 **pyscenedetect Command Line Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 scenedetect --input "video.mp4" --output output/path detect-content 
 ```
 
 [Example
-Output]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+Output]
 
 Default output is a CSV, where the first row is a list of scene ending
 timecodes, and the second row begins a table with timecode information
 (see below). There is code in the [pyscenedetect Colab
-notebook](https://colab.research.google.com/drive/1MYBsypoEL2tCLvazMSZKEEJqn9oAq90t#scrollTo=Zi7VM4P656S5){.external-link
-rel="nofollow"} for reshaping this output to our standard JSON.
+notebook](https://colab.research.google.com/drive/1MYBsypoEL2tCLvazMSZKEEJqn9oAq90t#scrollTo=Zi7VM4P656S5) for reshaping this output to our standard JSON.
 
 <table class="wrapped confluenceTable">
 <tbody>
@@ -399,8 +393,7 @@ rel="nofollow"} for reshaping this output to our standard JSON.
 ## Google Cloud Video Intelligence <a id='MGMShotDetection-GoogleCloudVideoIntelligence'></a>
 
 **Official documentation:** [Google Cloud Video Intelligence
-Documentation](https://cloud.google.com/video-intelligence/docs/analyze-shots){.external-link
-rel="nofollow"}
+Documentation](https://cloud.google.com/video-intelligence/docs/analyze-shots)
 
 **Language:** 
 
@@ -428,21 +421,20 @@ rel="nofollow"}
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMShotDetection-ExampleOutput.1'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Evaluation summary <a id='MGMShotDetection-Evaluationsummary'></a>
 
 See [Shot detection
-analysis](https://docs.google.com/document/d/1l8OXhLTjjPBuWtg9ONgIIRtXWoGqIr3W6ZRWioekYIs/edit){.external-link
-rel="nofollow"}
+analysis](https://docs.google.com/document/d/1l8OXhLTjjPBuWtg9ONgIIRtXWoGqIr3W6ZRWioekYIs/edit)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

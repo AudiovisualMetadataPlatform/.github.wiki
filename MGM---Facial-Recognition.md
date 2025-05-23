@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Facial Recognition ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Unknown User (shawn@weareavp.com)]{.editor} on Jul 08, 2021
+by [ Unknown User (shawn@weareavp.com)] on Jul 08, 2021
 
 -   [Category description and use
     cases](#MGMFacialRecognition-Categorydescriptionandusecases)
@@ -26,8 +26,7 @@ person appears, a face recognition tool would provide that information.
 
 ### Workflow example: <a id='MGMFacialRecognition-Workflowexample:'></a>
 
-![](attachments/683706350/683707222.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706350/683707222.png)]
 
 # Output standard <a id='MGMFacialRecognition-Outputstandard'></a>
 
@@ -63,11 +62,10 @@ person appears, a face recognition tool would provide that information.
 
 ### JSON Schema <a id='MGMFacialRecognition-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -259,11 +257,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMFacialRecognition-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.mov",
@@ -305,10 +302,8 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## Python face_recognition <a id='MGMFacialRecognition-Pythonface_recognition'></a>
 
 **Official documentation:** [Library
-documentation](https://face-recognition.readthedocs.io/en/latest/readme.html){.external-link
-rel="nofollow"} \| [Custom
-code](https://colab.research.google.com/drive/1ARpTbvGw1GjD3rgf65uo5NZp-JcyA5jW#scrollTo=wXN7wGYjwnrW){.external-link
-rel="nofollow"}
+documentation](https://face-recognition.readthedocs.io/en/latest/readme.html) \| [Custom
+code](https://colab.research.google.com/drive/1ARpTbvGw1GjD3rgf65uo5NZp-JcyA5jW#scrollTo=wXN7wGYjwnrW)
 
 **Language: ** Python
 
@@ -330,7 +325,7 @@ Requires opencv-python
 ### Parameters <a id='MGMFacialRecognition-Parameters'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 For training: Images labelled with person\'s name (currently via file
 path, but this should perhaps change\-- discussion to have with dev)
@@ -340,8 +335,7 @@ For identifying: A model trained on the relevant people
 ### Example Usage <a id='MGMFacialRecognition-ExampleUsage'></a>
 
 See [Colab
-notebook](https://colab.research.google.com/drive/1ARpTbvGw1GjD3rgf65uo5NZp-JcyA5jW?usp=sharing){.external-link
-rel="nofollow"}.
+notebook](https://colab.research.google.com/drive/1ARpTbvGw1GjD3rgf65uo5NZp-JcyA5jW?usp=sharing).
 
 ### Example Output <a id='MGMFacialRecognition-ExampleOutput'></a>
 
@@ -349,7 +343,7 @@ List of timestamps where face was found
 
 **Custom FR Tool Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 00:02:28
 00:02:30
 00:02:39
@@ -368,8 +362,7 @@ List of timestamps where face was found
 
 Precision, recall, and F1 scores for ground truth testing of five videos
 are in the project [Google
-Drive](https://docs.google.com/spreadsheets/d/1QdEO922IH-YrBYlijrvg17P4ZWJdSkO682hIb9GM9uY/edit?usp=sharing){.external-link
-rel="nofollow"}.
+Drive](https://docs.google.com/spreadsheets/d/1QdEO922IH-YrBYlijrvg17P4ZWJdSkO682hIb9GM9uY/edit?usp=sharing).
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

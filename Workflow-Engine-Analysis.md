@@ -6,20 +6,7 @@
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow Engine Analysis ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[[![](rest/documentConversion/latest/conversion/thumbnail/683707204/1){height="250"
-draggable="false"}](/confluence-prd/download/attachments/683706223/WorkflowEnginesAnalysis.docx?version=1&modificationDate=1562837373000&api=v2){.confluence-embedded-file
-nice-type="Word Document"
-file-src="/confluence-prd/download/attachments/683706223/WorkflowEnginesAnalysis.docx?version=1&modificationDate=1562837373000&api=v2"
-linked-resource-id="683707204" linked-resource-type="attachment"
-linked-resource-container-id="683706223"
-linked-resource-default-alias="WorkflowEnginesAnalysis.docx"
-mime-type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-has-thumbnail="true" linked-resource-version="1" can-edit="true"
-aria-label="WorkflowEnginesAnalysis.docx"
-draggable="false"}[]{.companion-edit-button-placeholder
-.edit-button-overlay linked-resource-container-id="683706223"
-linked-resource-id="683707204" template-name="companionEditIcon"
-source-location="embedded-attachment"}]{.confluence-embedded-file-wrapper}
+[[![](rest/documentConversion/latest/conversion/thumbnail/683707204/1)](/confluence-prd/download/attachments/683706223/WorkflowEnginesAnalysis.docx?version=1&modificationDate=1562837373000&api=v2)[]]
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

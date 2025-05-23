@@ -29,7 +29,7 @@ the algorithm.
 
   **Computing resources**        Amount of computing resources, including processing power, memory, network connections, and bandwidth required to process the file. How will computing resources affect your production workflows? Will you need to operate the MGM on other machines?
 
-  **Social impact**              The potential unintended consequences of an unmediated MGM\'s output. How could the MGM express hidden biases? What are the possible unintended negative impacts that could come from the output of this MGM? What measures can be taken to mitigate them? See FAT/ML\'s Principles for Accountable Algorithms for more information: [http://www.fatml.org/resources/principles-for-accountable-algorithms](http://www.fatml.org/resources/principles-for-accountable-algorithms){.external-link rel="nofollow"}
+  **Social impact**              The potential unintended consequences of an unmediated MGM\'s output. How could the MGM express hidden biases? What are the possible unintended negative impacts that could come from the output of this MGM? What measures can be taken to mitigate them? See FAT/ML\'s Principles for Accountable Algorithms for more information: [http://www.fatml.org/resources/principles-for-accountable-algorithms](http://www.fatml.org/resources/principles-for-accountable-algorithms)
 
   **Cost**                       The cost of the MGM which could include paid services, file transfer and computing costs if running in the cloud, or local hardware and staff costs.
 

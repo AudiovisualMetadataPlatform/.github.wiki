@@ -5,20 +5,20 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP User Guide ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d]{.editor} on Sep 21, 2021
+user-4968d] on Sep 21, 2021
 
--   [Introduction](Introduction_683706274.html)
--   [Create an Account](Create-an-Account_683706259.html)
+-   [Introduction](Introduction)
+-   [Create an Account](Create-an-Account)
 -   [Content Structure](Content-Structure)
 -   [Uploading Files via Batch
-    Ingest](Uploading-Files-via-Batch-Ingest_683706308.html)
--   [Workflow Submissions](Workflow-Submissions_683706295.html)
--   [Dashboard](Dashboard_683706307.html)
--   [Deliverables](Deliverables_683706304.html)
+    Ingest](Uploading-Files-via-Batch-Ingest)
+-   [Workflow Submissions](Workflow-Submissions)
+-   [Dashboard](Dashboard)
+-   [Deliverables](Deliverables)
 -   [Tips for Creating a
-    Workflow](Tips-for-Creating-a-Workflow_698745308.html)
--   [MGM Evaluation](MGM-Evaluation_722994396.html)
--   [Supplemental Files](Supplemental-Files_736231759.html)
+    Workflow](Tips-for-Creating-a-Workflow)
+-   [MGM Evaluation](MGM-Evaluation)
+-   [Supplemental Files](Supplemental-Files)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

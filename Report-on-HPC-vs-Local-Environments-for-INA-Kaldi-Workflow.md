@@ -5,7 +5,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Report on HPC vs Local Environments for INA/Kaldi Workflow ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d]{.editor} on Jan 23, 2023
+user-4968d] on Jan 23, 2023
 
 The following is a report on the results of a test of two different
 computing environments for a Kaldi-based transcript workflow in AMP: a
@@ -33,19 +33,7 @@ in seconds, except for the INA and Kaldi times for the HPC workflow,
 which is presented in seconds with six decimal points of precision for
 fractions of seconds.
 
-[[![](download/resources/com.atlassian.confluence.plugins.confluence-view-file-macro:view-file-macro-resources/images/placeholder-medium-file.png){height="250"
-draggable="false"}[hpc_time_data.csv]{.title}](/confluence-prd/download/attachments/683706352/hpc_time_data.csv?version=1&modificationDate=1615227901000&api=v2){.confluence-embedded-file
-nice-type="null"
-file-src="/confluence-prd/download/attachments/683706352/hpc_time_data.csv?version=1&modificationDate=1615227901000&api=v2"
-linked-resource-id="683707208" linked-resource-type="attachment"
-linked-resource-container-id="683706352"
-linked-resource-default-alias="hpc_time_data.csv" mime-type="text/csv"
-has-thumbnail="false" linked-resource-version="1" can-edit="true"
-aria-label="hpc_time_data.csv"
-draggable="false"}[]{.companion-edit-button-placeholder
-.edit-button-overlay linked-resource-container-id="683706352"
-linked-resource-id="683707208" template-name="companionEditIcon"
-source-location="embedded-attachment"}]{.confluence-embedded-file-wrapper}
+[[![](download/resources/com.atlassian.confluence.plugins.confluence-view-file-macro:view-file-macro-resources/images/placeholder-medium-file.png)[hpc_time_data.csv]](/confluence-prd/download/attachments/683706352/hpc_time_data.csv?version=1&modificationDate=1615227901000&api=v2)[]]
 
 # Results <a id='ReportonHPCvsLocalEnvironmentsforINA/KaldiWorkflow-Results'></a>
 

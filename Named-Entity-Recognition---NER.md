@@ -35,16 +35,16 @@ uploaded as an intermediary file
 
 -   [*amp_entities*: Entities detected from the NER MGM, types, and
     character offsets in AMP JSON format (see
-    below)]{style="color: rgb(33,37,41);"}
--   *[amp_entities_corrected:]{style="color: rgb(33,37,41);"}*[ Entities
+    below)]
+-   *[amp_entities_corrected:]*[ Entities
     in AMP JSON format corrected in the **HMGM NER Correction**
-    step]{style="color: rgb(33,37,41);"}
+    step]
 -   [*amp_csv_entities*: The *amp_entities* output formatted as a CSV
-    file]{style="color: rgb(33,37,41);"}
+    file]
 -   [*aws_entities*: Raw output from the AWS Comprehend NER
-    MGM]{style="color: rgb(33,37,41);"}
+    MGM]
 -   [*spacy_entities*: Raw output from the SpaCy NER
-    MGM]{style="color: rgb(33,37,41);"}
+    MGM]
 
 ## **MGMs in AMP** <a id='NamedEntityRecognitionNER-MGMsinAMP'></a>
 
@@ -138,8 +138,7 @@ collection of oral histories through a workflow that includes NER and
 output the time codes, entity names, and types in a structured format
 that can be ingested by their media platform.
 
-![](attachments/731710126/731710127.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/731710126/731710127.png)]
 
 Notes:
 
@@ -161,8 +160,7 @@ their labels for each file. The archivist then skims each list and
 merges misspelled entities or entity variations to finalize the lists of
 access points to add to the finding aid.
 
-![](attachments/731710126/731710128.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/731710126/731710128.png)]
 
 Notes:
 
@@ -605,11 +603,10 @@ manual review low.
 
 ### Sample output -- minimum <a id='NamedEntityRecognitionNER-Sampleoutput–minimum'></a>
 
-**Sample Output - minimum**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output - minimum**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.txt",
@@ -648,11 +645,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output - full <a id='NamedEntityRecognitionNER-Sampleoutput-full'></a>
 
-**Sample Output - full**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output - full**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.txt",

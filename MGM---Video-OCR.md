@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Video OCR ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying]{.editor} on Jun 01, 2022
+by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMVideoOCR-Categorydescriptionandusecases)
@@ -30,8 +30,7 @@ Accuracy (precision, recall, and f1 scores) was assessed for short clips
 from 4 different video samples to evaluate the appropriate level of
 quality for human-mediated workflows. The process and results are
 described in more detail
-[here](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing){.external-link
-rel="nofollow"}. The team assessed one open-source toolset, Tesseract
+[here](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing). The team assessed one open-source toolset, Tesseract
 and FFmpeg, and two proprietary services, Microsoft Azure Video Indexer
 and Google Video Intelligence Text Detection. We recommended one
 open-source option (Tesseract and FFMpeg) and recommended Azure Video
@@ -43,8 +42,7 @@ results for collection managers to review.)
 
 ### Workflow example: <a id='MGMVideoOCR-Workflowexample:'></a>
 
-![](attachments/683706396/683706819.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706396/683706819.png)]
 
 # Output standard <a id='MGMVideoOCR-Outputstandard'></a>
 
@@ -68,7 +66,7 @@ results for collection managers to review.)
   frames\[\*\].objects                      list                               required         List of instances in the frame containing text.
   frames\[\*\].objects\[\*\]                object                             required         An instance in the frame containing text.
   frames\[\*\].objects\[\*\].text           string                             required         The text within the instance.
-  frames\[\*\].objects\[\*\].language       string                             optional         The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation){.external-link rel="nofollow"} code, ex. "en-US").
+  frames\[\*\].objects\[\*\].language       string                             optional         The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation) code, ex. "en-US").
   frames\[\*\].objects\[\*\].score          object                             optional         A confidence or relevance score for the text.
   frames\[\*\].objects\[\*\].score.type     string (confidence \| relevance)   required         The type of score, confidence or relevance. 
   frames\[\*\].objects\[\*\].score.value    number                             required         The score value, typically a number in the range of 0-1.
@@ -84,11 +82,10 @@ results for collection managers to review.)
 
 ### JSON Schema <a id='MGMVideoOCR-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -287,11 +284,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMVideoOCR-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.mov",
@@ -334,8 +330,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## Microsoft Azure Video Indexer <a id='MGMVideoOCR-MicrosoftAzureVideoIndexer'></a>
 
 **Official
-documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.videoindexer.ai/){.external-link
-rel="nofollow"}]{style="color: rgb(0,0,0);"}
+documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.videoindexer.ai/)]
 
 #### Basic Information <a id='MGMVideoOCR-BasicInformation'></a>
 
@@ -353,8 +348,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | s/pricing/details/media-services/# |
 |                                | analytics](https://azure.microsoft |
 |                                | .com/en-us/pricing/details/media-s |
-|                                | ervices/#analytics){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | ervices/#analytics)                    |
 +--------------------------------+------------------------------------+
 | **Input**                      | Full list at:                      |
 |                                | [https://docs.microsoft.com/en-    |
@@ -362,8 +356,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | ia-encoder-standard-formats](https |
 |                                | ://docs.microsoft.com/en-us/azure/ |
 |                                | media-services/latest/media-encode |
-|                                | r-standard-formats){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | r-standard-formats)                    |
 +--------------------------------+------------------------------------+
 | **Output**                     | JSON                               |
 +--------------------------------+------------------------------------+
@@ -372,8 +365,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | us/azure/cognitive-services/langua |
 |                                | ge-support](https://docs.microsoft |
 |                                | .com/en-us/azure/cognitive-service |
-|                                | s/language-support){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | s/language-support)                    |
 +--------------------------------+------------------------------------+
 | **Other features**             | \"Included as part of a suite of   |
 |                                | video analysis services,           |
@@ -417,16 +409,14 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | -microsoft-video-indexer/](https:/ |
 |                                | /azure.microsoft.com/en-us/blog/te |
 |                                | xt-recognition-for-video-in-micros |
-|                                | oft-video-indexer/){.external-link |
-|                                | rel="nofollow"}\"                  |
+|                                | oft-video-indexer/)\"                  |
 +--------------------------------+------------------------------------+
 | **Custom vocabulary**          | no                                 |
 +--------------------------------+------------------------------------+
 | **Programming languages**      | API (Developer portal at:          |
 |                                | [https://api-portal.v              |
 |                                | ideoindexer.ai/](https://api-porta |
-|                                | l.videoindexer.ai/){.external-link |
-|                                | rel="nofollow"})                   |
+|                                | l.videoindexer.ai/))                   |
 +--------------------------------+------------------------------------+
 | **Training data**              | no                                 |
 +--------------------------------+------------------------------------+
@@ -435,8 +425,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | om/en-us/azure/media-services/vide |
 |                                | o-indexer/faq](https://docs.micros |
 |                                | oft.com/en-us/azure/media-services |
-|                                | /video-indexer/faq){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | /video-indexer/faq)                    |
 |                                |                                    |
 |                                | Not very clear. Link to Azure      |
 |                                | Online Services Terms document     |
@@ -449,8 +438,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 |                                | t-Account-Access-Token](https://ap |
 |                                | i-portal.videoindexer.ai/api-detai |
 |                                | ls#api=Operations&operation=Get-Ac |
-|                                | count-Access-Token){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | count-Access-Token)                    |
 +--------------------------------+------------------------------------+
 
 ###  Evaluation <a id='MGMVideoOCR-Evaluation'></a>
@@ -458,12 +446,12 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
   ---------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Input formats**                  Wide range of video inputs accepted. Language(s) may either be specified in API call or auto-detection may be used.
   **Output formats**                 Output in JSON as part of a larger Video Insights file with results grouped by text, then instances by frame range, bounding coordinates, and confidence levels.Outputs language code in results.
-  **Accuracy**                       see: [https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing){.external-link rel="nofollow"}
+  **Accuracy**                       see: [https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing)
   **Processing time**                Hard to track using the web interface.
   **Computing resources required**   N/A
   **Growth rate**                    N/A
   **Social impact**                  Microsoft\'s algorithm is proprietary, It is unknown what pre-processing steps or models are used to detect text or how results will change over time as the algorithm and models are changed. Documention is unclear about how input data and generated data is used or accessed on Microsoft Azure servers.
-  **Cost**                           \$0.001/GB/month for storage in Block Blob. Video Indexer: 40 hours free (through API) for free trial account. After 40 hours, \$0.15/minute. Appears to be included in Azure Unlimited Paid Account? Pricing from: [https://azure.microsoft.com/en-us/pricing/details/media-services/#analytics](https://azure.microsoft.com/en-us/pricing/details/media-services/#analytics){.external-link rel="nofollow"}
+  **Cost**                           \$0.001/GB/month for storage in Block Blob. Video Indexer: 40 hours free (through API) for free trial account. After 40 hours, \$0.15/minute. Appears to be included in Azure Unlimited Paid Account? Pricing from: [https://azure.microsoft.com/en-us/pricing/details/media-services/#analytics](https://azure.microsoft.com/en-us/pricing/details/media-services/#analytics)
   **Support**                        Well-documented API.
   **Integration capabilities**       Part of a larger suite of video analysis tools: face detection, face identification (celebrity or account-based), content moderation, object identification, scene detection, shot type detection, rolling credits, audio transcription, speaker diarization, audio effects, speaker stats, emotion detection, language detection, keyword extraction, and more
   **Training**                       There don\'t appear to be training capabilities available.
@@ -481,14 +469,14 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMVideoOCR-ExampleOutput'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ..."keywords":[
      {
          "isTranscript":false,
@@ -514,8 +502,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 ## Tesseract + FFmpeg <a id='MGMVideoOCR-Tesseract+FFmpeg .auto-cursor-target'></a>
 
 **Official
-documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract){.external-link
-rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)]
 
 ### Basic information <a id='MGMVideoOCR-Basicinformation'></a>
 
@@ -579,8 +566,7 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
 |                                  | it?usp=sharing](https://docs.goo |
 |                                  | gle.com/document/d/1CJA83fLvCABR |
 |                                  | OGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/ |
-|                                  | edit?usp=sharing){.external-link |
-|                                  | rel="nofollow"}                  |
+|                                  | edit?usp=sharing)                  |
 +----------------------------------+----------------------------------+
 | **Processing time**              | Highly variable; between .5 and  |
 |                                  | 3x real-time, with an average of |
@@ -619,12 +605,10 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
 ### Installation & requirements <a id='MGMVideoOCR-Installation&requirements.1'></a>
 
 We\'ve used the
-[pytesseract](https://pypi.org/project/pytesseract/){.external-link
-rel="nofollow"} wrapper which can be installed with pip. This also
+[pytesseract](https://pypi.org/project/pytesseract/) wrapper which can be installed with pip. This also
 requires the packages tesseract-ocr and libtesseract-dev, which can be
 installed with Linux package managers.  See [official install
-guide](https://github.com/tesseract-ocr/tesseract/wiki){.external-link
-rel="nofollow"} for more information.
+guide](https://github.com/tesseract-ocr/tesseract/wiki) for more information.
 
 ### Parameters <a id='MGMVideoOCR-Parameters.1'></a>
 
@@ -640,15 +624,14 @@ ffmpeg to save frames as images, then run tesseract on the images and
 saved it according to our JSON schema. Below are the basics of saving
 frames with ffmpeg and running OCR using pytesseract, but **the full
 code can be viewed and run on Google Colaboratory
-[here](https://colab.research.google.com/drive/1YwSCCRt7pu3sKnFhbvroODlSWnNdBHzD#scrollTo=j-FR2IIXAYsR){.external-link
-rel="nofollow"}.** The Colab code includes generating short samples from
+[here](https://colab.research.google.com/drive/1YwSCCRt7pu3sKnFhbvroODlSWnNdBHzD#scrollTo=j-FR2IIXAYsR).** The Colab code includes generating short samples from
 our full videos for testing and adjusting for the time offset that
 sampling creates (i.e. aligning the sample results with the full-video
 timestamps).
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 # Save 2 frames for every second using ffmpeg
 name = s["filename"]
 !mkdir "temp/{name}"
@@ -695,7 +678,7 @@ top, width, height, text, and conf.
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {
 'level': [1, 2, 3, 4, 5, 4, 5, 5, 5, 4, 5, 5, 2, 3, 4, 5, 5, 2, 3, 4, 5, 4, 5, 5, 4, 5, 5, 4, 5, 5, 5, 4, 5, 5, 5, 5, 4, 5, 5, 5, 5, 2, 3, 4, 5, 4, 5], 
 'page_num': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 
@@ -717,8 +700,7 @@ top, width, height, text, and conf.
 ## Google Video Intelligence Text Detection <a id='MGMVideoOCR-GoogleVideoIntelligenceTextDetection'></a>
 
 **Official
-documentation:** [https://cloud.google.com/video-intelligence/docs/text-detection](https://cloud.google.com/video-intelligence/docs/text-detection){.external-link
-rel="nofollow"}
+documentation:** [https://cloud.google.com/video-intelligence/docs/text-detection](https://cloud.google.com/video-intelligence/docs/text-detection)
 
 ### **Basic information** <a id='MGMVideoOCR-Basicinformation.1'></a>
 
@@ -736,8 +718,7 @@ rel="nofollow"}
 | **Languages Supported**        | [https://                          |
 |                                | cloud.google.com/vision/docs/langu |
 |                                | ages](https://cloud.google.com/vis |
-|                                | ion/docs/languages){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | ion/docs/languages)                    |
 |                                |                                    |
 |                                | Languages can be specified in the  |
 |                                | languageHints parameter, otherwise |
@@ -759,8 +740,7 @@ rel="nofollow"}
 |                                | https://cloud.google.com/video-int |
 |                                | elligence/docs/data-usage](https:/ |
 |                                | /cloud.google.com/video-intelligen |
-|                                | ce/docs/data-usage){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | ce/docs/data-usage)                    |
 |                                |                                    |
 |                                | Appears to not be used by          |
 |                                | Google\'s services. No tiered      |
@@ -771,14 +751,12 @@ rel="nofollow"}
 |                                | oud.google.com/video-intelligence/ |
 |                                | docs/reference/rest/](https://clou |
 |                                | d.google.com/video-intelligence/do |
-|                                | cs/reference/rest/){.external-link |
-|                                | rel="nofollow"} and                |
+|                                | cs/reference/rest/) and                |
 |                                | [https://                          |
 |                                | cloud.google.com/video-intelligenc |
 |                                | e/docs/text-detection](https://clo |
 |                                | ud.google.com/video-intelligence/d |
-|                                | ocs/text-detection){.external-link |
-|                                | rel="nofollow"}                    |
+|                                | ocs/text-detection)                    |
 +--------------------------------+------------------------------------+
 
 ### Evaluation <a id='MGMVideoOCR-Evaluation.2'></a>
@@ -788,7 +766,7 @@ rel="nofollow"}
   ---------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Input formats**                  Wide range of video inputs accepted. Language(s) may either be specified in API call or auto-detection may be used.
   **Output formats**                 Output in JSON with results grouped by text, then instances by frame range, bounding coordinates, and confidence levels. Requires scripting to convert to alternate formats. Language is not denoted in output.
-  **Accuracy**                       see: [https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing){.external-link rel="nofollow"}
+  **Accuracy**                       see: [https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing](https://docs.google.com/document/d/1CJA83fLvCABROGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/edit?usp=sharing)
   **Processing time**                Test clips took about 1 minute per 5 minute clip.
   **Computing resources required**   N/A
   **Growth rate**                    N/A

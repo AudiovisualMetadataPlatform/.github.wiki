@@ -11,46 +11,37 @@
 Install the following tools needed for AMPPD development:
 
 -   Java SE11:We\'ll use OpenJDK instead of Oracle JDK:
-    [https://jdk.java.net/11/](https://jdk.java.net/11/){.external-link
-    rel="nofollow"}
+    [https://jdk.java.net/11/](https://jdk.java.net/11/)
 -   Python 2.7
 -   IDE that has built-in or plugin support for Git, Springboot, Maven
     etc, For ex.
     -   Eclipse (4.10 or the latest): free
     -   Intellij: need license
 -   Lombok: 
-    -   [https://www.baeldung.com/lombok-ide](https://www.baeldung.com/lombok-ide){.external-link
-        rel="nofollow"}
+    -   [https://www.baeldung.com/lombok-ide](https://www.baeldung.com/lombok-ide)
 -   Git: one of the following
     -   Git CLI:
-        [https://git-scm.com/downloads](https://git-scm.com/downloads){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://git-scm.com/downloads](https://git-scm.com/downloads)
     -   Smartgit:
-        [https://www.syntevo.com/smartgit/](https://www.syntevo.com/smartgit/){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://www.syntevo.com/smartgit/](https://www.syntevo.com/smartgit/)
     -   Eclipse plugin: EGit
     -   Intellij has built-in Git support
 -   Springboot: one of the following
     -   Standalone STS 4:
-        [https://spring.io/tools](https://spring.io/tools){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://spring.io/tools](https://spring.io/tools)
     -   Eclipse plugin for STS 4:
-        [https://marketplace.eclipse.org/content/spring-tools-4-spring-boot-aka-spring-tool-suite-4](https://marketplace.eclipse.org/content/spring-tools-4-spring-boot-aka-spring-tool-suite-4){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://marketplace.eclipse.org/content/spring-tools-4-spring-boot-aka-spring-tool-suite-4](https://marketplace.eclipse.org/content/spring-tools-4-spring-boot-aka-spring-tool-suite-4)
 -   Maven: one of the following
     -   Standalone (if you want to use Maven CLI):
-        [https://maven.apache.org/install.html](https://maven.apache.org/install.html){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://maven.apache.org/install.html](https://maven.apache.org/install.html)
     -   Eclipse 4.10: included as a plugin
 -   Tomcat: one of the following
     -   Standalone (useful for deployment to Tomcat server directly):
-        [https://tomcat.apache.org/tomcat-7.0-doc/appdev/installation.html](https://tomcat.apache.org/tomcat-7.0-doc/appdev/installation.html){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://tomcat.apache.org/tomcat-7.0-doc/appdev/installation.html](https://tomcat.apache.org/tomcat-7.0-doc/appdev/installation.html)
     -   With Springboot: built-in Tomcat servlet is included in fat war
 -   Postgresql:
     -   Postgresql 11.0:
-        [https://www.postgresql.org/download/](https://www.postgresql.org/download/){.external-link
-        rel="nofollow" style="letter-spacing: 0.0px;"}
+        [https://www.postgresql.org/download/](https://www.postgresql.org/download/)
 
 ### APIs <a id='DevelopmentEnvironmentSetup-APIs'></a>
 
@@ -63,41 +54,35 @@ included in pom.xml of the corresponding projects:
 -   JUnit
 -   TestNG (used by blend4j): if you are using Eclipse, you need to
     [download the
-    plugin](https://howtodoinjava.com/testng/testng-tutorial-with-eclipse/){.external-link
-    rel="nofollow"} 
+    plugin](https://howtodoinjava.com/testng/testng-tutorial-with-eclipse/) 
 -   Log4j
 -   Liquibase
 
 ### Repositories <a id='DevelopmentEnvironmentSetup-Repositories'></a>
 
 Clone the following projects for AMPPD at [AMP Github
-home](https://github.com/AudiovisualMetadataPlatform/){.external-link
-rel="nofollow"}: 
+home](https://github.com/AudiovisualMetadataPlatform/): 
 
--   [amppd](https://github.com/AudiovisualMetadataPlatform/amppd){.external-link
-    rel="nofollow"}:
+-   [amppd](https://github.com/AudiovisualMetadataPlatform/amppd):
     -   the main AMPPD app
     -   In Eclipse, you can run the app with Maven clean or as Spring
         Boot App
     -   In Eclipse, you can run the tests with Maven test or as JUnit
         test
--   [galaxy](https://github.com/AudiovisualMetadataPlatform/galaxy){.external-link
-    rel="nofollow"}:
+-   [galaxy](https://github.com/AudiovisualMetadataPlatform/galaxy):
     -   currently serves as the backend workflow engine for amppd, also
         used for workflow UI\'s in the pilot project
     -   To run it, go to the root directory where galaxy is installed,
         and type \"./run.sh\"
     -   Note: Galaxy currently requires Python 2.7 on Linux to run
--   [blend4j](https://github.com/AudiovisualMetadataPlatform/blend4j){.external-link
-    rel="nofollow"}:
+-   [blend4j](https://github.com/AudiovisualMetadataPlatform/blend4j):
     -   a java library providing APIs to interact with Galaxy REST
         endpoints
     -   In Eclipse, you can run the tests with Maven test or as TestNG
         test
 
 Other projects under [AMP Github
-home](https://github.com/AudiovisualMetadataPlatform/){.external-link
-rel="nofollow"} are not under active development. They serve either as
+home](https://github.com/AudiovisualMetadataPlatform/) are not under active development. They serve either as
 dependencies or references. Download them if you want to view the source
 code.
 
@@ -111,7 +96,7 @@ installed independently to run workflows.  
 -   boto3
 -   spacy (pip)
 -   pyscenedetect (pip)
--   [pytesseract (pip)]{style="color: rgb(29,28,29);"}
+-   [pytesseract (pip)]
 
 \
 

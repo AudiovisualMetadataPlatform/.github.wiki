@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Audio Segmentation ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-53829]{.editor} on Dec 23, 2022
+user-53829] on Dec 23, 2022
 
  
 
@@ -23,13 +23,13 @@ user-53829]{.editor} on Dec 23, 2022
 [Audio segmentation is the classification of audio stream samples into
 types of sound, such as speech or music, that when joined together,
 indicate distinct regions of homogeneous
-sound.]{style="color: rgb(0,0,0);"}
+sound.]
 
 ## **Inputs** <a id='AudioSegmentation-Inputs'></a>
 
 [Audio file (or audio extracted from a video file with
-the ]{style="color: rgb(23,43,77);"}**Extract
-Audio**[ MGM)]{style="color: rgb(23,43,77);"}
+the ]**Extract
+Audio**[ MGM)]
 
 ## **Output Formats** <a id='AudioSegmentation-OutputFormats'></a>
 
@@ -59,7 +59,7 @@ segments are only counted if they are a minimum of 10 seconds.) 
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"} for
     an explanation of what each output option means.
 
@@ -73,8 +73,7 @@ through audio segmentation to identify the segments containing speech so
 that AMP can separate those segments out for the speech-to-text tool,
 saving processing time.
 
-![](attachments/711721660/711722403.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721660/711722403.png)]
 
 Notes:
 
@@ -102,8 +101,7 @@ actual content (or trim the audio files for access) for each recording.
 They send each file through audio segmentation to identify segments of
 silence.
 
-![](attachments/711721660/711722411.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721660/711722411.png)]
 
 Notes:
 
@@ -352,11 +350,10 @@ gender\" may be specified as either \"male\" or \"female.\"
 
 ### Sample output <a id='AudioSegmentation-Sampleoutput'></a>
 
-**Sample segmentation output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample segmentation output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "mysong.wav",

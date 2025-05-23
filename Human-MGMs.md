@@ -19,40 +19,40 @@ options include open source platforms such as OpenProject and Redmine.
 They can be implemented by extending the general TaskManager class. 
 
 -   Shared Python library: u[nder
-    galaxy/tools/hmgm]{style="color: rgb(23,43,77);"}
+    galaxy/tools/hmgm]
     -   [hmgm_main.py: the main module containing the python script
         (main method) to be called by all HMGM tool wrappers. It also
         contains helper methods called by the main
-        methods.]{style="color: rgb(23,43,77);"}
+        methods.]
     -   [task_manager.py: the abstract superclass TaskManager defines
         the API for all subclasses which shall implement the methods to
-        create/close tasks. ]{style="color: rgb(23,43,77);"}
+        create/close tasks. ]
     -   [task_jira.py: TaskJira is a subclass extending TaskManager with
         implementation for Jira
-        platform.]{style="color: rgb(23,43,77);"}
+        platform.]
     -   [task_openproject.py: TaskOpenproject is a subclass extending
         TaskManager with implementation for OpenProject
-        platform.]{style="color: rgb(23,43,77);"}
+        platform.]
     -   [task_redmine.py: TaskRedmine is a subclass extending
         TaskManager with implementation for Redmine
-        platform.]{style="color: rgb(23,43,77);"}
--   [Tool wrappers: ]{style="color: rgb(23,43,77);"}u[nder
+        platform.]
+-   [Tool wrappers: ]u[nder
     galaxy/tools/hmgm ( **Note: all HMGM tools shall have their tool ID
-    prefixed with hmgm\_** )]{style="color: rgb(23,43,77);"}
+    prefixed with hmgm\_** )]
     -   [hmgm_transcript.xml: for correcting STT transcript using BBC
-        transcript editor]{style="color: rgb(23,43,77);"}
+        transcript editor]
     -   [hmgm_segmentation.xml: for correcting segmentation
-        using Metadata Structural Editor]{style="color: rgb(23,43,77);"}
+        using Metadata Structural Editor]
     -   [hmgm_ner.xml: for correcting named entity recognition using
-        Timeliner]{style="color: rgb(23,43,77);"}
+        Timeliner]
     -   [hmgm_ocr.xml: for correcting optical character recognition
-        using ]{style="color: rgb(23,43,77);"}
+        using ]
 -   There is also a sample HMGM (hmgm_sample.py and hmgm_sample.xml),
     which is only meant to be used for dev testing on integration with
     AMPPD and Galaxy HMGM Job Runner. It should not be included in any
     user created workflow.
 -   JSON converters: u[nder galaxy/tools/amp_json_schema/.
-    M]{style="color: rgb(23,43,77);"}ost of the HMGM editors use
+    M]ost of the HMGM editors use
     different format of JSON file as input/output than AMP standard
     JSON, so conversions are needed before/after editing for the
     input/output files to/from thesee editors.
@@ -112,7 +112,7 @@ Context information is transparent to users and it\'s a json string
 containing the following fields [(note that the field names are used
 internally and interpreted by HMGM, their label and value will be
 displayed with corresponding  text on the Jira
-page)]{style="color: rgb(23,43,77);"}
+page)]
 
 -   submittedBy
 -   unitName
@@ -127,19 +127,19 @@ page)]{style="color: rgb(23,43,77);"}
 -   workflowName
 
 The [taskPlatform is defined in the collection to which the
-item-primaryfile belongs to.]{style="letter-spacing: 0.0px;"}
+item-primaryfile belongs to.]
 
 ## Usage <a id='HumanMGMs-Usage'></a>
 
 -   Set up dependencies:
     -   In order to run hmgm_main.py one needs to install the Jira
         package for python3: [pip3 install \--user
-        jira]{style="color: rgb(23,43,77);"}
+        jira]
     -   The script also expects the temporary input/output directory to
         exist on the local file system
         -   On potassium the directory is defined in
             /srv/amp/config/hmgm.ini:
-            section [amppd](/confluence-prd/pages/createpage.action?spaceKey=AMP&title=amppd&linkCreation=true&fromPageId=683706359){.createlink},
+            section [amppd](/confluence-prd/pages/createpage.action?spaceKey=AMP&title=amppd&linkCreation=true&fromPageId=683706359),
             property io_dir, which points to /srv/amp/galaxy_logs/hmgm.
         -   For dev, one shall copy the above file from potassium into
             his local galaxy/config directory, modify the properties to

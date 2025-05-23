@@ -59,12 +59,12 @@ Parameters: 
     all folders of individuals as a zip file and upload it as a
     supplementary file (category: face) at the collection or item level.
     (More details on uploading supplemental files are on the [About
-    Supplemental Files](Supplemental-Files-in-Workflows_698746670.html)
+    Supplemental Files](Supplemental-Files-in-Workflows)
     page.)
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"
     style=""} for an explanation of what each output option means.
 
@@ -84,8 +84,7 @@ names of people appearing in each video and confirm the MGM was correct
 by looking at the faces in the thumbnail frames. They spotcheck a few of
 the videos with contact sheets, then add the names to the finding aid.
 
-![](attachments/711721391/711722580.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721391/711722580.png)]
 
 Notes:
 
@@ -109,8 +108,7 @@ run the videos through the MGM workflow. They download CSV files for the
 videos, which include time codes and labels for each face detected, then
 upload them to their video platform as index points.
 
-![](attachments/711721391/711722584.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721391/711722584.png)]
 
 Notes:
 
@@ -153,11 +151,10 @@ Notes:
 
 ### Sample output <a id='FacialRecognition-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.mov",

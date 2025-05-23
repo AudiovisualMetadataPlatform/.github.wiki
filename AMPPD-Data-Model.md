@@ -10,20 +10,7 @@
 
 This includes content related data and workflow related data.
 
-[[![](rest/documentConversion/latest/conversion/thumbnail/683707011/2){height="400"
-draggable="false"}](/confluence-prd/download/attachments/683706289/DataModel.xlsx?version=2&modificationDate=1554482032000&api=v2){.confluence-embedded-file
-nice-type="Excel Spreadsheet"
-file-src="/confluence-prd/download/attachments/683706289/DataModel.xlsx?version=2&modificationDate=1554482032000&api=v2"
-linked-resource-id="683707011" linked-resource-type="attachment"
-linked-resource-container-id="683706289"
-linked-resource-default-alias="DataModel.xlsx"
-mime-type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-has-thumbnail="true" linked-resource-version="2" can-edit="true"
-aria-label="DataModel.xlsx"
-draggable="false"}[]{.companion-edit-button-placeholder
-.edit-button-overlay linked-resource-container-id="683706289"
-linked-resource-id="683707011" template-name="companionEditIcon"
-source-location="embedded-attachment"}]{.confluence-embedded-file-wrapper}
+[[![](rest/documentConversion/latest/conversion/thumbnail/683707011/2)](/confluence-prd/download/attachments/683706289/DataModel.xlsx?version=2&modificationDate=1554482032000&api=v2)[]]
 
 Updates with addition of HMGM Related Data: the following classes are
 added (each corresponding to a new table in DB):

@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Entity Extraction ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying]{.editor} on Jun 01, 2022
+by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMEntityExtraction-Categorydescriptionandusecases)
@@ -48,8 +48,7 @@ can be used to generate lists of terms for users to review, timed-text
 transcripts with entity annotations (JSON) or entities with time offset
 annotations (JSON). 
 
-![](attachments/683706380/683707188.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706380/683707188.png)]
 
 ### AMPPD parameters: <a id='MGMEntityExtraction-AMPPDparameters:'></a>
 
@@ -88,11 +87,10 @@ annotations (JSON). 
   entities.normalizedForm.externalEntities\[\*\].url      string                             optional         A URL for a corresponding external entity.
   ------------------------------------------------------- ---------------------------------- ---------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
   "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -323,11 +321,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output -- minimum <a id='MGMEntityExtraction-Sampleoutput–minimum'></a>
 
-**Sample Output - minimum**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output - minimum**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.txt",
@@ -366,11 +363,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output - full <a id='MGMEntityExtraction-Sampleoutput-full'></a>
 
-**Sample Output - full**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output - full**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.txt",
@@ -484,12 +480,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## AWS Comprehend <a id='MGMEntityExtraction-AWSComprehend'></a>
 
 **Official documentation:** [
-[https://aws.amazon.com/comprehend/](https://aws.amazon.com/comprehend/){.external-link
-rel="nofollow"} ]{style="color: rgb(0,0,0);"}
+[https://aws.amazon.com/comprehend/](https://aws.amazon.com/comprehend/) ]
 
 **Language:** [100 languages supported:
-[https://docs.aws.amazon.com/comprehend/latest/dg/how-languages.html](https://docs.aws.amazon.com/comprehend/latest/dg/how-languages.html){.external-link
-rel="nofollow"}]{style="color: rgb(0,0,0);"}
+[https://docs.aws.amazon.com/comprehend/latest/dg/how-languages.html](https://docs.aws.amazon.com/comprehend/latest/dg/how-languages.html)]
 
 **Description: **
 
@@ -497,7 +491,7 @@ rel="nofollow"}]{style="color: rgb(0,0,0);"}
 Analysis, Key Phrase Extraction, and Language Detection are measured in
 units of 100 characters, with a 3 unit (300 character) minimum charge
 per request at \$0.0001/unit (up to 10M units
-monthly)]{style="color: rgb(0,0,0);"}
+monthly)]
 
 **Social impact:** 
 
@@ -532,17 +526,16 @@ To check on the status of a job, use the DescribeEntitiesDetectionJob:
 When the job is complete the output is sent to the S3 bucket listed in
 the OutputDataConfig parameter from the initial request.
 
-### [Parameters]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"} <a id='MGMEntityExtraction-Parameters'></a>
+### [Parameters] <a id='MGMEntityExtraction-Parameters'></a>
 
 Full list of
-parameters: [https://docs.aws.amazon.com/comprehend/latest/dg/API_StartEntitiesDetectionJob.html](https://docs.aws.amazon.com/comprehend/latest/dg/API_StartEntitiesDetectionJob.html){.external-link
-rel="nofollow"}
+parameters: [https://docs.aws.amazon.com/comprehend/latest/dg/API_StartEntitiesDetectionJob.html](https://docs.aws.amazon.com/comprehend/latest/dg/API)
 
 -   LanguageCode: default is English
 
 ### **Input formats** <a id='MGMEntityExtraction-Inputformats'></a>
 
-[Plain text]{style="letter-spacing: 0.0px;"}
+[Plain text]
 
 ### **Entity types** <a id='MGMEntityExtraction-Entitytypes'></a>
 
@@ -563,7 +556,7 @@ rel="nofollow"}
 
 AWS Comprehend entity types mapped to common types used for testing.
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {'COMMERCIAL_ITEM':'concept',
 'DATE':'do not use',
 'EVENT':'event',
@@ -581,17 +574,16 @@ AWS Comprehend entity types mapped to common types used for testing.
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 aws comprehend start-entities-detection-job --data-access-role-arn=arn:aws:iam::[access_role] --language-code=en --input-data-config S3Uri=s3://[input_bucket]/myfile.txt, InputFormat=ONE_DOC_PER_FILE --output-data-config S3Uri=s3://[output_bucket]/
 ```
 
 ### Example Output <a id='MGMEntityExtraction-ExampleOutput'></a>
 
-**\<tool name\> Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**\<tool name\> Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "Entities": [
         {
@@ -650,8 +642,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## SpaCy <a id='MGMEntityExtraction-SpaCy'></a>
 
 **Official
-documentation:** [[https://spacy.io](https://spacy.io){.external-link
-rel="nofollow"} ]{style="color: rgb(0,0,0);"}
+documentation:** [[https://spacy.io](https://spacy.io) ]
 
 **Language:** English
 
@@ -668,8 +659,7 @@ rel="nofollow"} ]{style="color: rgb(0,0,0);"}
 Install SpaCy as a Python library using pip or other preferred method. 
 
 Download
-models: [https://spacy.io/usage/models](https://spacy.io/usage/models){.external-link
-rel="nofollow"} (We used en_core_web_lg for testing.)
+models: [https://spacy.io/usage/models](https://spacy.io/usage/models) (We used en_core_web_lg for testing.)
 
 Example:
 
@@ -690,35 +680,34 @@ Plain text
 ### **Entity types** <a id='MGMEntityExtraction-Entitytypes.1'></a>
 
 Full list
-at [https://spacy.io/api/annotation#named-entities](https://spacy.io/api/annotation#named-entities){.external-link
-rel="nofollow"}
+at [https://spacy.io/api/annotation#named-entities](https://spacy.io/api/annotation#named-entities)
 
   TYPE                        DESCRIPTION
   --------------------------- ------------------------------------------------------
-  `PERSON`{._1d7c6046}        People, including fictional.
-  `NORP`{._1d7c6046}          Nationalities or religious or political groups.
-  `FAC`{._1d7c6046}           Buildings, airports, highways, bridges, etc.
-  `ORG`{._1d7c6046}           Companies, agencies, institutions, etc.
-  `GPE`{._1d7c6046}           Countries, cities, states.
-  `LOC`{._1d7c6046}           Non-GPE locations, mountain ranges, bodies of water.
-  `PRODUCT`{._1d7c6046}       Objects, vehicles, foods, etc. (Not services.)
-  `EVENT`{._1d7c6046}         Named hurricanes, battles, wars, sports events, etc.
-  `WORK_OF_ART`{._1d7c6046}   Titles of books, songs, etc.
-  `LAW`{._1d7c6046}           Named documents made into laws.
-  `LANGUAGE`{._1d7c6046}      Any named language.
-  `DATE`{._1d7c6046}          Absolute or relative dates or periods.
-  `TIME`{._1d7c6046}          Times smaller than a day.
-  `PERCENT`{._1d7c6046}       Percentage, including "%".
-  `MONEY`{._1d7c6046}         Monetary values, including unit.
-  `QUANTITY`{._1d7c6046}      Measurements, as of weight or distance.
-  `ORDINAL`{._1d7c6046}       "first", "second", etc.
-  `CARDINAL`{._1d7c6046}      Numerals that do not fall under another type.
+  `PERSON`        People, including fictional.
+  `NORP`          Nationalities or religious or political groups.
+  `FAC`           Buildings, airports, highways, bridges, etc.
+  `ORG`           Companies, agencies, institutions, etc.
+  `GPE`           Countries, cities, states.
+  `LOC`           Non-GPE locations, mountain ranges, bodies of water.
+  `PRODUCT`       Objects, vehicles, foods, etc. (Not services.)
+  `EVENT`         Named hurricanes, battles, wars, sports events, etc.
+  `WORK_OF_ART`   Titles of books, songs, etc.
+  `LAW`           Named documents made into laws.
+  `LANGUAGE`      Any named language.
+  `DATE`          Absolute or relative dates or periods.
+  `TIME`          Times smaller than a day.
+  `PERCENT`       Percentage, including "%".
+  `MONEY`         Monetary values, including unit.
+  `QUANTITY`      Measurements, as of weight or distance.
+  `ORDINAL`       "first", "second", etc.
+  `CARDINAL`      Numerals that do not fall under another type.
 
 \
 
 SpaCy types mapped to common types used for testing:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {'PERSON':'person',
 'NORP':'concept',
 'FAC':'concept',
@@ -743,11 +732,10 @@ SpaCy types mapped to common types used for testing:
 
 ### Example Usage <a id='MGMEntityExtraction-ExampleUsage.1'></a>
 
-**\<tool name\> Example**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**\<tool name\> Example**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 import spacy
 
 nlp = spacy.load("en_core_web_sm")
@@ -770,11 +758,10 @@ result = {"media": media, "entities":entities}
 
 ### Example Output <a id='MGMEntityExtraction-ExampleOutput.1'></a>
 
-**\<tool name\> Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**\<tool name\> Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myfile.txt",
@@ -808,12 +795,11 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## Stanford CoreNLP <a id='MGMEntityExtraction-StanfordCoreNLP'></a>
 
 **Official
-documentation:** [https://nlp.stanford.edu/software/index.shtml](https://nlp.stanford.edu/software/index.shtml){.external-link
-rel="nofollow"}
+documentation:** [https://nlp.stanford.edu/software/index.shtml](https://nlp.stanford.edu/software/index.shtml)
 
 **Language:** [Java, with bindings or translations for Python (or
 Jython), Ruby, Perl, Javascript, F#, and other .NET and JVM
-languages]{style="color: rgb(0,0,0);"}
+languages]
 
 **Cost:** Free (open source)
 
@@ -823,40 +809,37 @@ languages]{style="color: rgb(0,0,0);"}
 Organziation), a 4-class one (Location, Person, Organization, Misc), and
 a 7-class one (Location, Person, Organization, Money, Percent, Date,
 Time). Arabic, Chinese, English, French, German, Spanish. Third-party
-created models for Russian and Swedish]{style="color: rgb(0,0,0);"}
+created models for Russian and Swedish]
 
 ### Installation & requirements <a id='MGMEntityExtraction-Installation&requirements.2'></a>
 
-[https://stanfordnlp.github.io/CoreNLP/](https://stanfordnlp.github.io/CoreNLP/){.external-link
-rel="nofollow"}
+[https://stanfordnlp.github.io/CoreNLP/](https://stanfordnlp.github.io/CoreNLP/)
 
-### [Input formats]{style="letter-spacing: -0.006em;"} <a id='MGMEntityExtraction-Inputformats.2'></a>
+### [Input formats] <a id='MGMEntityExtraction-Inputformats.2'></a>
 
 plain text
 
-## [IBM Watson Natural Language Understanding]{style="color: rgb(0,0,0);"} <a id='MGMEntityExtraction-IBMWatsonNaturalLanguageUnderstanding'></a>
+## [IBM Watson Natural Language Understanding] <a id='MGMEntityExtraction-IBMWatsonNaturalLanguageUnderstanding'></a>
 
 **Official
-documentation:** [[https://cloud.ibm.com/catalog/services/natural-language-understanding](https://cloud.ibm.com/catalog/services/natural-language-understanding){.external-link
-rel="nofollow"}
-]{style="color: rgb(17,85,204);text-decoration: underline;"}
+documentation:** [[https://cloud.ibm.com/catalog/services/natural-language-understanding](https://cloud.ibm.com/catalog/services/natural-language-understanding)
+]
 
-**Language:** [web service]{style="color: rgb(0,0,0);"}
+**Language:** [web service]
 
 **Cost:** [Lite plan: 30,000 NLU items/month free (A NLU item is based
 on the number of data units enriched and the number of enrichment
 features applied. A data unit is 10,000 characters or less.) For
 example: extracting Entities and Sentiment from 15,000 characters of
 text is (2 Data Units \* 2 Enrichment Features) = 4 NLU
-Items]{style="color: rgb(0,0,0);"}
+Items]
 
 **Social impact:** On their website, \"By default, all Watson services
 log requests and their results. Logging is done only to improve the
 services for future users. The logged data is not shared or made public.
 To prevent IBM from accessing your data for general service
 improvements, please visit this site:
-[https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/#data-collection](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/#data-collection){.external-link
-rel="nofollow"}\"
+[https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/#data-collection](https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/#data-collection)\"
 
 **Notes:** Entities include Anatomy, Award, Broadcaster, Company, Crime,
 Drug, EmailAddress, Facility, GeographicFeature, HealthCondition,
@@ -872,17 +855,16 @@ Japanese, Korean, Portuguese, Russian, Spanish, Swedish
 web service
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 plain text, raw html, public URL, 50000 character limit
 
 \
 
-## [Google Cloud Natural Language API]{style="color: rgb(0,0,0);"} <a id='MGMEntityExtraction-GoogleCloudNaturalLanguageAPI'></a>
+## [Google Cloud Natural Language API] <a id='MGMEntityExtraction-GoogleCloudNaturalLanguageAPI'></a>
 
 **Official
-documentation:** [[https://cloud.google.com/natural-language/](https://cloud.google.com/natural-language/){.external-link
-rel="nofollow"}]{style="color: rgb(0,0,0);"}
+documentation:** [[https://cloud.google.com/natural-language/](https://cloud.google.com/natural-language/)]
 
 **Language:** web service
 
@@ -898,7 +880,7 @@ good, Work of art, Quantity, and Other\
 - Wikipedia URL\
 - Google Knowledge Graph ID\
 - distinguishes between proper and common
-nouns]{style="color: rgb(0,0,0);"}
+nouns]
 
 Languages supported varies by feature, but generally: English, Chinese,
 French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -915,17 +897,14 @@ plain text, html
 
 Scripts for converting MGM output formats and comparing results are on
 the [project
-GitHub](https://github.com/AudiovisualMetadataPlatform/mgm-assessment-scripts){.external-link
-rel="nofollow"}.
+GitHub](https://github.com/AudiovisualMetadataPlatform/mgm-assessment-scripts).
 
 Analysis of custom vocabulary usage with SpaCy is in the project [Google
-Drive](https://docs.google.com/document/d/1Q0MLyfuGog33GV3zMtjuSgPZX-tL-TkrZxYVfd9aKLs/edit?usp=sharing){.external-link
-rel="nofollow"}.
+Drive](https://docs.google.com/document/d/1Q0MLyfuGog33GV3zMtjuSgPZX-tL-TkrZxYVfd9aKLs/edit?usp=sharing).
 
 Precision, Recall, and F1 scores for ground truth testing are in the
 project [Google
-Drive](https://docs.google.com/spreadsheets/d/1clE6Tv3hbLVBD0_kQPaIvb4Xu1szlkCt4R2-QhDI6JY/edit?usp=sharing){.external-link
-rel="nofollow"}.
+Drive](https://docs.google.com/spreadsheets/d/1clE6Tv3hbLVBD0_kQPaIvb4Xu1szlkCt4R2-QhDI6JY/edit?usp=sharing).
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

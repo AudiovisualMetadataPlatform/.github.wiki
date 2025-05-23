@@ -5,13 +5,11 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMPPD REST API ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Jan 26, 2023
+Emily] on Jan 26, 2023
 
 For the staging environment, external (non-IU) users can access AMPPD UI
-via [https://amppd.dlib.indiana.edu/](https://amppd.dlib.indiana.edu/rest/){.external-link
-rel="nofollow"}, and the AMPPD backend (rest API)
-via [https://amppd.dlib.indiana.edu/rest](https://amppd.dlib.indiana.edu/rest){.external-link
-rel="nofollow"}
+via [https://amppd.dlib.indiana.edu/](https://amppd.dlib.indiana.edu/rest/), and the AMPPD backend (rest API)
+via [https://amppd.dlib.indiana.edu/rest](https://amppd.dlib.indiana.edu/rest)
 
 # [REST API for AMP Content Entities](https://uisapp2.iu.edu/confluence-prd/display/AMP/REST+API+for+AMP+Content+Entities){rel="nofollow"} <a id='AMPPDRESTAPI-RESTAPIforAMPContentEntities .with-breadcrumbs'></a>
 

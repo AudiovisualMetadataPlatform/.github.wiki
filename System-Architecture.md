@@ -6,11 +6,11 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : System Architecture ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Ying]{.editor} on Oct 03, 2023
+Ying] on Oct 03, 2023
 
 \
 
-![](attachments/683706383/683707008.png)]{.confluence-embedded-file-wrapper}
+![](attachments/683706383/683707008.png)]
 
 \
 

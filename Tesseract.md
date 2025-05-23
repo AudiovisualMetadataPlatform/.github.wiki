@@ -6,36 +6,36 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Tesseract ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Ying]{.editor} on Apr 29, 2022
+Ying] on Apr 29, 2022
 
 -   About 
     -   [Tesseract is an optical character recognition engine for
         various operating systems. It is free software, released under
         the Apache License, Version 2.0, and development has been
-        sponsored by Google since 2006. ]{style="color: rgb(34,34,34);"}
+        sponsored by Google since 2006. ]
     -   [It runs on images and produces a text output consisting of the
-        text in the fed images.]{style="color: rgb(34,34,34);"}
+        text in the fed images.]
     -   [It has been added as a tool on AMP\'s Galaxy and performs video
-        OCR on the input videos.]{style="color: rgb(34,34,34);"}
+        OCR on the input videos.]
     -   [This is achieved by embedding an FFmpeg before the tesseract.
         So the video is first passed through FFmpeg which produces image
         frames at an interval of 0.5 seconds throughout the duration of
         the video. These frames are passed as input to
-        Tesseract.]{style="color: rgb(34,34,34);"}
+        Tesseract.]
     -   [The output produced by this composite video OCR tool is a JSON
         consisting of the text and the corresponding bounding box
         information on each frame in the
-        input.]{style="color: rgb(34,34,34);"}
+        input.]
     -   [ If \"dedupe\" option is checked, will also generate AMP OCRR
         JSON with duplicate frames removed, i.e. consecutive frames with
         same texts within the specified
-        period.]{style="color: rgb(0,0,0);"}
+        period.]
 
 <!-- -->
 
--   [Source Code]{style="color: rgb(34,34,34);"}
+-   [Source Code]
     -   [**galaxy/tools/tesseract.xml**
-        : ]{style="color: rgb(34,34,34);"}This is the configuration file
+        : ]This is the configuration file
         that details the tools usage, its inputs, outputs, version, and
         other things.
     -   **galaxy/tools/run-tesseract.py** : This is a python wrapper to
@@ -50,34 +50,34 @@ Ying]{.editor} on Apr 29, 2022
 -   Dependencies
     -   FFmpeg
 
-    -   [pytesseract]{style="color: rgb(0,0,0);"}
+    -   [pytesseract]
 
-    -   [tesseract-ocr]{style="color: rgb(0,0,0);"}
+    -   [tesseract-ocr]
 
-    -   [libtesseract-dev]{style="color: rgb(0,0,0);"}
+    -   [libtesseract-dev]
 
 <!-- -->
 
--   [Installations]{style="color: rgb(0,0,0);"}
-    -   [\$ sudo apt-get install FFmpeg]{style="color: rgb(0,0,0);"}
+-   [Installations]
+    -   [\$ sudo apt-get install FFmpeg]
 
-    -   [\$ pip install pytesseract]{style="color: rgb(0,0,0);"}
+    -   [\$ pip install pytesseract]
 
-    -   [\$ sudo apt install tesseract-ocr]{style="color: rgb(0,0,0);"}
+    -   [\$ sudo apt install tesseract-ocr]
 
     -   [\$
-        sudo apt install libtesseract-dev]{style="color: rgb(0,0,0);"}
+        sudo apt install libtesseract-dev]
 
 <!-- -->
 
--   [Running ]{style="color: rgb(0,0,0);"}
+-   [Running ]
     -   [[The tool can be invoked from Galaxy UI as other tools. User
         needs to supply input data in the form of a video
-        file.]{style="color: rgb(23,43,77);"}]{style="color: rgb(0,0,0);"}
+        file.]]
 
 <!-- -->
 
--   [Parameters]{style="color: rgb(0,0,0);"}
+-   [Parameters]
     -   **input_video**: the video file to be passed through the OCR.
     -   **dedupe**: Whether to dedupe consecutive frames with same
         texts. default true.
@@ -86,19 +86,18 @@ Ying]{.editor} on Apr 29, 2022
 
 <!-- -->
 
--   [Output]{style="color: rgb(0,0,0);"}
+-   [Output]
     -   [**amp_vocr**: It has the output of the OCR with all the
         recognized text in each frame and their bounding boxes. It also
         has other information like frame rate and
-        resolution.]{style="color: rgb(0,0,0);"}
+        resolution.]
     -   [**amp_vocr_dedupe**: The AMP OCRR JSON with duplicate frames
-        removed]{style="color: rgb(0,0,0);"}
+        removed]
 
 \
 
 [More inpormation about tesseract is
-[here](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Video+OCR#MGM-VideoOCR-Tesseract+FFmpeg){.external-link
-rel="nofollow"}.]{style="color: rgb(0,0,0);"}
+[here](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Video+OCR#MGM-VideoOCR-Tesseract+FFmpeg).]
 
 \
 

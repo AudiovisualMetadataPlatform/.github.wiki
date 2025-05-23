@@ -25,12 +25,11 @@ the segmentation tool.
 
 \
 
-[http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json](http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json){.external-link
-rel="nofollow"}
+[http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json](http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json)
 
 \
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {
   "@context": [
     "http://www.w3.org/ns/anno.jsonld",

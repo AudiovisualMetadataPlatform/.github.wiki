@@ -4,7 +4,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Audiovisual Metadata Platform (AMP) Project Assistant ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d]{.editor} on Jun 27, 2022
+user-4968d] on Jun 27, 2022
 
 **To apply, please send a resume to Jon Dunn, Assistant Dean for Library
 Technologies, jwd \*at\* iu.edu**
@@ -27,8 +27,7 @@ tools and human expertise to more efficiently create metadata for audio
 and moving image resources for purposes of discovery, identification,
 navigation, and rights determination. More information on the project
 may be found at
-[https://go.iu.edu/amppd](https://go.iu.edu/amppd){.external-link
-rel="nofollow"}. 
+[https://go.iu.edu/amppd](https://go.iu.edu/amppd). 
 
 The main responsibilities for this position will include some or all of
 the following, depending on the skills of the successful candidate:

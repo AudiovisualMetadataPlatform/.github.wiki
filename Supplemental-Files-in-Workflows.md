@@ -5,7 +5,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Supplemental Files in Workflows ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 05, 2023
+Emily] on Sep 05, 2023
 
 The Audiovisual Metadata Platform (AMP) facilitates the generation of
 metadata to support discovery and use of digitized and born-digital
@@ -21,8 +21,7 @@ Tagging, and Timecoding Transcripts.
 ### Facial Recognition <a id='SupplementalFilesinWorkflows-FacialRecognition'></a>
 
 AMP currently uses an [open-source Facial Recognition
-code](https://github.com/ageitgey/face_recognition){.external-link
-rel="nofollow"} that takes as training input a set of files with images
+code](https://github.com/ageitgey/face_recognition) that takes as training input a set of files with images
 of the face to be recognized. Once trained on those photos, the tool
 processes the video content to find instances of the face in that
 content.
@@ -33,7 +32,7 @@ supplemental file in .zip format. The files should be in a folder with
 the name of the person whose photo are gathered in that folder. When
 using photos from multiple people, each person should have a folder
 named after them with their photos in that folder. The zip file should
-include all folders and should [**not**]{.underline} have a parent
+include all folders and should [**not**] have a parent
 folder for the people folders. For example, if you have photos of
 Abraham Lincoln and Queen Victoria and want them in the same file, you
 create two folders, one named Abraham Lincoln, which should contain
@@ -45,8 +44,7 @@ both at the root level of the zip file.
 Example of workflow using Facial Recognition (with a contact sheet MGM
 for a user-friendly output):
 
-![](attachments/698746670/729448724.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/729448724.png)]
 
 ### Vocabulary Tagging <a id='SupplementalFilesinWorkflows-VocabularyTagging'></a>
 
@@ -67,21 +65,19 @@ identified per line.
 
 Example of Workflow using Vocabulary Tagging:
 
-![](attachments/698746670/729448722.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/729448722.png)]
 
 ### Timecoding Transcripts <a id='SupplementalFilesinWorkflows-TimecodingTranscripts'></a>
 
 [Note: This particular use case is not yet fully supported in AMP 1.0.0
 release, as the Gentle forced alignment does not recognize that the txt
-supplement is in the appropriate format.]{style="color: rgb(255,0,0);"}
+supplement is in the appropriate format.]
 
 It may be that an Item in your collection already has a good transcript,
 but the transcript does not contain time codes. To synchronize the
 transcript with the A/V content during playback, the transcript will
 need the time codes. AMP offers an MGM that uses the [Gentle Forced
-Alignment](https://github.com/lowerquality/gentle){.external-link
-rel="nofollow"} tool that takes as input the audio file and the
+Alignment](https://github.com/lowerquality/gentle) tool that takes as input the audio file and the
 non-timecoded transcript to align both via generating a timecoded
 transcript as output.
 
@@ -90,21 +86,17 @@ Alignment:
 
 \
 
-![](attachments/698746670/736231771.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/736231771.png)]
 
 ## How to provide Supplemental Files to AMP <a id='SupplementalFilesinWorkflows-HowtoprovideSupplementalFilestoAMP'></a>
 
 Supplemental files can be added to AMP both via the [Batch
-Ingest](Uploading-Files-via-Batch-Ingest_683706308.html) process or by
+Ingest](Uploading-Files-via-Batch-Ingest) process or by
 using the UI provided for this purpose (currently in development, but
 mocks
-[here](https://a.stagingcenter.com/collections/sup-files-2.html){.external-link
-rel="nofollow"},
-[here](https://a.stagingcenter.com/collections/sup-files.html){.external-link
-rel="nofollow"} and
-[here](https://a.stagingcenter.com/collections/sup-files-replace.html){.external-link
-rel="nofollow"}).
+[here](https://a.stagingcenter.com/collections/sup-files-2.html),
+[here](https://a.stagingcenter.com/collections/sup-files.html) and
+[here](https://a.stagingcenter.com/collections/sup-files-replace.html)).
 
 When uploading a Supplemental File to AMP, one needs to specify which
 category of file it is: is it training photos for Facial Recognition? A
@@ -142,8 +134,7 @@ Suppose the user is submitting the Content File *Lunchroom Manners* to
 the WF *Test Facial Recognition.* The submission page will look like
 this:
 
-![](attachments/698746670/698746706.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/698746706.png)]
 
 \
 
@@ -154,8 +145,7 @@ uploaded. If there is one and only one, AMP will submit the PF to the WF
 with that SF as input. If, however, there are multiple possible SFs, AMP
 will prompt the user to pick one of the possible options:
 
-![](attachments/698746670/698746709.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/698746709.png)]
 
 Note that this modal page has a toggle on the bottom. This is to help
 when multiple PFs are submitted to the same WF and AMP should use the
@@ -170,15 +160,13 @@ described above to determine which SF to use.
 The Supplemental File node is found under the *Get Data* heading in the
 Workflow Editor:
 
-![](attachments/698746670/736231774.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/736231774.png)]
 
 Once you add that node to the workflow, you specify its attributes on
 the right-hand panel. For instance, for the Transcript, this is how it
 looks like:
 
-![](attachments/698746670/736231779.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/698746670/736231779.png)]
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

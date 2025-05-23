@@ -5,15 +5,14 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Technical Tips for Dev ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-User (dan@portalmedia.com)]{.editor} on May 13, 2021
+User (dan@portalmedia.com)] on May 13, 2021
 
 This is a place for technical notes describing how some problems were
 solved, which may help others who would implement deployments in the
 future.
 
 1.  Problem Solved!! Lombok Installation on Linux
-    ( [AMP-140](https://bugs.dlib.indiana.edu/browse/AMP-140){.external-link
-    rel="nofollow"}) :
+    ( [AMP-140](https://bugs.dlib.indiana.edu/browse/AMP-140)) :
     1.  cp -r the official installation of eclipse from /snap/eclipse/40
         to my own \~/snap/eclipse/40
 
@@ -44,44 +43,43 @@ future.
     turned on, one needs to first get a token then add it to the request
     header, as follows (below ex uses local env, replace localhost with
     test server URL otherwise):
-    1.  GET [[http://localhost:8200/account/authenticate](http://potassium.dlib.indiana.edu:8200/account/authenticate){.external-link
-        rel="nofollow"}, copy the response, which is the token needed
-        below]{style="color: rgb(80,80,80);"}
+    1.  GET [[http://localhost:8200/account/authenticate](http://potassium.dlib.indiana.edu:8200/account/authenticate), copy the response, which is the token needed
+        below]
     2.  [In your request, add Header with key \"Authorization\" and
         value \"Bearer \<token\>\" (\<token\> is the value from above
-        step)]{style="color: rgb(80,80,80);"}
-4.  [Staging environment: update]{style="color: rgb(80,80,80);"}
+        step)]
+4.  [Staging environment: update]
     1.  [Before merging master into staging, check if any of the
         following need to be updated before (and sometimes after) the
-        deploy:]{style="color: rgb(80,80,80);"}
+        deploy:]
         1.  [amppd application
-            properties]{style="color: rgb(80,80,80);"}
-        2.  [galaxy config files]{style="color: rgb(80,80,80);"}
+            properties]
+        2.  [galaxy config files]
         3.  [DB changes that can\'t be picked by spring
-            boot]{style="color: rgb(80,80,80);"}
+            boot]
     2.  [When merging on all 3 repositories, do in the order of galaxy,
         amppd, and ampp-ui. This is due to the dependencies among the 3
-        applications. ]{style="color: rgb(80,80,80);"}
+        applications. ]
     3.  [Monitor Bamboo logs to make sure the depended application is
         successfully deployed before merging the next one. For ex, if
         amppd and galaxy are both merged within a short period, amppd
         might fail to deploy if Galaxy hasn\'t started at the time
-        Bamboo tries to start amppd.]{style="color: rgb(80,80,80);"}
+        Bamboo tries to start amppd.]
 5.  [If symlink for primaryfiles or workflow outputs aren\'t working
     (getting 403 permission denied
-    error)]{style="color: rgb(80,80,80);"}
+    error)]
     1.  [Check symlink and the linked file permission, all parent dirs
-        and file should be www readable]{style="color: rgb(80,80,80);"}
+        and file should be www readable]
     2.  [If that\'s not the cause, it could be selinux issue, a[s
         app_amp in the galaxy directory run \"restorecon -vr .\" to fix
         the
-        issue.]{style="color: rgb(23,43,77);"}]{style="color: rgb(80,80,80);"}
+        issue.]]
 6.  [[Upgrading Galaxy Error: /usr/local/include/Block.h:16:3: error:
     Never include this file directly. Use \<lzma.h\> instead.\
     \# error Never include this file directly. Use \<lzma.h\> instead.\
-    ]{style="color: rgb(23,43,77);"}]{style="color: rgb(80,80,80);"}
+    ]]
     1.  [[**sudo mv /usr/local/include
-        /usr/local/include_old**]{style="color: rgb(23,43,77);"}]{style="color: rgb(80,80,80);"}
+        /usr/local/include_old**]]
 
 \
 

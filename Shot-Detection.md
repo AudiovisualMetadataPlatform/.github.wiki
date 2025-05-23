@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Shot Detection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-53829]{.editor} on Dec 26, 2022
+user-53829] on Dec 26, 2022
 
 -   [Inputs](#ShotDetection-Inputs)
 -   [Output Formats](#ShotDetection-OutputFormats)
@@ -40,7 +40,7 @@ Video file
     detected in AMP JSON format (see below).
 -   *contact_sheets*: [Image of middle frame thumbnails with labels and
     start and end timecodes for all shots
-    detected.]{style="color: rgb(23,43,77);"}
+    detected.]
 
 ## **MGMs in AMP** <a id='ShotDetection-MGMsinAMP'></a>
 
@@ -70,7 +70,7 @@ platform. The AMP implementation uses the shot detection feature only.
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"} for
     an explanation of what each output option means.
 
@@ -90,7 +90,7 @@ the shots and outputs a contact sheet for each video showing a thumbnail
 for each shot along with timecodes, in case the specialist needs to
 reference the video.
 
-#### ***[![](attachments/711721887/711722635.png)]{.confluence-embedded-file-wrapper .confluence-embedded-manual-size} *** <a id='ShotDetection-'></a>
+#### ***[![](attachments/711721887/711722635.png)] *** <a id='ShotDetection-'></a>
 
 Notes:
 
@@ -119,8 +119,7 @@ segments of video as their own thumbnails and includes the timecodes, so
 that the CM can easily skip over these segments and even cut them out
 for access copies.
 
-![](attachments/711721887/711722629.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721887/711722629.png)]
 
 Notes:
 
@@ -291,11 +290,10 @@ Shot detection correctly detects transitions before and after dead air. 
 
 ### Sample output <a id='ShotDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "myvideo.mp4",

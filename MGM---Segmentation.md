@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Segmentation ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Unknown User (lfischer@utexas.edu)]{.editor} on May 13, 2021
+[ Unknown User (lfischer@utexas.edu)] on May 13, 2021
 
 -   [Category description and use
     cases](#MGMSegmentation-Categorydescriptionandusecases)
@@ -34,8 +34,7 @@ need to be handled by another tool, such as ffmpeg.
 
 ### Workflow example: <a id='MGMSegmentation-Workflowexample:'></a>
 
-![](attachments/683706402/683707181.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706402/683707181.png)]
 
 # Output standard <a id='MGMSegmentation-Outputstandard'></a>
 
@@ -59,11 +58,10 @@ gender\" may be specified as either \"male\" or \"female.\"
   segments\[\*\].speakerLabel   string         optional         Speaker label from speaker diarization.
   ----------------------------- -------------- ---------------- ----------------------------------------------------
 
-**JSON schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**JSON schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -208,11 +206,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMSegmentation-Sampleoutput'></a>
 
-**Sample segmentation output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample segmentation output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "media": {
         "filename": "mysong.wav",
@@ -242,8 +239,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## inaSpeechSegmenter <a id='MGMSegmentation-inaSpeechSegmenter'></a>
 
 **Official
-documentation:** [GitHub](https://github.com/ina-foss/inaSpeechSegmenter){.external-link
-rel="nofollow"}
+documentation:** [GitHub](https://github.com/ina-foss/inaSpeechSegmenter)
 
 **Language:** Python
 
@@ -281,8 +277,7 @@ ina to be filtered/altered based on such parameters.
 ### Input formats <a id='MGMSegmentation-Inputformats'></a>
 
 All media formats [accepted by
-ffmpeg](https://www.ffmpeg.org/general.html#Supported-File-Formats_002c-Codecs-or-Features){.external-link
-rel="nofollow"} (wav, mp3, mp4, etc.)
+ffmpeg](https://www.ffmpeg.org/general.html#Supported-File-Formats_002c-Codecs-or-Features) (wav, mp3, mp4, etc.)
 
 ### AMP Implementation notes <a id='MGMSegmentation-AMPImplementationnotes'></a>
 
@@ -301,7 +296,7 @@ processing time.
 
 **inaSpeechSegmenter Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 from inaSpeechSegmenter import Segmenter
 
 seg = Segmenter()
@@ -318,7 +313,7 @@ for s in segmentation:
 
 **inaSpeechSegmentation Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 # Output has been printed in the order start, end, label
 
 0.0 23.76   Music
@@ -352,8 +347,7 @@ for s in segmentation:
 ## pyannote-audio <a id='MGMSegmentation-pyannote-audio'></a>
 
 **Official
-documentation:** [GitHub](https://github.com/pyannote/pyannote-audio/){.external-link
-rel="nofollow"}
+documentation:** [GitHub](https://github.com/pyannote/pyannote-audio/)
 
 **Language:** Python
 
@@ -376,11 +370,10 @@ Requires Python 3.7 on Linux/MacOS
 
 ### Example Usage <a id='MGMSegmentation-ExampleUsage.1'></a>
 
-**pyannote-audio Example**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**pyannote-audio Example**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 import sys, os
 from datetime import datetime
 from pyannote.audio.labeling.extraction import SequenceLabeling
@@ -431,7 +424,7 @@ if __name__ == "__main__":
 
 ### Example Output <a id='MGMSegmentation-ExampleOutput.1'></a>
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 4.65   4.66     Speech 
 4.67    4.68     Speech 
 4.69    4.7  Speech 
@@ -458,8 +451,7 @@ if __name__ == "__main__":
 ## LIUM SpkDiarization <a id='MGMSegmentation-LIUMSpkDiarization'></a>
 
 **Official documentation:** [LIUM
-SpkDiarization](https://projets-lium.univ-lemans.fr/spkdiarization/quick-start/){.external-link
-rel="nofollow"}
+SpkDiarization](https://projets-lium.univ-lemans.fr/spkdiarization/quick-start/)
 
 **Language:** Java, run via command line.
 
@@ -495,14 +487,13 @@ Download JAR (see documentation)
 ### Input formats <a id='MGMSegmentation-Inputformats.1'></a>
 
 All media formats [accepted by
-ffmpeg](https://www.ffmpeg.org/general.html#Supported-File-Formats_002c-Codecs-or-Features){.external-link
-rel="nofollow"} (wav, mp3, mp4, etc.)
+ffmpeg](https://www.ffmpeg.org/general.html#Supported-File-Formats_002c-Codecs-or-Features) (wav, mp3, mp4, etc.)
 
 ### Example Usage <a id='MGMSegmentation-ExampleUsage.2'></a>
 
 **inaSpeechSegmenter Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 $ /usr/bin/java -Xmx2024m -jar ./LIUM_SpkDiarization.jar --fInputMask=./fileName.wav --sOutputMask=./fileName.seg --doCEClustering  fileName
 ```
 
@@ -511,7 +502,7 @@ $ /usr/bin/java -Xmx2024m -jar ./LIUM_SpkDiarization.jar --fInputMask=./fileName
 In addition to start and length of speech segment, this outputs the
 assumed gender of the speaker (M/F) and a speaker number (S0, S1\...)
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 astinPatten 1 0 1004 M S U S0
 astinPatten 1 1004 292 M S U S0
 astinPatten 1 1296 539 M S U S0
@@ -531,8 +522,7 @@ astinPatten 1 12006 372 M S U S0
 # Evaluation summary <a id='MGMSegmentation-Evaluationsummary'></a>
 
 See [Segmentation Analysis Google
-Doc](https://docs.google.com/document/d/1_3YP6rNnuZXwFKtXvztFk0_4x3ATRdXL3XzPjDxdXGw/edit){.external-link
-rel="nofollow"}
+Doc](https://docs.google.com/document/d/1_3YP6rNnuZXwFKtXvztFk0_4x3ATRdXL3XzPjDxdXGw/edit)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

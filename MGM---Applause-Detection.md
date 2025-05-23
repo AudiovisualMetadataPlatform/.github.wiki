@@ -46,11 +46,10 @@ end are timestamps in seconds. The label may be one of \"applause\" or
 
 ### JSON Schema <a id='MGMApplauseDetection-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -119,11 +118,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMApplauseDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
   "media": {
     "filename": "name.wav",
@@ -151,8 +149,7 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 ## Acoustic Classification Segmentation (custom) <a id='MGMApplauseDetection-AcousticClassificationSegmentation(custom)'></a>
 
 **Official documentation:**
-[https://github.com/lizfischer/acoustic-classification-segmentation](https://github.com/lizfischer/acoustic-classification-segmentation){.external-link
-rel="nofollow"}
+[https://github.com/lizfischer/acoustic-classification-segmentation](https://github.com/lizfischer/acoustic-classification-segmentation)
 
 **Language:** Python
 
@@ -179,7 +176,7 @@ Requires ffmpeg, and Python 3 with the following libraries:
 ### Parameters <a id='MGMApplauseDetection-Parameters'></a>
 
 [Input
-formats]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+formats]
 
 mp3, wav, or mp4
 
@@ -190,7 +187,7 @@ directory, it does not take a single file input.
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: bash; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 python run.py -s pretrained/applause-binary-20210203 /path/to/media/folder -o /path/to/output/folder -T 1000 -b
 ```
 
@@ -198,7 +195,7 @@ python run.py -s pretrained/applause-binary-20210203 /path/to/media/folder -o /p
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [
     {
         "label": "non-applause",
@@ -320,14 +317,14 @@ python run.py -s pretrained/applause-binary-20210203 /path/to/media/folder -o /p
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMApplauseDetection-ExampleOutput.1'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Evaluation summary <a id='MGMApplauseDetection-Evaluationsummary'></a>

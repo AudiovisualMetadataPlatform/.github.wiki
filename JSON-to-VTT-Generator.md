@@ -12,8 +12,7 @@
     -   Location: galaxy/tools/vtt_generator/jsonToVtt_adapter.xml calls
         the VTT generator shell script.
     -   This shell script generates the VTT format
-        transcript([https://w3c.github.io/webvtt/](https://w3c.github.io/webvtt/ "Follow link"){.external-link
-        rel="nofollow" style="text-decoration: none;"}) from a Standard
+        transcript([https://w3c.github.io/webvtt/](https://w3c.github.io/webvtt/ "Follow link")) from a Standard
         AMP JSON.
 -   The tool can be invoked from Galaxy UI as other tools.
     -   If the tool is run individually without any other tool, the user
@@ -57,21 +56,15 @@
 |                                                                       |
 | [Unknown User                                                         |
 | (vinitab)](https:/                                                    |
-| /uisapp2.iu.edu/confluence-prd/display/~vinitab){.confluence-userlink |
-| .user-mention username="vinitab" linked-resource-id="685933304"       |
-| linked-resource-version="1" linked-resource-type="userinfo"           |
-| base-url="https://uisapp2.iu.edu/confluence-prd"}  - I think you      |
+| /uisapp2.iu.edu/confluence-prd/display/~vinitab)  - I think you      |
 | flipped the meaning of the two input parameters.                      |
 |                                                                       |
 | \                                                                     |
 |                                                                       |
-| [![](attachments/683706229/683707151.png)]{.confluence-embedded-file-wrapper |
-| .confluence-embedded-manual-size}                                     |
+| [![](attachments/683706229/683707151.png)]                                     |
 |                                                                       |
-| ::: {.smallfont a                                                     |
-| lign="left" style="color: #666666; width: 98%; margin-bottom: 10px;"} |
-| ![](images/icons/contenttypes/comment_16.png){height="16" width="16"  |
-| border="0" align="absmiddle"} Posted by                               |
+| :::  |
+| ![](images/icons/contenttypes/comment_16.png) Posted by                               |
 | 01cf52a5437a635301437a64f55512bb at May 27, 2020 10:46                |
 | :::                                                                   |
 +-----------------------------------------------------------------------+

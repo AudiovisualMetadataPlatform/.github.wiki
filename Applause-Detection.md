@@ -13,13 +13,10 @@
 <!-- -->
 
 -   Source Code
-    -   [https://github.com/AudiovisualMetadataPlatform/applause-detection](https://github.com/AudiovisualMetadataPlatform/applause-detection){.external-link
-        rel="nofollow"}: applause-detection code repository
-        -   [applause-detection.def](https://github.com/AudiovisualMetadataPlatform/applause-detection/blob/master/applause-detection.def "applause-detection.def"){.external-link
-            rel="nofollow" style="text-decoration: underline;"}: the
+    -   [https://github.com/AudiovisualMetadataPlatform/applause-detection](https://github.com/AudiovisualMetadataPlatform/applause-detection): applause-detection code repository
+        -   [applause-detection.def](https://github.com/AudiovisualMetadataPlatform/applause-detection/blob/master/applause-detection.def "applause-detection.def"): the
             singularity definition file used to build the sif file
-        -   [requirements.txt](https://github.com/AudiovisualMetadataPlatform/applause-detection/blob/master/requirements.txt "requirements.txt"){.external-link
-            rel="nofollow" style="text-decoration: underline;"}: all the
+        -   [requirements.txt](https://github.com/AudiovisualMetadataPlatform/applause-detection/blob/master/requirements.txt "requirements.txt"): all the
             required dependencies and their versions
         -   applause-detection/pretrained/applause-binary-20210203: the
             pre-trained binary applause model used in the sif container.
@@ -36,8 +33,7 @@
         extra installation needed.\
         \
 -   Usage: See details on how to install, build, and
-    run @[https://github.com/AudiovisualMetadataPlatform/applause-detectionAll](https://github.com/AudiovisualMetadataPlatform/applause-detectionAll){.external-link
-    rel="nofollow"} de       \
+    run @[https://github.com/AudiovisualMetadataPlatform/applause-detectionAll](https://github.com/AudiovisualMetadataPlatform/applause-detectionAll) de       \
     \
 -   Parameters
     -   \$input_audio: Input audio file in wav format

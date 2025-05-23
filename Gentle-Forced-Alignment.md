@@ -16,13 +16,11 @@ on May 04, 2021
 
 -   Source Code
     -   AMP\'s fork of the Gentle
-        repo: [https://github.com/AudiovisualMetadataPlatform/gentle](https://github.com/AudiovisualMetadataPlatform/gentle){.external-link
-        rel="nofollow"}
+        repo: [https://github.com/AudiovisualMetadataPlatform/gentle](https://github.com/AudiovisualMetadataPlatform/gentle)
         -   Only a slight change was made to the Kaldi installation bash
             script. 
     -   Singularity container to build the Gentle
-        tool: [https://github.com/AudiovisualMetadataPlatform/gentle-singularity](https://github.com/AudiovisualMetadataPlatform/gentle-singularity){.external-link
-        rel="nofollow"}
+        tool: [https://github.com/AudiovisualMetadataPlatform/gentle-singularity](https://github.com/AudiovisualMetadataPlatform/gentle-singularity)
         -   Singularity wrapper around gentle removes the numerous
             dependencies in the build process.  It also removes the need
             to have available port open for the API.   
@@ -37,8 +35,7 @@ on May 04, 2021
         extra installation needed.\
         \
 -   Usage: See details on how to install, build, and
-    run @[https://github.com/AudiovisualMetadataPlatform/gentle](https://github.com/AudiovisualMetadataPlatform/gentle){.external-link
-    rel="nofollow"}      \
+    run @[https://github.com/AudiovisualMetadataPlatform/gentle](https://github.com/AudiovisualMetadataPlatform/gentle)      \
     \
 -   Parameters
     -   \$input_audio_file: Input audio file in wav format

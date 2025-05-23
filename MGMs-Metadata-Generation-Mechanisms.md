@@ -5,7 +5,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGMs (Metadata Generation Mechanisms) ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Lynema, Emily]{.editor} on Sep 07, 2023
+[ Lynema, Emily] on Sep 07, 2023
 
 ## List of MGMs <a id='MGMs(MetadataGenerationMechanisms)-ListofMGMs'></a>
 
@@ -18,7 +18,7 @@
     Alignment](https://uisapp2.iu.edu/confluence-prd/display/AMP/Forced+Alignment){rel="nofollow"}
     1.  Gentle
 3.  [Named Entity
-    Recognition](Named-Entity-Recognition---NER_731710126.html)
+    Recognition](Named-Entity-Recognition---NER)
     1.  AWS Comprehend
     2.  SpaCy
 4.  [Vocabulary

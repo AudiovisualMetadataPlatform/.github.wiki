@@ -11,8 +11,7 @@
 Units can be viewed and edited via the *Unit Details* page. They are
 created by the AMP administrator.\
 
-![](attachments/683706257/730595458.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706257/730595458.png)]
 
 ## **Unit Details** <a id='Units-UnitDetails'></a>
 
@@ -20,7 +19,7 @@ Once you have signed-in to AMP, you will see the Unit Details form. This
 form is pre-populated with the data of the unit that your user account
 is connected to by default. 
 
-![](attachments/683706257/683707100.png)]{.confluence-embedded-file-wrapper}
+![](attachments/683706257/683707100.png)]
 
 The unit name and description fields can be changed by users; however,
 Created By, Date Created, Modified By, and Modified Date fields cannot
@@ -39,20 +38,19 @@ entry displays a title, a brief summary (optional), and basic data. 
 Collections in this section can be disabled and enabled using the toggle
 switch on the right-hand side of the entry.
 
-![](attachments/683706257/683707098.png)]{.confluence-embedded-file-wrapper}
+![](attachments/683706257/683707098.png)]
 
 \
 
 To create a new collection under the Unit, click the \"Create New
 Collection\" button. This will take you to the *Create Collection* page
-( see [Collections](Collections_683706256.html)).\
+( see [Collections](Collections)).\
 
 When the list of collections under a Unit is long, it may be easier to
 use the \"Search\" feature. Click on the \"Search Collections\" button
 and a modal page is displayed:
 
-![](attachments/683706257/683707197.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}\
+![](attachments/683706257/683707197.png)]\
 
 \
 
@@ -62,8 +60,7 @@ listed. 
 
 \
 
-![](attachments/683706257/683707206.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706257/683707206.png)]
 
 \
 

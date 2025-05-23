@@ -37,8 +37,7 @@ resource and these jobs:
 On IU\'s HPC environment, the job scheduling is handled by the SLURM
 software.  It manages resources and runs job in terms of available
 resources and priority.  [It is also highly
-addictive.](https://theinfosphere.org/Slurm){.external-link
-rel="nofollow"} Since there is a single resource, the order the jobs are
+addictive.](https://theinfosphere.org/Slurm) Since there is a single resource, the order the jobs are
 submitted into the SLURM queue makes a huge difference:
 
 +------+------------------+------------+-----------+------------------+
@@ -178,7 +177,7 @@ HPC MGM.
 
 First, Galaxy (or by hand), this command gets run:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ./ina_speech_segmenter.py ../dropbox/ ~/projects/inaspeech_carbonate/01-Chapter_0A_-_Introduction.mp3 /tmp/test2.seg
 ```
 
@@ -188,7 +187,7 @@ from the .mp3 file and place the output in /tmp/test2.seg. 
 In the dropbox, a YAML file (tmp8u48rlln.job) is created with this
 information:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 input_map:
   input: /home/bdwheele/projects/inaspeech_carbonate/01-Chapter_0A_-_Introduction.mp3
 output_map:
@@ -201,7 +200,7 @@ script will then wait for completion, checking every few seconds.
 
 In less than a minute, a cron job will run:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ./hpc_submitter hpc_submitter.ini
 ```
 
@@ -209,7 +208,7 @@ That will see the .job file and submit it to HPC.  The workspace is
 created and the job.sh file is created.  There is a template for each
 tool, and for ina_speech_segmenter, the template is:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 #!/bin/bash
 module load singularity
 exec singularity run --nv \
@@ -221,7 +220,7 @@ exec singularity run --nv \
 
 The french quoted variables are replaced to generate the job.sh:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 #!/bin/bash
 module load singularity
 exec singularity run --nv \
@@ -233,7 +232,7 @@ exec singularity run --nv \
 
 Then the job file is modified to hold the required HPC information:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 hpc:
   finished_file: /N/u/bdwheele/Carbonate/hpc_batch/on_hpc/workspace/wombat-2281849691-1599058616.0142725/finished.out
   input_map:
@@ -254,7 +253,7 @@ is in progress.
 hpc_submitter then calls hpc_queuer on the HPC system which sees that
 the hpc_runner is not in SLURM:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
              70314        dl     bash ninoparu  R   10:44:43      1 dl8
              70365        dl      com  shishuz  R      24:26      1 dl3
@@ -265,7 +264,7 @@ the hpc_runner is not in SLURM:
 
 so this trampoline script is created to launch hpc_runner via SLURM:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 #!/bin/bash
 /geode2/home/u010/bdwheele/Carbonate/hpc_batch/on_hpc/scripts/hpc_runner
 ```
@@ -273,7 +272,7 @@ so this trampoline script is created to launch hpc_runner via SLURM:
 At that point, SLURM is aware of the script and will run it at some
 point:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
              70367        dl hpc_runn bdwheele  R       0:00      1 dl1
              70314        dl     bash ninoparu  R   10:44:54      1 dl8
@@ -286,7 +285,7 @@ point:
 When hpc_runner is finished running the jobs.sh file, the directory
 structure looks like:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 total 256
 drwxrwxr-x 4 bdwheele bdwheele 32768 Sep  2 10:57 .
 drwxrwxr-x 3 bdwheele bdwheele 32768 Sep  2 10:56 ..
@@ -318,7 +317,7 @@ and is renamed to tmp8u48rlln.job.finished so it can be discovered by
 the MGM.  The file now has additional information in it, in the \'job\'
 node:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 hpc:
   finished_file: /N/u/bdwheele/Carbonate/hpc_batch/on_hpc/workspace/wombat-2281849691-1599058616.0142725/finished.out
   input_map:

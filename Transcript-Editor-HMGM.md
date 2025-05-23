@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Transcript Editor HMGM ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 07, 2023
+Emily] on Sep 07, 2023
 
 -   [Inputs](#TranscriptEditorHMGM-Inputs)
 -   [Output Formats](#TranscriptEditorHMGM-OutputFormats)
@@ -35,7 +35,7 @@ transcript format.
 
 [*amp_transcript_corrected* -- the AMP JSON transcript with corrections
 made by the user.\
-]{style="color: rgb(33,37,41);"}
+]
 
 **MGMs in AMP**
 
@@ -93,13 +93,13 @@ use the BBC React Transcript Editor to follow along with each video and
 make the nessisary corrections to the transcripts for more accurate
 captions.
 
-![](attachments/714048064/736231729.png)]{.confluence-embedded-file-wrapper}
+![](attachments/714048064/736231729.png)]
 
 \
 
 ## **AMP JSON Output** <a id='TranscriptEditorHMGM-AMPJSONOutput'></a>
 
-See the output for [Speech-to-Text](Speech-to-Text_711721398.html).
+See the output for [Speech-to-Text](Speech-to-Text).
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

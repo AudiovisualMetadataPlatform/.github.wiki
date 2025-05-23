@@ -6,8 +6,7 @@
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Storage Manager Filesystem Layout ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 This is a work in progress
 
@@ -18,8 +17,7 @@ will be referred here as \$ROOT.  \$ROOT is installation-specific, so
 the Storage Manager should be configurable for the storage to be rooted
 at any path.
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-info
-.confluence-information-macro-icon}
+[]
 
 For the IU instances, \$ROOT must not reside on the same filesystem as
 the system root.  IU VMs are limited to 40G for a system volume, and
@@ -40,7 +38,7 @@ on a single POSIX-style filesystem.  This provides several advantages:
 
 The directory structure rooted at \$ROOT and has this structure:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 $ROOT
 ├── data
 │   └── ... managed files ...
@@ -84,7 +82,7 @@ like the following (or completely different):
 The \$WORKING hierarchy is where the MGM Adapters will store their
 work-in-progress files, state information or whatever:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 $WORKING
 ├── job-0001
 │   ├── node-0001
@@ -214,10 +212,8 @@ they share a common group.
 |                                                                       |
 | Brian reports this was part of his original design that was not used. |
 |                                                                       |
-| ::: {.smallfont a                                                     |
-| lign="left" style="color: #666666; width: 98%; margin-bottom: 10px;"} |
-| ![](images/icons/contenttypes/comment_16.png){height="16" width="16"  |
-| border="0" align="absmiddle"} Posted by elynema at Sep 05, 2023 16:45 |
+| :::  |
+| ![](images/icons/contenttypes/comment_16.png) Posted by elynema at Sep 05, 2023 16:45 |
 | :::                                                                   |
 +-----------------------------------------------------------------------+
 

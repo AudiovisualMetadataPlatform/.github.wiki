@@ -69,13 +69,11 @@ results are described in more detail on each MGM category wiki page:
 # Using the MGM Evaluation Module <a id='MGMEvaluation-UsingtheMGMEvaluationModule'></a>
 
 The MGM Evaluation [home
-page](https://amp.dlib.indiana.edu/#/mgm-evaluation){.external-link
-rel="nofollow"} (\"All MGMs\" under MGM Evaluation in header navigation)
+page](https://amp.dlib.indiana.edu/#/mgm-evaluation) (\"All MGMs\" under MGM Evaluation in header navigation)
 shows all MGM categories with ground truth tests. Click \"View\" for any
 category to conduct a new test or review results of previous tests. 
 
-![](attachments/722994396/725156185.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/722994396/725156185.png)]
 
 On each MGM category page, you can read a description of the MGM
 category and see available MGMs in AMP. If ground truth tests have been
@@ -92,8 +90,7 @@ and to download a template for creating ground truth data for each MGM
 output file you want to test. (You can find more detail on each of these
 tests and how to create ground truth on each MGM category\'s wiki page.)
 
-![](attachments/722994396/725156189.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/722994396/725156189.png)]
 
 After you have created your ground truth data, you will be ready to
 select your test and proceed. Select the radio button for the test you
@@ -121,8 +118,7 @@ Follow the guidance in the parameter box to determine what value to set
 for each parameter. Additional guidance may be found on each MGM
 category\'s wiki page.
 
-![](attachments/722994396/725156245.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/722994396/725156245.png)]
 
 \
 
@@ -143,8 +139,7 @@ select the checkboxes for each MGM output, a corresponding row is added
 to the table below in the next step, \"Upload or Select Ground Truth
 Data.\"
 
-![](attachments/722994396/725156256.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/722994396/725156256.png)]
 
 \
 
@@ -241,8 +236,7 @@ on creating ground truth and interpreting scores for specific tests.
 Generally, the process you will use for ground truth testing will look
 like this:
 
-![](attachments/722994396/725156407.jpg)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/722994396/725156407.jpg)]
 
 1.  Create ground truth data for a media file in a structured format,
     like CSV or JSON.

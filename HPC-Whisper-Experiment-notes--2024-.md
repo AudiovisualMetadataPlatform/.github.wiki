@@ -30,7 +30,7 @@ for HPC stuff.
 WIth something sitting on the server side of things, whisper jobs are
 submitted via `hpc_whisper_client`  which has these args:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 usage: hpc_whisper_client.py [-h] [--debug] [--engine {whisper,faster_whisper}] [--model {tiny,base,small,medium,large}] [--device {cpu,cuda}] [--vad] [--language LANGUAGE]
                              [--hpcuser HPCUSER] [--hpchost HPCHOST] [--hpcscript HPCSCRIPT] [--scpuser SCPUSER] [--scphost SCPHOST]
                              infile [infile ...] outdir
@@ -58,7 +58,7 @@ optional arguments:
 
 When the user runs the script
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ~/iu_hpc_processing/hpc_whisper_client.py --model=small --engine=whisper  --device=cpu --scpuser=app_amphpc ../source2/gettysburg.wav /tmp/output
 ```
 
@@ -70,7 +70,7 @@ decide how to split up the requested files into the appropriate size
 batches.  This blob is sent to the `hpc_service`  script via STDIN.  The
 JSON for the above command would look like:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {
     "function": "whisper",
     "params": {
@@ -115,7 +115,7 @@ In the above example, the content is only a few minutes long so a job
 with a 9-hour time limit is submitted with a driver script like this as
 a single batch in a single slurm job:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 #!/bin/bash
 #SBATCH -J job-1706281910.538736-whisper-0-64
 #SBATCH -A r00652
@@ -179,7 +179,7 @@ each batch and each thread will:
 In addition to the standard JSON, job-based metadata is inserted for
 processing statistics:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
     "_job": {
         "runtime": 68.45356750488281,
         "media_duration": 183.04,
@@ -351,23 +351,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | hallucination |
 |            |        |               |               | s/mishearings |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BA            |
 |            |        |               |               | SE: nation so |
 |            |        |               |               |  conceived  a |
@@ -393,23 +380,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: r       |
 |            |        |               |               | ather, to be  |
 |            |        |               |               | dedicated her |
@@ -432,23 +406,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: today   |
 |            |        |               |               | . Waterston a |
 |            |        |               |               | lso is * **** |
@@ -490,12 +451,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | erEmojiRedire |
 |            |        |               |               | ctor "slightl |
 |            |        |               |               | y smiling fac |
-|            |        |               |               | e"){.emoticon |
-|            |        |               |               | .e            |
-|            |        |               |               | moticon-1f642 |
-|            |        |               |               | emo           |
-|            |        |               |               | ji-id="1f642" |
-|            |        |               |               | border="0"}   |
+|            |        |               |               | e")   |
 +------------+--------+---------------+---------------+---------------+
 | Faster     | Small  | 3.95% (1.31%) | 93.01%        | ::::::: co    |
 |            |        |               | (98.17%)      | ntent-wrapper |
@@ -506,23 +462,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | where it      |
 |            |        |               |               | wasn\'t there |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | B             |
 |            |        |               |               | ASE: for Unio |
 |            |        |               |               | n war       d |
@@ -547,23 +490,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: portray |
 |            |        |               |               | ed President  |
 |            |        |               |               | ******* Linco |
@@ -611,23 +541,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | text.   One   |
 |            |        |               |               | hallucination |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: cannot  |
 |            |        |               |               |  dedicate, we |
 |            |        |               |               |  cannot conse |
@@ -659,23 +576,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | h             |
 |            |        |               |               | allucination: |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BAS           |
 |            |        |               |               | E: this but i |
 |            |        |               |               | n a larger se |
@@ -713,23 +617,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | big           |
 |            |        |               |               | hallucination |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: the pe  |
 |            |        |               |               | ople  for the |
 |            |        |               |               |  people  shal |
@@ -788,23 +679,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | chopped off   |
 |            |        |               |               | the end\...   |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | B             |
 |            |        |               |               | ASE: portraye |
 |            |        |               |               | d President L |
@@ -830,23 +708,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: for     |
 |            |        |               |               | the people  s |
 |            |        |               |               | hall not peri |
@@ -963,23 +828,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | whole         |
 |            |        |               |               | sentence..    |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BASE: nation  |
 |            |        |               |               | so conceived  |
 |            |        |               |               | and so ****** |
@@ -1002,23 +854,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BA            |
 |            |        |               |               | SE: rather, t |
 |            |        |               |               | o be dedicate |
@@ -1066,23 +905,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BA            |
 |            |        |               |               | SE: Actor Sam |
 |            |        |               |               |  Waterston re |
@@ -1141,23 +967,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | Truncated     |
 |            |        |               |               | transcript    |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BA            |
 |            |        |               |               | SE: proper th |
 |            |        |               |               | at we should  |
@@ -1182,23 +995,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | :::           |
 |            |        |               |               | ::::          |
 |            |        |               |               |               |
-|            |        |               |               | :::: {.code   |
-|            |        |               |               | .panel .pdl s |
-|            |        |               |               | tyle="border- |
-|            |        |               |               | width: 1px;"} |
-|            |        |               |               | ::: {.codeC   |
-|            |        |               |               | ontent .panel |
-|            |        |               |               | Content .pdl} |
+|            |        |               |               | ::::  |
+|            |        |               |               | :::  |
 |            |        |               |               | ```           |
-|            |        |               |               |  {.syntaxhigh |
-|            |        |               |               | lighter-pre s |
-|            |        |               |               | yntaxhighligh |
-|            |        |               |               | ter-params="b |
-|            |        |               |               | rush: java; g |
-|            |        |               |               | utter: false; |
-|            |        |               |               |  theme: Confl |
-|            |        |               |               | uence" theme= |
-|            |        |               |               | "Confluence"} |
+|            |        |               |               |   |
 |            |        |               |               | BA            |
 |            |        |               |               | SE: a new bir |
 |            |        |               |               | th of freedom |
@@ -1371,7 +1171,7 @@ number of \"pointless\" differences. 
 
 Here are the overall statistics:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 Base File: /srv/scratch/harry_potter_test/harry_potter_1.json
 Comp File: /srv/scratch/harry_potter_test/All_Chapters.json
 
@@ -1392,13 +1192,13 @@ Edit Stats:
 
 That\'s surprisingly good.  Many of the differences are Britishisms.
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 BASE: mrs dursley of number four privet drive were proud to say that they were 
 COMP: mrs dursley of no     4    privet drive were proud to say **** they were 
 EDIT:                SSSSSS SSSS                                DDDD          
 ```
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 BASE: although he did have a very large mustache  mrs dursley was thin and 
 COMP: although he did have a very large moustache mrs dursley was thin and 
 EDIT:                                   SSSSSSSSS                         
@@ -1406,13 +1206,13 @@ EDIT:                                   SSSSSSSSS
 
 Of course, things like dialects are a little iffy
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 BASE: muggles sssorry sobbed hagrid taking out a large spotted handkerchief and 
 COMP: muggles sorry   subbed hagrid taken  out a large spotted handkerchief and 
 EDIT:         SSSSSSS SSSSSS        SSSSSS                                      
 ```
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 BASE: little harry off ter live with muggles yes yes its all very sad but get a 
 COMP: little harry off to  live with muggles yes yes its all very sad but get a 
 EDIT:                  SSS                                                     

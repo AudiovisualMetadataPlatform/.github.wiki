@@ -44,8 +44,7 @@ on Nov 19, 2019
 
 -   Output
     -   Json file conforming to schema located
-        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Entity+Extraction](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Entity+Extraction){.external-link
-        rel="nofollow"}
+        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Entity+Extraction](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Entity+Extraction)
 
 \
 

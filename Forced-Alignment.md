@@ -59,7 +59,7 @@ chunks of speech, which the BBC editor did not align with time codes.
 The CM wants the resulting transcript to go through Forced Alignment to
 correct the problems.
 
-![](attachments/712934030/732923163.png)]{.confluence-embedded-file-wrapper}
+![](attachments/712934030/732923163.png)]
 
 \
 
@@ -67,11 +67,10 @@ correct the problems.
 
 ## **AMP JSON Output** <a id='ForcedAlignment-AMPJSONOutput'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
  
 }
@@ -79,11 +78,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='ForcedAlignment-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
 
 }

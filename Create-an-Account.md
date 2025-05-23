@@ -6,20 +6,18 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Create an Account ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 07, 2023
+Emily] on Sep 07, 2023
 
 If this is your first time using AMP or you are not currently logged in,
 you will be directed to the Sign In page upon visiting the AMP URL. To
 get started with AMP you will first need to create an account.
 
-![](attachments/683706259/683707138.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706259/683707138.png)]
 
 Below the orange "Sign In" button you will see a link to sign up for an
 account. The link will then take you to the account registration page.
 
-![](attachments/683706259/683707145.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706259/683707145.png)]
 
 Register your account with AMP by entering your first name, last name,
 email address, and desired password into the appropriately labeled
@@ -41,8 +39,7 @@ email and password you provided during registration.
 
 \
 
-![](attachments/683706259/766345310.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706259/766345310.png)]
 
 ## For System Administrators <a id='CreateanAccount-ForSystemAdministrators'></a>
 
@@ -51,8 +48,7 @@ configured as the adminEmail for AMP will receive an email with a link
 to approve the user. Note that the user approval page will not load
 properly in Firefox (the buttons do not render); please use Chrome.
 
-![](attachments/683706259/766345314.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/683706259/766345314.png)]
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

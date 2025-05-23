@@ -27,8 +27,7 @@
 -   Dependencies
     -   The python script uses the inaSpeechSegmenter tool. The source
         code, dependencies, and documentation can be found
-        here: [https://github.com/ina-foss/inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter){.external-link
-        rel="nofollow" style="text-decoration: none;"}.\
+        here: [https://github.com/ina-foss/inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter).\
         \
 -   Installation:\
             \$ pip install tensorflow-gpu \# if you wish GPU
@@ -53,8 +52,7 @@
 
 -   Output
     -   Json file conforming to schema located
-        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation){.external-link
-        rel="nofollow" style="text-decoration: none;"}
+        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation)
 
 \
 

@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Applause Detection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-53829]{.editor} on Dec 23, 2022
+user-53829] on Dec 23, 2022
 
 -   [Inputs](#ApplauseDetection-Inputs)
 -   [Output Formats](#ApplauseDetection-OutputFormats)
@@ -21,7 +21,7 @@ user-53829]{.editor} on Dec 23, 2022
 [Applause detection classifies segments of sound as "applause" or
 "non-applause." When used in combination with audio segmentation, this
 MGM can be useful for finding start and end times of musical works or
-other types of performances.]{style="color: rgb(0,0,0);"}
+other types of performances.]
 
 ## **Inputs** <a id='ApplauseDetection-Inputs'></a>
 
@@ -32,10 +32,10 @@ Audio** MGM)
 
 -   [*amp_applause_segments*: [ Audio segments labeled as applause or
     non-applause with timecodes in AMP JSON format (see details
-    below).]{style="color: rgb(33,37,41);"}]{style="color: rgb(33,37,41);"}
+    below).]]
 -   [[[*avalon_applause_sme*: Applause and non-applause segments in XML
     format for ingest into the Avalon system\'s structural metadata
-    editor.]{style="color: rgb(33,37,41);"}]{style="color: rgb(23,43,77);"}]{style="color: rgb(33,37,41);"}
+    editor.]]]
 
 ## **MGMs in AMP** <a id='ApplauseDetection-MGMsinAMP'></a>
 
@@ -60,7 +60,7 @@ start and end timecodes for each.
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.]{style="color: rgb(64,64,64);"} See [Tips for Creating a
+    on.] See [Tips for Creating a
     Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"} for
     an explanation of what each output option means.
 
@@ -78,8 +78,7 @@ applause detection and both outputs in a combined CSV file that they can
 use to easily scrub to where applause or music are present to index the
 performance.
 
-![](attachments/711721703/711722446.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721703/711722446.png)]
 
 Notes:
 
@@ -107,8 +106,7 @@ chapters in Avalon's structural editor.
 
 \
 
-![](attachments/711721703/711722448.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/711721703/711722448.png)]
 
 Notes:
 
@@ -122,9 +120,9 @@ Notes:
 ## **Evaluating Speech-to-text MGMs** <a id='ApplauseDetection-EvaluatingSpeech-to-textMGMs'></a>
 
 [There is one test in the AMP MGM Evaluation module for evaluating the
-accuracy of applause detection.]{style="color: rgb(23,43,77);"}
+accuracy of applause detection.]
 
-### [Precision/Recall of Applause/Non-applause and Time Codes]{style="color: rgb(23,43,77);"} <a id='ApplauseDetection-Precision/RecallofApplause/Non-applauseandTimeCodes'></a>
+### [Precision/Recall of Applause/Non-applause and Time Codes] <a id='ApplauseDetection-Precision/RecallofApplause/Non-applauseandTimeCodes'></a>
 
 [This test inputs a structured list of timestamp ranges and labels
 ("applause" or "non-applause")  and compares it to the Applause
@@ -132,17 +130,17 @@ Detection output to find true positives, false positives, and false
 negatives, matching on both time ranges and labels. Notes may be
 included in a separate column in the ground truth to assist with
 qualitative review\--these will not be incorporated into the
-scoring.]{style="color: rgb(23,43,77);"}
+scoring.]
 
-#### [Parameters]{style="color: rgb(23,43,77);"} <a id='ApplauseDetection-Parameters'></a>
+#### [Parameters] <a id='ApplauseDetection-Parameters'></a>
 
 [*Analysis threshold*: the number of seconds buffer (float) for counting
 a true positive (match between the ground truth and MGM output). For
 example, a 2-second threshold will consider a GT and MGM text a match if
 both the start and end times for each fall within 2 seconds of each
-other.]{style="color: rgb(23,43,77);"}
+other.]
 
-#### [Scores generated]{style="color: rgb(23,43,77);"} <a id='ApplauseDetection-Scoresgenerated'></a>
+#### [Scores generated] <a id='ApplauseDetection-Scoresgenerated'></a>
 
 -   Total GT segments of applause/non-applause
 -   Total MGM segments of applause/non-applause
@@ -275,11 +273,10 @@ Key metrics
 
 ### Sample output <a id='ApplauseDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample Output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
   "media": {
     "filename": "name.wav",

@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Speech-to-text ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying]{.editor} on Jun 01, 2022
+by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMSpeechtotext-Categorydescriptionandusecases)
@@ -19,7 +19,7 @@ by [ Feng, Ying]{.editor} on Jun 01, 2022
     -   [Mozilla DeepSpeech](#MGMSpeechtotext-MozillaDeepSpeech)
     -   [PocketSphinx/CMUSphinx](#MGMSpeechtotext-PocketSphinx/CMUSphinx)
 
-# [Category description and use cases]{style="color: rgb(0,0,0);"} <a id='MGMSpeechtotext-Categorydescriptionandusecases'></a>
+# [Category description and use cases] <a id='MGMSpeechtotext-Categorydescriptionandusecases'></a>
 
 Speech-to-text (STT) MGMs produce a transcription of speech in an audio
 file. None of these tools generate 100% accurate transcripts, but
@@ -37,10 +37,9 @@ music. If necessary, the audio file is split into segments of speech. A
 new file composed of only the speech segments is sent through a
 speech-to-text MGM to generate transcripts. If necessary, timestamps are
 adjusted to restore original segments of silence and
-music.]{style="color: rgb(23,43,77);"}
+music.]
 
-[[![](attachments/683706415/683707187.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}]{style="color: rgb(23,43,77);"}
+[[![](attachments/683706415/683707187.png)]]
 
 ## Output standard <a id='MGMSpeechtotext-Outputstandard'></a>
 
@@ -66,11 +65,10 @@ music.]{style="color: rgb(23,43,77);"}
 
 ### JSON Schema <a id='MGMSpeechtotext-JSONSchema'></a>
 
-**Schema**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Schema**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {
     "$schema": "http://json-schema.org/schema#",
     "type": "object",
@@ -202,11 +200,10 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 
 ### Sample output <a id='MGMSpeechtotext-Sampleoutput'></a>
 
-**Sample output**[[ ]{.expand-control-icon .icon}[Expand
-source]{.expand-control-text}]{.collapse-source .expand-control
-style="display:none;"}[]{.collapse-spinner-wrapper}
+**Sample output**[[ ][Expand
+source]][]
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence; collapse: true" theme="Confluence"}
+``` 
 {      
     "media": {
             "filename": "myfile.wav",
@@ -235,15 +232,13 @@ style="display:none;"}[]{.collapse-spinner-wrapper}
 }
 ```
 
-# [Recommended tool(s)]{style="font-size: 24.0px;letter-spacing: -0.01em;"} <a id='MGMSpeechtotext-Recommendedtool(s)'></a>
+# [Recommended tool(s)] <a id='MGMSpeechtotext-Recommendedtool(s)'></a>
 
 ##  AWS Transcribe <a id='MGMSpeechtotext-AWSTranscribe'></a>
 
-**URL: **[[https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/){.external-link
-rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}**\
+**URL: **[[https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/)]**\
 Official documentation:** [AWS Transcribe Developer
-Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints){.external-link
-rel="nofollow"}
+Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation'></a>
 
@@ -259,19 +254,18 @@ rel="nofollow"}
 +---------+------------------------------------------------------------+
 | **      | ["supports both 16 kHz and 8kHz audio streams, and         |
 | Input** | multiple audio encodings, including WAV, MP3, MP4 and      |
-|         | FLAC." (from FAQ)]{style="color: rgb(0,0,0);"}             |
+|         | FLAC." (from FAQ)]             |
 +---------+------------------------------------------------------------+
 | **O     | \- JSON file (ex.                                          |
 | utput** | [https://docs.aws.amazon.com/transcribe/latest/dg          |
 |         | /getting-started-cli.html](https://docs.aws.amazon.com/tra |
-|         | nscribe/latest/dg/getting-started-cli.html){.external-link |
-|         | rel="nofollow"})\                                          |
+|         | nscribe/latest/dg/getting-started-cli.html))\                                          |
 |         | - Word-level objects w/ timestamp, confidence\             |
 |         | - There are third-party libraries for converting AWS       |
 |         | Transcribe JSON to VTT and TTML                            |
 +---------+------------------------------------------------------------+
 | **      | [- Yes\                                                    |
-| Speaker | ]{style="color: rgb(0,0,0);"}[- "You can specify that      |
+| Speaker | ][- "You can specify that      |
 | diariza | Amazon Transcribe identify between 2 and 10 speakers in    |
 | tion/id | the audio clip. You get the best performance when the      |
 | entific | number of speakers that you ask to identify matches the    |
@@ -279,12 +273,11 @@ rel="nofollow"}
 |         | page)\                                                     |
 |         | - Supports channel                                         |
 |         | identif                                                    |
-|         | ication]{style="color: rgb(0,0,0);letter-spacing: 0.0px;"} |
+|         | ication] |
 +---------+------------------------------------------------------------+
 | **La    | [English, French, German, Italian, Korean, Portuguese,     |
 | nguages | Spanish](https://docs.aws.amazon.                          |
-| Supp    | com/transcribe/latest/dg/how-it-works.html){.external-link |
-| orted** | rel="nofollow"}                                            |
+| Supp    | com/transcribe/latest/dg/how-it-works.html)                                            |
 +---------+------------------------------------------------------------+
 | **Other | \                                                          |
 | fea     |                                                            |
@@ -292,11 +285,10 @@ rel="nofollow"}
 +---------+------------------------------------------------------------+
 | *       | [[Yes, supports files 50kb or                              |
 | *Custom | less](https://docs.aws.amazon.com/transcribe/              |
-| vocab   | latest/dg/how-it-works.html#how-vocabulary){.external-link |
-| ulary** | rel="nofollow"}]{style="color: rgb(0,128,0);"}             |
+| vocab   | latest/dg/how-it-works.html#how-vocabulary)]             |
 +---------+------------------------------------------------------------+
 | **Prog  | [.NET, Go, Java, Javascript, PHP, Python and               |
-| ramming | Ruby]{style="color: rgb(0,0,0);"}                          |
+| ramming | Ruby]                          |
 | lang    |                                                            |
 | uages** |                                                            |
 +---------+------------------------------------------------------------+
@@ -311,25 +303,25 @@ rel="nofollow"}
 |         | machine-learning/artificial-intelligence technologies."    |
 |         | "Only authorized employees will have access to your        |
 |         | content that is processed by Amazon                        |
-|         | Transcribe."]{style="color: rgb(0,0,0);"}                  |
+|         | Transcribe."]                  |
 +---------+------------------------------------------------------------+
 
 ### Evaluation <a id='MGMSpeechtotext-Evaluation'></a>
 
 +---------+------------------------------------------------------------+
 | **Input | [16 kHz and 8kHz WAV, MP3, MP4 and                         |
-| fo      | FLAC]{style="color: rgb(0,0,0);"}                          |
+| fo      | FLAC]                          |
 | rmats** |                                                            |
 +---------+------------------------------------------------------------+
 | *       | [JSON output needs to be reshaped by script into text or   |
 | *Output | VTT formats for use in                                     |
-| fo      | production.]{style="color: rgb(0,0,0);"}                   |
+| fo      | production.]                   |
 | rmats** |                                                            |
 +---------+------------------------------------------------------------+
 | **Acc   | [58% average accuracy (or 42% WER) across our              |
-| uracy** | samples]{style="color: rgb(0,0,0);"}                       |
+| uracy** | samples]                       |
 +---------+------------------------------------------------------------+
-| **Pro   | [.22x-real-time]{style="color: rgb(0,0,0);"}               |
+| **Pro   | [.22x-real-time]               |
 | cessing |                                                            |
 | time**  |                                                            |
 +---------+------------------------------------------------------------+
@@ -360,38 +352,36 @@ rel="nofollow"}
 +---------+------------------------------------------------------------+
 | **Su    | [AWS offers detailed API documentation for Transcribe.     |
 | pport** | Logs can be generated for jobs to assess success or        |
-|         | completion of jobs.]{style="color: rgb(0,0,0);"}           |
+|         | completion of jobs.]           |
 +---------+------------------------------------------------------------+
 | **Inte  | [AWS makes it easy to integrate Transcribe into a pipeline |
 | gration | of other AWS services, such as S3 for storage and          |
 | capabil | Comprehend for NLP. If not using S3 for primary storage,   |
 | ities** | assets must still be transferred to S3 in order to run     |
-|         | them through Transcribe.]{style="color: rgb(0,0,0);"}      |
+|         | them through Transcribe.]      |
 +---------+------------------------------------------------------------+
 | **Tra   | [Accuracy would likely benefit from using custom           |
 | ining** | vocabularies, but they would need to be created custom for |
 |         | each group of like materials.                              |
-|         | ]{style="color: rgb(0,0,0);"}                              |
+|         | ]                              |
 +---------+------------------------------------------------------------+
 
 **Notes:**[ AWS returns diarization data in addition to speech-to-text.
 The AWS adapter should output both STT JSON (see schema above) and
-]{style="letter-spacing: 0.0px;"}[diarization/segmentation
-JSON](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation#MGM-Segmentation-Outputstandard){.external-link
-rel="nofollow" style="letter-spacing: 0.0px;"}[. See below for
-details. ]{style="letter-spacing: 0.0px;"}[Accuracy would likely benefit
+][diarization/segmentation
+JSON](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation#MGM-Segmentation-Outputstandard)[. See below for
+details. ][Accuracy would likely benefit
 from using [custom
-vocabularies](https://docs.aws.amazon.com/transcribe/latest/dg/how-vocabulary.html){.external-link
-rel="nofollow"}, but they would need to be created custom for each group
-of like materials.]{style="letter-spacing: 0.0px;"}
+vocabularies](https://docs.aws.amazon.com/transcribe/latest/dg/how-vocabulary.html), but they would need to be created custom for each group
+of like materials.]
 
-### [See ]{style="letter-spacing: 0.0px;"}[Adapters](MGM-Adapters) <a id='MGMSpeechtotext-SeeAdapters'></a>
+### [See ][Adapters](MGM-Adapters) <a id='MGMSpeechtotext-SeeAdapters'></a>
 
-### [Example Usage]{style="letter-spacing: 0.0px;"} <a id='MGMSpeechtotext-ExampleUsage'></a>
+### [Example Usage] <a id='MGMSpeechtotext-ExampleUsage'></a>
 
 **AWS Transcribe Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [Tested through the AWS Console]
 ```
 
@@ -399,7 +389,7 @@ of like materials.]{style="letter-spacing: 0.0px;"}
 
 **AWS Transcribe Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 {
     "jobName": "Student-admin_forum",
     "accountId": "751719168081",
@@ -880,8 +870,7 @@ of like materials.]{style="letter-spacing: 0.0px;"}
 
 ## Kaldi <a id='MGMSpeechtotext-Kaldi'></a>
 
-**URL: **[[https://github.com/kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi){.external-link
-rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+**URL: **[[https://github.com/kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi)]
 
 Official documentation:  Kaldi Documentation \| [HIPSTAS Kaldi
 instance]{rel="nofollow"}
@@ -907,13 +896,10 @@ instance]{rel="nofollow"}
 |                                  | ription-workflow-part-1/](https: |
 |                                  | //americanarchivepb.wordpress.co |
 |                                  | m/2018/06/13/aapb-transcription- |
-|                                  | workflow-part-1/){.external-link |
-|                                  | rel="nofoll                      |
-|                                  | ow"}]{style="color: rgb(17,85,20 |
-|                                  | 4);text-decoration: underline;"} |
+|                                  | workflow-part-1/)] |
 |                                  | for an example)                  |
 +----------------------------------+----------------------------------+
-| **Speaker                        | [No]{style="color: rgb(0,0,0);"} |
+| **Speaker                        | [No] |
 | diarization/identification**     |                                  |
 +----------------------------------+----------------------------------+
 | **Languages Supported**          | English                          |
@@ -930,7 +916,7 @@ instance]{rel="nofollow"}
 | **Privacy/Access**               | [Will inherit whatever security  |
 |                                  | protocols IU requires in IT      |
 |                                  | syste                            |
-|                                  | ms.]{style="color: rgb(0,0,0);"} |
+|                                  | ms.] |
 +----------------------------------+----------------------------------+
 
 ### Evaluation <a id='MGMSpeechtotext-Evaluation.1'></a>
@@ -975,7 +961,7 @@ instance]{rel="nofollow"}
 | **S      | Open source community. Support is only via goodwill from  |
 | upport** | the community. Kaldi has an active community forum.       |
 +----------+-----------------------------------------------------------+
-| **Int    | [N/A]{style="color: rgb(0,0,0);"}                         |
+| **Int    | [N/A]                         |
 | egration |                                                           |
 | capabi   |                                                           |
 | lities** |                                                           |
@@ -992,36 +978,34 @@ instance]{rel="nofollow"}
 |          | news, theater, etc.).                                     |
 +----------+-----------------------------------------------------------+
 
-### [Installation & requirements]{style="letter-spacing: 0.0px;"} <a id='MGMSpeechtotext-Installation&requirements'></a>
+### [Installation & requirements] <a id='MGMSpeechtotext-Installation&requirements'></a>
 
 Our version of Kaldi runs using Docker
 
 `docker pull hipstas/kaldi-pop-up-archive `
 
-### [Example Usage]{style="letter-spacing: -0.006em;"} <a id='MGMSpeechtotext-ExampleUsage.1'></a>
+### [Example Usage] <a id='MGMSpeechtotext-ExampleUsage.1'></a>
 
 See also this [full
-walkthrough](https://drive.google.com/drive/folders/1o-iO1ciBbUprTA9o5MWlKtdNuUyGyuDJ){.external-link
-rel="nofollow"} on Google Drive
+walkthrough](https://drive.google.com/drive/folders/1o-iO1ciBbUprTA9o5MWlKtdNuUyGyuDJ) on Google Drive
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: bash; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 Example Output
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 # Other evaluated tools <a id='MGMSpeechtotext-Otherevaluatedtools'></a>
 
 ## Google Cloud STT <a id='MGMSpeechtotext-GoogleCloudSTT'></a>
 
-**URL:** [[https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/){.external-link
-rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+**URL:** [[https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/)]
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation.2'></a>
 
@@ -1031,8 +1015,8 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
   **Input**                                Supported encodings: FLAC, LINEAR16, MULAW, AMR, AMR_WB, OGG_OPUS, SPEEX_WITH_HEADER_BYTE
   **Output**                               JSON
   **Speaker diarization/identification**   Yes (Beta)
-  **Languages Supported**                  [120 languages and dialects](https://cloud.google.com/speech-to-text/docs/languages){.external-link rel="nofollow"}
-  **Custom vocabulary**                    [Yes, up to 500 phrases per request, 10,000 total characters per request, 100 characters per phrase](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints){.external-link rel="nofollow"}
+  **Languages Supported**                  [120 languages and dialects](https://cloud.google.com/speech-to-text/docs/languages)
+  **Custom vocabulary**                    [Yes, up to 500 phrases per request, 10,000 total characters per request, 100 characters per phrase](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
   **Programming languages**                REST API (easy from many languages). Libraries for C#, Go, Java, Node.js, PHP, Python, Ruby
   **Privacy/Access**                       Google offers a lower rate for opting in to data logging, but they are not specific about uses of the data
   ---------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -1045,8 +1029,7 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
 | ormats** | each:                                                     |
 |          | [https://cl                                               |
 |          | oud.google.com/speech-to-text/docs/encoding](https://clou |
-|          | d.google.com/speech-to-text/docs/encoding){.external-link |
-|          | rel="nofollow"}                                           |
+|          | d.google.com/speech-to-text/docs/encoding)                                           |
 +----------+-----------------------------------------------------------+
 | **Output | JSON with word-level timestamps, and \"sentence\"-level   |
 | f        | confidence (ability to enable word confidence). JSON      |
@@ -1101,14 +1084,11 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
 |          | vocabularies, but does offer \"phrase hints\"             |
 +----------+-----------------------------------------------------------+
 
-## [Mozilla DeepSpeech]{style="font-size: 20.0px;letter-spacing: -0.01em;"} <a id='MGMSpeechtotext-MozillaDeepSpeech'></a>
+## [Mozilla DeepSpeech] <a id='MGMSpeechtotext-MozillaDeepSpeech'></a>
 
-**URL: **[https://github.com/mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech){.external-link
-rel="nofollow"} & [https://research.mozilla.org/machine-learning/](https://research.mozilla.org/machine-learning/){.external-link
-rel="nofollow"}\
+**URL: **[https://github.com/mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) & [https://research.mozilla.org/machine-learning/](https://research.mozilla.org/machine-learning/)\
 **Official
-documentation: **[https://github.com/mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech){.external-link
-rel="nofollow" style="letter-spacing: 0.0px;"}
+documentation: **[https://github.com/mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech)
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation.3'></a>
 
@@ -1121,7 +1101,7 @@ rel="nofollow" style="letter-spacing: 0.0px;"}
   **Languages Supported**                  English
   **Custom vocabulary**                    Yes
   **Training data**                        Global Speech dataset (from Common Voices project\--diverse range of voices)
-  **Programming languages**                Python, but there are a few other bindings. Early java JNI [https://github.com/mozilla/DeepSpeech/tree/master/native_client/java](https://github.com/mozilla/DeepSpeech/tree/master/native_client/java){.external-link rel="nofollow"}
+  **Programming languages**                Python, but there are a few other bindings. Early java JNI [https://github.com/mozilla/DeepSpeech/tree/master/native_client/java](https://github.com/mozilla/DeepSpeech/tree/master/native_client/java)
   **Privacy/Access**                       Will inherit whatever security protocols IU requires in IT systems.
   ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1160,8 +1140,7 @@ rel="nofollow" style="letter-spacing: 0.0px;"}
 | **S      | Open source community. Support is only via goodwill from  |
 | upport** | the community. Deep Speech has an active user community:  |
 |          | [https://discourse.mozilla.org/c/deep-speech](ht          |
-|          | tps://discourse.mozilla.org/c/deep-speech){.external-link |
-|          | rel="nofollow"}                                           |
+|          | tps://discourse.mozilla.org/c/deep-speech)                                           |
 +----------+-----------------------------------------------------------+
 | **Int    | Deep Speech does not offer timestamps, so its use may be  |
 | egration | limited for other purposes beyond keyword searchable      |
@@ -1175,25 +1154,24 @@ rel="nofollow" style="letter-spacing: 0.0px;"}
 +----------+-----------------------------------------------------------+
 
 [Example
-Usage]{style="font-size: 16.0px;font-weight: bold;letter-spacing: -0.006em;"}
+Usage]
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMSpeechtotext-ExampleOutput.1'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
-## [PocketSphinx/CMUSphinx]{style="letter-spacing: -0.01em;"} <a id='MGMSpeechtotext-PocketSphinx/CMUSphinx .auto-cursor-target'></a>
+## [PocketSphinx/CMUSphinx] <a id='MGMSpeechtotext-PocketSphinx/CMUSphinx .auto-cursor-target'></a>
 
 **URL & official
-documentation:** [[https://cmusphinx.github.io/](https://cmusphinx.github.io/){.external-link
-rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+documentation:** [[https://cmusphinx.github.io/](https://cmusphinx.github.io/)]
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation.4'></a>
 
@@ -1202,9 +1180,9 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
   **Cost**                                 Free
   **Input**                                WAVE (16 bit, mono 8 kHz or 16kHz) only
   **Output**                               Plain text
-  **Speaker diarization/identification**   [[Integration with LIUM tools](https://cmusphinx.github.io/wiki/speakerdiarization/){.external-link rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+  **Speaker diarization/identification**   [[Integration with LIUM tools](https://cmusphinx.github.io/wiki/speakerdiarization/)]
   **Languages Supported**                  Prebuilt models for: Mandarin, Indian English, Catalan, German, Greek, French, Dutch, US English, Spanish, Italian, Hindi, Russian, Kazakh
-  **Custom vocabulary**                    [[Yes](https://cmusphinx.github.io/wiki/tutorialdict/){.external-link rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
+  **Custom vocabulary**                    [[Yes](https://cmusphinx.github.io/wiki/tutorialdict/)]
   **Training data**                        Unsure what the prebuilt models are trained on; ability to train your own
   **Programming languages**                Java, C
   **Privacy/Access**                       Everything is handled locally, so it is what we make it
@@ -1244,18 +1222,18 @@ rel="nofollow"}]{style="color: rgb(17,85,204);text-decoration: underline;"}
 | aining** | and expertise to get desired results.                     |
 +----------+-----------------------------------------------------------+
 
-### [Example Usage]{style="letter-spacing: 0.0px;"} <a id='MGMSpeechtotext-ExampleUsage.2'></a>
+### [Example Usage] <a id='MGMSpeechtotext-ExampleUsage.2'></a>
 
 **\<tool name\> Example**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 ### Example Output <a id='MGMSpeechtotext-ExampleOutput.2'></a>
 
 **\<tool name\> Output**
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 ```
 
 \

@@ -20,8 +20,7 @@ The AMP Packaging System creates a consistent environment to:
 
 # Building AMP code <a id='PackagingSystem-BuildingAMPcode'></a>
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 The examples below were run on a large server with a high bandwidth
 network connection.  Building in other environments may take
@@ -34,7 +33,7 @@ to build the code in the repository.
 
 Generally, the usage for the script is:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 usage: amp_build.py [-h] [--debug] [--version VERSION] [--package] destdir
 
 positional arguments:
@@ -53,11 +52,9 @@ for their usage.
 ## Galaxy Repo <a id='PackagingSystem-GalaxyRepo'></a>
 
 The galaxy repo at
-[https://github.com/AudiovisualMetadataPlatform/galaxy](https://github.com/AudiovisualMetadataPlatform/galaxy){.external-link
-rel="nofollow"} is the AMP fork of the galaxy project.
+[https://github.com/AudiovisualMetadataPlatform/galaxy](https://github.com/AudiovisualMetadataPlatform/galaxy) is the AMP fork of the galaxy project.
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-info
-.confluence-information-macro-icon}
+[]
 
 At the time of this writing, galaxy requires Python \<= 3.9 to build and
 run correctly.
@@ -79,7 +76,7 @@ source code.
 
 ### Example <a id='PackagingSystem-Example'></a>
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@capybara sources]$ git clone https://github.com/AudiovisualMetadataPlatform/galaxy.git
 Cloning into 'galaxy'...
 remote: Enumerating objects: 497325, done.
@@ -111,13 +108,12 @@ sys     3m59.330s
 ## AMP_MGMS Repo <a id='PackagingSystem-AMP_MGMSRepo'></a>
 
 The amp_mgms repo at
-[https://github.com/AudiovisualMetadataPlatform/amp_mgms](https://github.com/AudiovisualMetadataPlatform/amp_mgms.git){.external-link
-rel="nofollow"} contains the sources to all of the Metadata Generating
+[https://github.com/AudiovisualMetadataPlatform/amp_mgms](https://github.com/AudiovisualMetadataPlatform/amp_mgms.git) contains the sources to all of the Metadata Generating
 Modules used by AMP.  Unlike the other repositories, it pulls in several
 git submodules so after cloning the repository the other repos have to
 be pulled in via
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 git submodule update --init --recursive
 ```
 
@@ -146,7 +142,7 @@ file that\'s in each of the tool source directories.
 
 ### Example <a id='PackagingSystem-Example.1'></a>
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@capybara sources]$ git clone https://github.com/AudiovisualMetadataPlatform/amp_mgms.git
 Cloning into 'amp_mgms'...
 remote: Enumerating objects: 949, done.
@@ -237,15 +233,13 @@ user    144m11.803s
 sys     11m13.561s
 ```
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 The kaldi MGM package only builds the CPU-enabled version, not the GPU
 enabled version.  For some reason the upstream repo cannot regenerate
 the GPU version.
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 The MGM versions above are packaging dates because the repo branch which
 sets the mgm_version for each of them was not available on the build
@@ -256,12 +250,10 @@ machine.  They are functionally equivalent.
 ## AMPPD Repo <a id='PackagingSystem-AMPPDRepo'></a>
 
 The AMPPD repo at
-[https://github.com/AudiovisualMetadataPlatform/amppd](https://github.com/AudiovisualMetadataPlatform/amppd.git){.external-link
-rel="nofollow"} contains the REST backend of the AMP system that does
+[https://github.com/AudiovisualMetadataPlatform/amppd](https://github.com/AudiovisualMetadataPlatform/amppd.git) contains the REST backend of the AMP system that does
 all of the heavy lifting.
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 At the time of writing, Java 11 is required for the build
 
@@ -274,7 +266,7 @@ The package version is pulled from the pom.xml file.
 
 ### Example <a id='PackagingSystem-Example.2'></a>
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@capybara sources]$ git clone https://github.com/AudiovisualMetadataPlatform/amppd.git
 Cloning into 'amppd'...
 remote: Enumerating objects: 17812, done.
@@ -317,11 +309,9 @@ sys     0m10.813s
 ## AMPPD-UI Repo <a id='PackagingSystem-AMPPD-UIRepo'></a>
 
 The AMPPD-UI repository at
-[https://github.com/AudiovisualMetadataPlatform/amppd-ui](https://github.com/AudiovisualMetadataPlatform/amppd-ui.git){.external-link
-rel="nofollow"} contains the source for the UI component of AMP
+[https://github.com/AudiovisualMetadataPlatform/amppd-ui](https://github.com/AudiovisualMetadataPlatform/amppd-ui.git) contains the source for the UI component of AMP
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 At the time of writing node.js v12 is required for building
 
@@ -334,7 +324,7 @@ The package version is derived from the package.json file.
 
 ### Example <a id='PackagingSystem-Example.3'></a>
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@capybara sources]$ git clone https://github.com/AudiovisualMetadataPlatform/amppd-ui.git
 Cloning into 'amppd-ui'...
 remote: Enumerating objects: 5695, done.
@@ -373,7 +363,7 @@ sys     1m1.095s
 
 The full set of packages should look something like this:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 -rw-rw-r--. 1 bdwheele bdwheele 207M May 11 11:04 amp_galaxy-21.01.tar
 -rw-rw-r--. 1 bdwheele bdwheele 1.6G May 11 10:57 amp_mgms-applause_detection-20220511_105742.tar
 -rw-rw-r--. 1 bdwheele bdwheele 1.2G May 11 11:41 amp_mgms-gentle-20220511_105742.tar
@@ -390,7 +380,7 @@ The full set of packages should look something like this:
 The packages are simple tarballs with a bit of metadata and the payload
 in the data directory:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 amp_mgms-mgm_python-20220511_105742/
 ├── amp_package.yaml
 └── data
@@ -402,7 +392,7 @@ amp_mgms-mgm_python-20220511_105742/
 The metadata is a simple yaml file to inform the installer that it is a
 valid package and some information about it:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 build_date: '20220511_115908'
 install_path: galaxy
 name: amp_mgms-mgm_python
@@ -436,12 +426,11 @@ document.
 ## Install the AMP bootstrap <a id='PackagingSystem-InstalltheAMPbootstrap'></a>
 
 The AMP bootstrap repository at
-[https://github.com/AudiovisualMetadataPlatform/amp_bootstrap](https://github.com/AudiovisualMetadataPlatform/amp_bootstrap.git){.external-link
-rel="nofollow"} contains the code to bootstrap and manage an AMP
+[https://github.com/AudiovisualMetadataPlatform/amp_bootstrap](https://github.com/AudiovisualMetadataPlatform/amp_bootstrap.git) contains the code to bootstrap and manage an AMP
 installation.  The include amp_control.py script is used to manage an
 AMP installation:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 usage: amp_control.py [-h] [--debug] [--config CONFIG]
                       {init,start,stop,restart,configure,install} ...
 
@@ -466,7 +455,7 @@ options:
 Create an empty directory, clone the repo, and initialize the
 installation:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora AMP]$ mkdir test_installation
 [bdwheele@fedora AMP]$ cd test_installation
 [bdwheele@fedora test_installation]$ git clone https://github.com/AudiovisualMetadataPlatform/amp_bootstrap.git
@@ -505,7 +494,7 @@ amp_control.py.
 
 The usage of the install mode is:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py install --help
 usage: amp_control.py install [-h] [--yes] package [package ...]
 
@@ -522,7 +511,7 @@ options:
 The amp_galaxy package must be installed first, and then the rest of
 them can be installed.
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py install ../packages/amp_galaxy-21.01.tar 
 Package Data:
   Name: amp_galaxy
@@ -632,7 +621,7 @@ amp_bootstrap.
 
   \         galaxy              These are values used by galaxy itself.  Generally these shouldn\'t be modified.
 
-  ui        user_guide_url      This URL is used for a custom user guide pages.  The default should be [https://wiki.dlib.indiana.edu/display/AMP/](https://wiki.dlib.indiana.edu/display/AMP/){.external-link rel="nofollow"}
+  ui        user_guide_url      This URL is used for a custom user guide pages.  The default should be [https://wiki.dlib.indiana.edu/display/AMP/](https://wiki.dlib.indiana.edu/display/AMP/)
 
   \         unit                Use this unit name as the default unit for the administration user.  It (should be\|is) setup during first startup
 
@@ -726,7 +715,7 @@ can be generated using amp_control.py.  On the first configure, the
 galaxy venv and node.js are initialized so it will take more time than
 subsequent configurations.
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py configure
 2022-05-11 14:39:26,726 [INFO    ] (amp_control.py:187)  Configuring Galaxy
 2022-05-11 14:39:26,728 [INFO    ] (amp_control.py:243)  Installing galaxy python and node
@@ -755,16 +744,14 @@ f35eca4491d7f2d6
 [bdwheele@fedora amp_bootstrap]$ 
 ```
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-info
-.confluence-information-macro-icon}
+[]
 
 At this time the installation may require a C-compiler to create the
 galaxy python venv.
 
 \
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-error
-.confluence-information-macro-icon}
+[]
 
 Do not reconfigure AMP while the system is running!  At best case it
 will create system instability.  I don\'t even want to think about worst
@@ -777,7 +764,7 @@ case.
 After the AMP stack has been configured, it can be managed via the
 amp_control.py script:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py start --help
 usage: amp_control.py start [-h] service
 
@@ -807,7 +794,7 @@ optional arguments:
 At this time, there are two services:  galaxy and tomcat.  Generally one
 would use \'all\' for the service name:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py start all
 2022-05-11 14:46:11,982 [INFO    ] (amp_control.py:508)  Starting Galaxy
 Activating virtualenv at .venv
@@ -825,14 +812,12 @@ Tomcat started.
 [bdwheele@fedora amp_bootstrap]$ 
 ```
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 On the first start up, galaxy will download and install a bunch of
 packages -- it can take \> 5 minutes on the first startup
 
-[]{.aui-icon .aui-icon-small .aui-iconfont-warning
-.confluence-information-macro-icon}
+[]
 
 The admin unit in AMP is not initialized on first startup.  Until that
 gets resolved, the bootstrap_rest_init.py script can be run after the
@@ -842,8 +827,7 @@ stack is started to generate it
 
 ### TADA! <a id='PackagingSystem-TADA!'></a>
 
-![](attachments/687309661/687309815.png)]{.confluence-embedded-file-wrapper
-.confluence-embedded-manual-size}
+![](attachments/687309661/687309815.png)]
 
 \
 
@@ -851,7 +835,7 @@ stack is started to generate it
 
 Likewise, one can shut down the amp stack:
 
-``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+``` 
 [bdwheele@fedora amp_bootstrap]$ ./amp_control.py stop all
 2022-05-11 14:50:18,434 [INFO    ] (amp_control.py:518)  Stopping Tomcat
 Using CATALINA_BASE:   /home/bdwheele/work_projects/AMP/test_installation/tomcat

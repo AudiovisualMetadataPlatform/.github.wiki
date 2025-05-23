@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : REST API for Workflow/Job Related Actions ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(naresh.marri@htcindia.com)]{.editor} on Jun 18, 2021
+(naresh.marri@htcindia.com)] on Jun 18, 2021
 
 Most workflow/job related requests are sent via AMP UI (or REST
 endpoints), upon which AMP generates corresponding REST request to
@@ -48,7 +48,7 @@ refer to those existing in Galaxy.
 -   Create AMP jobs by submitting to Galaxy the given workflow against
     the given primaryfiles, along with the given parameters: POST 
      /rest/jobs/submitFiles?workflowId={workflowId}&[primaryfileIds={primaryfileId1,
-    primaryfileId1, \...}]{style="color: rgb(23,43,77);"}
+    primaryfileId1, \...}]
 -   Create a bundle of AMP jobs, one for each primaryfile included in
     the given bundle, by submitting to Galaxy the given workflow with
     the given step parameters : POST 
@@ -68,33 +68,32 @@ refer to those existing in Galaxy.
 -   List all AMP jobs (corresponding to Galaxy workflow invocations)
     that have been run with a particular workflow on a particular
     primaryfile:
-    -   GET /jobs[?workflowId={workflowId}&primaryfileId={primaryfileId}]{style="color: rgb(80,80,80);"}
+    -   GET /jobs[?workflowId={workflowId}&primaryfileId={primaryfileId}]
     -   [Note: workflowId is the same Galaxy workflow ID used to submit
-        an AMP job]{style="color: rgb(80,80,80);"}
-    -   [Example: /jobs?workflowId=0a248a1f62a0cc04&primaryfileId=35]{style="color: rgb(80,80,80);"}
+        an AMP job]
+    -   [Example: /jobs?workflowId=0a248a1f62a0cc04&primaryfileId=35]
 -   [Show brief information of the inquired AMP job, which includes
     basic information of each step within the
-    job: ]{style="color: rgb(80,80,80);"}
-    -   [GET /jobs/invocationId?workflowId=0a248a1f62a0cc04]{style="color: rgb(80,80,80);"}
+    job: ]
+    -   [GET /jobs/invocationId?workflowId=0a248a1f62a0cc04]
     -   [Note: invocationId is the ID of the invocation, which is
         returned when request to list
-        jobs]{style="color: rgb(80,80,80);"}
-    -   [Example: /jobs/33c1d4ca9f8bc33c?workflowId=0a248a1f62a0cc04]{style="color: rgb(80,80,80);"}
+        jobs]
+    -   [Example: /jobs/33c1d4ca9f8bc33c?workflowId=0a248a1f62a0cc04]
 -   [Show detailed information of the inquired step within the inquired
-    AMP job:]{style="color: rgb(80,80,80);"}
-    -   [GET /jobs/{invocationId}/steps/{stepId}]{style="color: rgb(80,80,80);"}
+    AMP job:]
+    -   [GET /jobs/{invocationId}/steps/{stepId}]
     -   [Note: stepId is the ID of the step within an invocation; it\'s
         returned when request to show an AMP
-        job.]{style="color: rgb(80,80,80);"}
-    -   [Example: /jobs/33c1d4ca9f8bc33c/steps/747a3db1339e88fd?workflowId=0a248a1f62a0cc04]{style="color: rgb(80,80,80);"}
+        job.]
+    -   [Example: /jobs/33c1d4ca9f8bc33c/steps/747a3db1339e88fd?workflowId=0a248a1f62a0cc04]
 -   [Show detailed information of the inquired AMP job step
-    output:]{style="color: rgb(80,80,80);"}
-    -   [GET /jobs/{invocationId}/steps/{stepId}/outputs/{datasetId}]{style="color: rgb(80,80,80);"}
+    output:]
+    -   [GET /jobs/{invocationId}/steps/{stepId}/outputs/{datasetId}]
     -   [Note: datasetId is the ID of the output produced by the
         invocation step, which is returned in the outputs map when
-        request to show an AMP job step.]{style="color: rgb(80,80,80);"}
-    -   [Example: [/jobs/33c1d4ca9f8bc33c/steps/a48a0c0293ce7a88/outputs/73653f4d5050866e?workflowId=0a248a1f62a0cc04](http://localhost:8200/jobs/33c1d4ca9f8bc33c/steps/a48a0c0293ce7a88/outputs/73653f4d5050866e?workflowId=0a248a1f62a0cc04){.external-link
-        rel="nofollow"}]{style="color: rgb(80,80,80);"}
+        request to show an AMP job step.]
+    -   [Example: [/jobs/33c1d4ca9f8bc33c/steps/a48a0c0293ce7a88/outputs/73653f4d5050866e?workflowId=0a248a1f62a0cc04](http://localhost:8200/jobs/33c1d4ca9f8bc33c/steps/a48a0c0293ce7a88/outputs/73653f4d5050866e?workflowId=0a248a1f62a0cc04)]
 
 ## Bag <a id='RESTAPIforWorkflow/JobRelatedActions-Bag'></a>
 

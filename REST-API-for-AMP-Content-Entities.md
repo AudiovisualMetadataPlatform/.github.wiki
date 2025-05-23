@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : REST API for AMP Content Entities ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(naresh.marri@htcindia.com)]{.editor} on Jun 30, 2021
+(naresh.marri@htcindia.com)] on Jun 30, 2021
 
 ## Index <a id='RESTAPIforAMPContentEntities-Index'></a>
 
@@ -87,7 +87,7 @@
 -   Query primaryfiles by
     modifiedBy: GET /primaryfiles/search/findByModifiedBy?modifiedBy={modifiedBy}
 -   [Query primaryfiles by
-    keyword: GET /primaryfiles/search/findByKeyword?keyword={keyword}]{style="color: rgb(23,43,77);"}
+    keyword: GET /primaryfiles/search/findByKeyword?keyword={keyword}]
     -   The keyword is case sensitive
     -   The keyword applies to both primaryfiles name and description
 -   Update a primaryfile: PUT /primaryfiles/{id}
@@ -209,11 +209,11 @@ Note:
 -   File upload can be done in Postman as follows:
 
 1.  In Header, put ContentType
-    as [multipart-formdata]{style="color: rgb(80,80,80);"}
+    as [multipart-formdata]
 2.  [In Body, choose form-data, in KEY put file, and choose File as the
     type; in VALUE, click the Choose File button to choose a
-    file]{style="color: rgb(80,80,80);"}
-3.  [click Send]{style="color: rgb(80,80,80);"}
+    file]
+3.  [click Send]
 
 ## Bundle Operation <a id='RESTAPIforAMPContentEntities-BundleOperation'></a>
 
@@ -236,7 +236,7 @@ Note:
     /rest/bundles/{bundleId}/update?description={description}
 -   Create a new bundle with the given name and prifmaryfiles. POST 
     /rest/bundles/create?name={name}[&description={description}&primaryfileIds={primaryfileId1,
-    primaryfileId1, \...}]{style="color: rgb(23,43,77);"}
+    primaryfileId1, \...}]
 
 **Note: No request parameter/body is needed for bundle-item
 operations.**
@@ -263,24 +263,18 @@ Using Collection-Item as an example, below are the steps to add an item
 (child) to a collection (parent) via Postman:
 
 1.  Create the collection, for ex, location
-    being [http://localhost:8080/collections/1](http://localhost:8080/items/1){.external-link
-    rel="nofollow"}
+    being [http://localhost:8080/collections/1](http://localhost:8080/items/1)
 2.  Create the item, for ex, location
-    is [http://localhost:8080/items/2](http://localhost:8080/items/1){.external-link
-    rel="nofollow"}
+    is [http://localhost:8080/items/2](http://localhost:8080/items/1)
 3.  Choose PUT as request
-    type, [http://localhost:8080/items/2/collection](http://localhost:8080/items/1){.external-link
-    rel="nofollow"} as the URL
+    type, [http://localhost:8080/items/2/collection](http://localhost:8080/items/1) as the URL
 4.  In Header, put ContentType as text/uri-list
 5.  In Body, choose raw,
-    put [http://localhost:8080/collections/1](http://localhost:8080/items/1){.external-link
-    rel="nofollow"} as the content
+    put [http://localhost:8080/collections/1](http://localhost:8080/items/1) as the content
 6.  Click Send
 7.  You will get a 204 (no content) response.
 8.  You can send a GET request to
-    either [http://localhost:8080/collections/1](http://localhost:8080/items/1){.external-link
-    rel="nofollow"} or [http://localhost:8080/items/2](http://localhost:8080/items/1){.external-link
-    rel="nofollow"} and the links section shall show the linked items or
+    either [http://localhost:8080/collections/1](http://localhost:8080/items/1) or [http://localhost:8080/items/2](http://localhost:8080/items/1) and the links section shall show the linked items or
     collection respectively.
 
 ## Create Dropbox Subdirectories for Existing Collections <a id='RESTAPIforAMPContentEntities-CreateDropboxSubdirectoriesforExistingCollections'></a>
@@ -309,283 +303,206 @@ Using Collection-Item as an example, below are the steps to add an item
 ## Account Operations <a id='RESTAPIforAMPContentEntities-AccountOperations'></a>
 
 -   [Create authentication token for valid username and password: POST 
-    /rest/account/authenticate]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/authenticate]
 
 [         Ex:     [ POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/authenticate](http://potassium.dlib.indiana.edu:8200/rest/account/authenticate){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/authenticate](http://potassium.dlib.indiana.edu:8200/rest/account/authenticate)]]
 
 [[                    Body JSON:     
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(4,81,165);"}[,
-]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+  ]][{][\"username\"][:
+][\"username\"][,
+][\"password\"][:
+][\"password\"][}]
 
 [                 
-  [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[[           
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"token\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"tokenString\"}]{style="color: rgb(4,81,165);"}
+  [[Output: ]]][[           
+ ]][{][\"token\"][:
+][\"tokenString\"}]
 
 -   [Validate authentication token: POST 
-    /rest/account/validate ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/validate ]
 
 [          Ex:     [ POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/validate](http://potassium.dlib.indiana.edu:8200/rest/account/validate){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/validate](http://potassium.dlib.indiana.edu:8200/rest/account/validate)]]
 
 [[                     Body JSON:     No
-Need]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Need]]
 
 [[                     Authorization Bearer token:  Need to send above
 genereated
-Token ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Token ]]
 
 [                   
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[[           
-Success]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ [[Output: ]]][[           
+Success]]
 
 -   [Register user Information : POST 
-     /rest/account/register]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+     /rest/account/register]
 
 [           Ex:     [ POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/register](http://potassium.dlib.indiana.edu:8200/rest/account/register){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/register](http://potassium.dlib.indiana.edu:8200/rest/account/register)]]
 
 [[                       Body JSON:   
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(163,21,21);"}[:]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(163,21,21);"}[:]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"email\"]{style="color: rgb(163,21,21);"}[:]{style="color: rgb(0,0,0);"}[\"email\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"firstName\"]{style="color: rgb(163,21,21);"}[:]{style="color: rgb(0,0,0);"}[\"firstName\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"lastName\"]{style="color: rgb(163,21,21);"}[:]{style="color: rgb(0,0,0);"}[\"lastName\"]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+ ]][{][\"username\"][:][\"username\"][,][\"password\"][:][\"password\"][,][\"email\"][:][\"email\"][,][\"firstName\"][:][\"firstName\"][,][\"lastName\"][:][\"lastName\"][}]
 
 [[                      Authorization Bearer token:  Need to send above
 generated
-Token ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Token ]]
 
 [                     
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"success\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[true]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"errors\"]{style="color: rgb(163,21,21);"}[:
-\[\],]{style="color: rgb(0,0,0);"}[\"emailid\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[null]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+ [[Output: ]]][[         
+ ]][{][\"success\"][:
+][true][,][\"errors\"][:
+\[\],][\"emailid\"][:
+][null][}]
 
 -   [Send forget password link to user email: POST 
-    /rest/account/forgot-password]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/forgot-password]
 
 [            Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/forgot-password](http://potassium.dlib.indiana.edu:8200/rest/account/forgot-password){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/forgot-password](http://potassium.dlib.indiana.edu:8200/rest/account/forgot-password)]]
 
 [[                       Body JSON:   
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"emailid\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"emailId\"]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+ ]][{][\"emailid\"][:
+][\"emailId\"][}]
 
 [[                      Authorization Bearer token:  Need to send above
 generated
-Token ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+Token ]]
 
 [                     
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"success\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[true]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"errors\"]{style="color: rgb(163,21,21);"}[:
-\[\],]{style="color: rgb(0,0,0);"}[\"emailid\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[null]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+ [[Output: ]]][[         
+ ]][{][\"success\"][:
+][true][,][\"errors\"][:
+\[\],][\"emailid\"][:
+][null][}]
 
 -   [Reset password  operation : POST 
-     /rest/account/reset-password]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+     /rest/account/reset-password]
 
 [             Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: [http://potassium.dlib.indiana.edu:8200/rest/account/reset-password](http://potassium.dlib.indiana.edu:8200/rest/account/reset-password){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: [http://potassium.dlib.indiana.edu:8200/rest/account/reset-password](http://potassium.dlib.indiana.edu:8200/rest/account/reset-password)]]
 
 [[                       Body JSON: 
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"emailid\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"emailId\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"token\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"token\"}]{style="color: rgb(4,81,165);"}
+  ]][{][\"emailid\"][:
+][\"emailId\"][,][\"password\"][:
+][\"password\"][,][\"token\"][:
+][\"token\"}]
 
 [                     
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"success\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[true]{style="color: rgb(4,81,165);"}[,]{style="color: rgb(0,0,0);"}[\"errors\"]{style="color: rgb(163,21,21);"}[:
-\[\],]{style="color: rgb(0,0,0);"}[\"emailid\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[null]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+ [[Output: ]]][[         
+ ]][{][\"success\"][:
+][true][,][\"errors\"][:
+\[\],][\"emailid\"][:
+][null][}]
 
 -   [Registered User approve process  by admin   : POST   
-     /rest/account/approve]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+     /rest/account/approve]
 
 [               Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/approve](http://potassium.dlib.indiana.edu:8200/rest/account/approve){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/approve](http://potassium.dlib.indiana.edu:8200/rest/account/approve)]]
 
 [[                       Body JSON: 
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"userId\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"userId\"]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+  ]][{][\"userId\"][:
+][\"userId\"][}]
 
 [[[                        Authorization Bearer token:  Need to send
 above generated
-Token ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}
+Token ]]]
 
 [                      
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}{[\"success\"]{style="color: rgb(163,21,21);"}:
-[true]{style="color: rgb(4,81,165);"},[\"errors\"]{style="color: rgb(163,21,21);"}:
-\[\],[\"emailid\"]{style="color: rgb(163,21,21);"}:
-[null]{style="color: rgb(4,81,165);"}}]{style="color: rgb(0,0,0);"}[[ 
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ [[Output: ]][[         
+ ]]{[\"success\"]:
+[true],[\"errors\"]:
+\[\],[\"emailid\"]:
+[null]}][[ 
+ ]]
 
 -   [Registered user  reject process by admin:
-    POST /rest/account/reject]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    POST /rest/account/reject]
 
 [               Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/reject](http://potassium.dlib.indiana.edu:8200/rest/account/reject){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/reject](http://potassium.dlib.indiana.edu:8200/rest/account/reject)]]
 
 [[                       Body JSON: 
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"userId\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"userId\"]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+  ]][{][\"userId\"][:
+][\"userId\"][}]
 
 [                        [[Authorization Bearer token:  Need to send
 above generated
-Token ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}
+Token ]]]
 
 [                      
- [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}{[\"success\"]{style="color: rgb(163,21,21);"}:
-[true]{style="color: rgb(4,81,165);"},[\"errors\"]{style="color: rgb(163,21,21);"}:
-\[\],[\"emailid\"]{style="color: rgb(163,21,21);"}:
-[null]{style="color: rgb(4,81,165);"}}]{style="color: rgb(0,0,0);"}[[ 
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ [[Output: ]][[         
+ ]]{[\"success\"]:
+[true],[\"errors\"]:
+\[\],[\"emailid\"]:
+[null]}][[ 
+ ]]
 
 -   [Approved user Activation  process: POST 
-    /rest/account/activate]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/activate]
 
 [              Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: ]{style="color: rgb(80,80,80);"} [[http://potassium.dlib.indiana.edu:8200/rest/account/activate](http://potassium.dlib.indiana.edu:8200/rest/account/activate){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: ] [[http://potassium.dlib.indiana.edu:8200/rest/account/activate](http://potassium.dlib.indiana.edu:8200/rest/account/activate)]]
 
 [[                       Body JSON: 
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"token\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"token\"}]{style="color: rgb(4,81,165);"}
+  ]][{][\"token\"][:
+][\"token\"}]
 
 [                      
-[[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}{[\"success\"]{style="color: rgb(163,21,21);"}:
-[true]{style="color: rgb(4,81,165);"},[\"errors\"]{style="color: rgb(163,21,21);"}:
-\[\],[\"emailid\"]{style="color: rgb(163,21,21);"}:
-[null]{style="color: rgb(4,81,165);"}}]{style="color: rgb(0,0,0);"}[[ 
-]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+[[Output: ]][[         
+ ]]{[\"success\"]:
+[true],[\"errors\"]:
+\[\],[\"emailid\"]:
+[null]}][[ 
+]]
 
 -   [Fetch  Email of  Reset password      :POST
-    /rest/account/reset-password-getEmail]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/reset-password-getEmail]
 
 [              Ex: 
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[POST
-Request: [http://potassium.dlib.indiana.edu:8200/rest/account/reset-password-getEmail](http://potassium.dlib.indiana.edu:8200/rest/account/reset-password-getEmail){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+ ][[POST
+Request: [http://potassium.dlib.indiana.edu:8200/rest/account/reset-password-getEmail](http://potassium.dlib.indiana.edu:8200/rest/account/reset-password-getEmail)]]
 
 [[                       Body JSON: 
-  ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[{]{style="color: rgb(0,0,0);"}[\"token\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"token\"}]{style="color: rgb(4,81,165);"}
+  ]][{][\"token\"][:
+][\"token\"}]
 
 [                      
-[[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[         
- ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}{[\"success\"]{style="color: rgb(163,21,21);"}:
-[true]{style="color: rgb(4,81,165);"},[\"errors\"]{style="color: rgb(163,21,21);"}:
-\[\],[\"emailid\"]{style="color: rgb(163,21,21);"}:
-[null]{style="color: rgb(4,81,165);"}}]{style="color: rgb(0,0,0);"}[[ ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+[[Output: ]][[         
+ ]]{[\"success\"]:
+[true],[\"errors\"]:
+\[\],[\"emailid\"]:
+[null]}][[ ]]
 
 -   [User details :GET 
-    /rest/account/{Id}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-    .url}
+    /rest/account/{Id}]
 
 [           
- ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[Ex: 
- G]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url style="letter-spacing: 0.0px;"}[[ET
-Request: [http://potassium.dlib.indiana.edu:8200/rest/account/8347](http://potassium.dlib.indiana.edu:8200/rest/account/8347){.external-link
-rel="nofollow"}]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url style="letter-spacing: 0.0px;"}
+ ][Ex: 
+ G][[ET
+Request: [http://potassium.dlib.indiana.edu:8200/rest/account/8347](http://potassium.dlib.indiana.edu:8200/rest/account/8347)]]
 
 [[                      Params:  No
-need]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+need]]
 
 [                   
-  [[Output: ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}[[ ]{style="color: rgb(80,80,80);"}]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}]{style="color: rgb(0,0,0);"}[{]{style="color: rgb(0,0,0);"}[\"id\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[id]{style="color: rgb(9,134,88);"}[, ]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"username\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"email\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"email\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"password\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"encoded
-Password\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"firstName\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"firstname\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"lastName\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"lastName\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"status\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[\"status\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"role\"]{style="color: rgb(163,21,21);"}[:
-]{style="color: rgb(0,0,0);"}[null ]{style="color: rgb(4,81,165);"}[}]{style="color: rgb(0,0,0);"}
+  [[Output: ]][[ ]]][{][\"id\"][:
+][id][, ][\"username\"][:
+][\"username\"][, ][\"email\"][:
+][\"email\"][, ][\"password\"][:
+][\"encoded
+Password\"][, ][\"firstName\"][:
+][\"firstname\"][, ][\"lastName\"][:
+][\"lastName\"][, ][\"status\"][:
+][\"status\"][, ][\"role\"][:
+][null ][}]
 
 \
 
@@ -595,8 +512,7 @@ Password\"]{style="color: rgb(4,81,165);"}[, ]{style="color: rgb(0,0,0);"}[\"fi
 
 \
 
-[  ]{.author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zjz88zl2lz70ziz68z1z87zz65zcz80zwmz71zz83za3z79zz73zz82zus8z75zsf
-.url}
+[  ]
 
 \
 

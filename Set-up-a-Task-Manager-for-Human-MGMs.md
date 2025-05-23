@@ -29,14 +29,13 @@ Basic steps to set up a task manager:
     the API. 
 
 -   Generate an API token for this account. See Jira documentation:
-    [https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/){.external-link
-    rel="nofollow"}
+    [https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/)
 
 -   Update the configuration in \${AMP_HOME}/amp_bootstrap/amp.yaml
 
-    :::: {.code .panel .pdl style="border-width: 1px;"}
-    ::: {.codeContent .panelContent .pdl}
-    ``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+    :::: 
+    ::: 
+    ``` 
     jira:
             server: <base jira URL>
             username: <jira user with API permissions>
@@ -74,16 +73,15 @@ Basic steps to set up a task manager:
 
 -   Generate an API key for that Workspace and user using an integration
     app. See Trello
-    documentation: [https://www.merge.dev/blog/trello-api-key](https://www.merge.dev/blog/trello-api-key){.external-link
-    rel="nofollow"}
+    documentation: [https://www.merge.dev/blog/trello-api-key](https://www.merge.dev/blog/trello-api-key)
 
 -   Update the configuration in \${AMP_HOME}/amp_bootstrap/amp.yaml
 
     \
 
-    :::: {.code .panel .pdl style="border-width: 1px;"}
-    ::: {.codeContent .panelContent .pdl}
-    ``` {.syntaxhighlighter-pre syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" theme="Confluence"}
+    :::: 
+    ::: 
+    ``` 
     trello:
             api_key: <key value>
             api_token: <token value>

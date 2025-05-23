@@ -6,7 +6,7 @@
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Introduction ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily]{.editor} on Sep 07, 2023
+Emily] on Sep 07, 2023
 
 The Audiovisual Metadata Platform, or AMP, is a software platform that
 aims to generate metadata for digitized and born digital audiovisual
@@ -59,7 +59,7 @@ These definitions are provided to make reading this guide easier.
 
 -   **Unit:** Collections belong to a Unit; [roles and permissions in
     AMP are tied to
-    a ]{style="color: rgb(23,43,77);"}*unit*[.]{style="color: rgb(23,43,77);"}
+    a ]*unit*[.]
 
 -   **Workflow:** A representation of a graph that describes the routing
     rules for a set of MGMs. The input of a workflow may be an item or a

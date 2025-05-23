@@ -27,11 +27,9 @@
 -   Dependencies
     -   The python script uses the InaSpeechSegmenter tool. The source
         code, dependencies, and documentation can be found
-        here: [https://github.com/ina-foss/inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter){.external-link
-        rel="nofollow" style="text-decoration: none;"}.  To run in HPC,
+        here: [https://github.com/ina-foss/inaSpeechSegmenter](https://github.com/ina-foss/inaSpeechSegmenter).  To run in HPC,
         batch tools for transporting and running batch jobs can be found
-        here: [https://github.com/AudiovisualMetadataPlatform/hpc_batch](https://github.com/AudiovisualMetadataPlatform/hpc_batch){.external-link
-        rel="nofollow"}\
+        here: [https://github.com/AudiovisualMetadataPlatform/hpc_batch](https://github.com/AudiovisualMetadataPlatform/hpc_batch)\
         \
 -   Running the tool
     -   The tool can be invoked from Galaxy UI as other tools. User
@@ -50,8 +48,7 @@
 
 -   Output
     -   Json file conforming to schema located
-        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation){.external-link
-        rel="nofollow" style="text-decoration: none;"}
+        here [https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation)
 
 \
 
