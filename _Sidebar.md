@@ -1,5 +1,3 @@
-## Available Pages: <a id='available-pages .pageSectionTitle'></a>
-
 -   [AMP: Audiovisual Metadata Platform](Home)
     -   [Our Team](Our-Team)
     -   [Documentation](Documentation)
@@ -350,7 +348,7 @@
 
             -   [HPC Whisper Experiment notes (2024)](795903771.html)
 
-        <!-- -->
+        <!-- 
 
         -   [Archived Pages](Archived-Pages)
             -   [Batch Manifest](Batch-Manifest)
@@ -426,12 +424,8 @@
             -   [Storage Manager Filesystem
                 Layout](Storage-Manager-Filesystem-Layout)
 
-        <!-- -->
+        -->
 
-        -   [Audiovisual Metadata Platform (AMP) Project
-            Assistant](683706413.html)
-
-    <!-- -->
 
     -   [Getting Started with
         AMP](Getting-Started-with-AMP)
