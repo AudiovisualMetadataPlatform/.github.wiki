@@ -1,4 +1,4 @@
-1.  [Wiki Content Index)](_Sidebar.md)
+1.  [Wiki Content Index](_Sidebar)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP: Audiovisual Metadata Platform ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
