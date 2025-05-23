@@ -2,12 +2,9 @@
 
 -   [AMP: Audiovisual Metadata Platform](Home)
     -   [Our Team](Our-Team)
-    -   <details><summary>[Documentation](Documentation)</summary>
+    -   [Documentation](Documentation)
         -   [Presentations & Demos](Presentations-and-Demos)
             -   [AMP Presentations](AMP-Presentations)
-
-            <!-- -->
-
             -   [Demos and Meeting
                 Recordings](Demos-and-Meeting-Recordings)
 
@@ -15,7 +12,6 @@
 
             -   [Sprint documents](Sprint-documents)
 
-       </details>
 
         -   [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
             -   [AMP User Guide](AMP-User-Guide)
