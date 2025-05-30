@@ -75,76 +75,25 @@
       - [spaCy](spaCy)
       - [Tesseract](Tesseract)
       - [Vocabulary Tagging.](Vocabulary-Tagging-)
- -   [Packaging System](Packaging-System)
-
-            <!-- -->
-
-            -   [Report on HPC vs Local Environments for INA/Kaldi
-                Workflow](683706352.html)
-
-            <!-- -->
-
-            -   [Technical Tips for
-                Dev](Technical-Tips-for-Dev)
-
-            <!-- -->
-
-            -   [torque_amp - An experiment in external Galaxy
-                scheduling](torque_amp---An-experiment-in-external-Galaxy-scheduling)
-
-            <!-- -->
-
-            -   [Workflow Engine
-                Analysis](Workflow-Engine-Analysis)
-
-            <!-- -->
-
-            -   [Creating a test
-                collection](Creating-a-test-collection)
-
-            <!-- -->
-
-            -   [Workflow display debug
-                information](Workflow-display-debug-information)
-
-            <!-- -->
-
-            -   [MGM Schema, Adapter, and Output Data Types Change
-                History](683706332.html)
-
-            <!-- -->
-
-            -   [AMPPD Data Model](AMPPD-Data-Model)
-
-            <!-- -->
-
-            -   [Sample IIIF
-                Manifest](Sample-IIIF-Manifest)
-
-            <!-- -->
-
-            -   [Survey of ML tools
-                2023](Survey-of-ML-tools-2023)
-
-            <!-- -->
-
-            -   [HPC Whisper Experiment notes (2024)](795903771.html)
-
-        <!-- 
-
-        -   [Archived Pages](Archived-Pages)
-            -   [Batch Manifest](Batch-Manifest)
-
-
-            -   [Phase 2 MGM
-                Evaluations](Phase-2-MGM-Evaluations)
-                -   [Evaluation
-                    Criteria](Evaluation-Criteria)
-
-                -   [MGM - Applause
-                    Detection](MGM---Applause-Detection)
-
-                -   [MGM - Contact Sheet
+    - [Packaging System](Packaging-System)
+    - [Report on HPC vs Local Environments for INA/Kaldi Workflow](Report-on-HPC-vs-Local-Environments-for-INA-Kaldi-Workflow)
+    - [Technical Tips for Dev](Technical-Tips-for-Dev)
+    - [torque_amp - An experiment in external Galaxy scheduling](torque_amp---An-experiment-in-external-Galaxy-scheduling)
+    - [Workflow Engine Analysis](Workflow-Engine-Analysis)
+    - [Creating a test collection](Creating-a-test-collection)
+    - [Workflow display debug information](Workflow-display-debug-information)
+    - [MGM Schema, Adapter, and Output Data Types Change History](MGM-Schema--Adapter--and-Output-Data-Types-Change-History)
+    - [AMPPD Data Model](AMPPD-Data-Model)
+    - [Sample IIIF Manifest](Sample-IIIF-Manifest)
+    - [Survey of ML tools 2023](Survey-of-ML-tools-2023)
+    - [HPC Whisper Experiment notes (2024)](HPC-Whisper-Experiment-notes--2024-)
+<!--
+    - [Archived Pages](Archived-Pages)
+      - [Batch Manifest](Batch-Manifest)
+      - [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
+      - [Evaluation Criteria](Evaluation-Criteria)
+      - [MGM - Applause Detection](MGM---Applause-Detection)
+      - [MGM - Contact Sheet
                     Generation](MGM---Contact-Sheet-Generation)
         
                 -   [MGM - Entity
