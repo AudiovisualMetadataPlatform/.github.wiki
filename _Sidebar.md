@@ -11,7 +11,7 @@
       - [Create an Account](Create-an-Account)
       - [Content Structure](Content-Structure)
         - [Units](Units)
-        - [Collections](Collections
+        - [Collections](Collections)
         - [Items](Items)
         - [Content File](Content-File)
       - [Uploading Files via BatchIngest](Uploading-Files-via-Batch-Ingest)
@@ -54,98 +54,28 @@
     - [REST API for Workflow/Job Related Actions](REST-API-for-Workflow-Job-Related-Actions)
     - [Development Environment Setup](Development-Environment-Setup)
     - [Galaxy Workflow Editor](Galaxy-Workflow-Editor)
-    -   [MGM Adapters](MGM-Adapters)
-                -   [Applause
-                    Detection](Applause-Detection)
-
-                <!-- -->
-
-                -   [AWS Comprehend](AWS-Comprehend)
-
-                <!-- -->
-
-                -   [AWS Transcribe](AWS-Transcribe)
-
-                <!-- -->
-
-                -   [Azure Shot
-                    Detection](Azure-Shot-Detection)
-
-                <!-- -->
-
-                -   [Azure Video Indexer - for
-                    Developers](Azure-Video-Indexer---for-Developers)
-
-                <!-- -->
-
-                -   [Azure Video OCR](Azure-Video-OCR)
-
-                <!-- -->
-
-                -   [Contact Sheet
-                    MGMs](Contact-Sheet-MGMs)
-
-                <!-- -->
-
-                -   [Facial Recognition (FR)](683706368.html)
-
-                <!-- -->
-
-                -   [Gentle Forced
-                    Alignment](Gentle-Forced-Alignment)
-
-                <!-- -->
-
-                -   [HPC Batch
-                    Scheduling](HPC-Batch-Scheduling)
-
-                <!-- -->
-
-                -   [Human MGMs](Human-MGMs)
-
-                <!-- -->
-
-                -   [INA Speech
-                    Segmenter](INA-Speech-Segmenter)
-
-                <!-- -->
-
-                -   [INA Speech Segmenter
-                    HPC](INA-Speech-Segmenter-HPC)
-
-                <!-- -->
-
-                -   [Input Supplement](Input-Supplement)
-
-                <!-- -->
-
-                -   [JSON to VTT
-                    Generator](JSON-to-VTT-Generator)
-
-                <!-- -->
-
-                -   [Kaldi HPC](Kaldi-HPC)
-
-                <!-- -->
-
-                -   [PySceneDetect](PySceneDetect)
-
-                <!-- -->
-
-                -   [spaCy](spaCy)
-
-                <!-- -->
-
-                -   [Tesseract](Tesseract)
-
-                <!-- -->
-
-                -   [Vocabulary
-                    Tagging.](Vocabulary-Tagging.)
-
-            <!-- -->
-
-            -   [Packaging System](Packaging-System)
+    - [MGM Adapters](MGM-Adapters)
+      - [Applause Detection](Applause-Detection)
+      - [AWS Comprehend](AWS-Comprehend)
+      - [AWS Transcribe](AWS-Transcribe)
+      - [Azure Shot Detection](Azure-Shot-Detection)
+      - [Azure Video Indexer - for Developers](Azure-Video-Indexer---for-Developers)
+      - [Azure Video OCR](Azure-Video-OCR)
+      - [Contact Sheet MGMs](Contact-Sheet-MGMs)
+      - [Facial Recognition (FR)](Facial-Recognition--FR-)
+      - [Gentle Forced Alignment](Gentle-Forced-Alignment)
+      - [HPC Batch Scheduling](HPC-Batch-Scheduling)
+      - [Human MGMs](Human-MGMs)
+      - [INA Speech Segmenter](INA-Speech-Segmenter)
+      - [INA Speech Segmenter HPC](INA-Speech-Segmenter-HPC)
+      - [Input Supplement](Input-Supplement)
+      - [JSON to VTT Generator](JSON-to-VTT-Generator)
+      - [Kaldi HPC](Kaldi-HPC)
+      - [PySceneDetect](PySceneDetect)
+      - [spaCy](spaCy)
+      - [Tesseract](Tesseract)
+      - [Vocabulary Tagging.](Vocabulary-Tagging-)
+ -   [Packaging System](Packaging-System)
 
             <!-- -->
 
