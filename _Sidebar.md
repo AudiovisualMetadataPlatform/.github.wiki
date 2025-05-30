@@ -2,9 +2,9 @@
 - [Getting Started with AMP](Getting-Started-with-AMP)
 - [Our Team](Our-Team)
 - [Documentation](Documentation)
- - [Presentations & Demos](Presentations-and-Demos)
- - [AMP Presentations](AMP-Presentations)
- - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
+  - [Presentations & Demos](Presentations-and-Demos)
+  - [AMP Presentations](AMP-Presentations)
+  - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
 
         -   [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
             -   [AMP User Guide](AMP-User-Guide)
