@@ -5,7 +5,6 @@
   - [Presentations & Demos](Presentations-and-Demos)
   - [AMP Presentations](AMP-Presentations)
   - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
-
   - [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
     - [AMP User Guide](AMP-User-Guide)
       - [Introduction](Introduction)
@@ -26,131 +25,36 @@
     - [Resources](Resources)
   - [For Collection Managers](For-Collection-Managers)
     - [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
-                -   [\[MGM Template\]](711721892.html)
-
-                <!-- -->
-
-                -   [Speech-to-Text](Speech-to-Text)
-
-                <!-- -->
-
-                -   [Forced Alignment](Forced-Alignment)
-
-                <!-- -->
-
-                -   [Named Entity Recognition -
-                    NER](Named-Entity-Recognition---NER)
-
-                <!-- -->
-
-                -   [Vocabulary
-                    Tagging](Vocabulary-Tagging)
-
-                <!-- -->
-
-                -   [Audio
-                    Segmentation](Audio-Segmentation)
-
-                <!-- -->
-
-                -   [Applause
-                    Detection](Applause--Detection)
-
-                <!-- -->
-
-                -   [Facial
-                    Recognition](Facial-Recognition)
-
-                <!-- -->
-
-                -   [Shot Detection](Shot-Detection)
-
-                <!-- -->
-
-                -   [Video Optical Character Recognition -
-                    VOCR](Video-Optical-Character-Recognition---VOCR)
-
-                <!-- -->
-
-                -   [Transcript Editor
-                    HMGM](Transcript-Editor-HMGM)
-
-                <!-- -->
-
-                -   [NER Editor HMGM](NER-Editor-HMGM)
-
-                <!-- -->
-
-                -   [Azure Video
-                    Indexer](Azure-Video-Indexer)
-
-                <!-- -->
-
-                -   [Contact Sheets](Contact-Sheets)
-
-                <!-- -->
-
-                -   [Extract Audio](Extract-Audio)
-
-            <!-- -->
-
-            -   [Transferring files to the AMP Dropbox (IU
-                only)](683706283.html)
-
-            <!-- -->
-
-            -   [Supplemental Files in
-                Workflows](Supplemental-Files-in-Workflows)
-
-        <!-- -->
-
-        -   [For System
-            Administrators](For-System-Administrators)
-            -   [Access Control](Access-Control)
-
-            <!-- -->
-
-            -   [Known Issues](Known-Issues)
-
-            <!-- -->
-
-            -   [Search](Search)
-
-            <!-- -->
-
-            -   [Set up a Task Manager for Human
-                MGMs](Set-up-a-Task-Manager-for-Human-MGMs)
-
-            <!-- -->
-
-            -   [System
-                Architecture](System-Architecture)
-
-        <!-- -->
-
-        -   [For Developers](For-Developers)
-            -   [AMPPD REST API](AMPPD-REST-API)
-                -   [REST API for AMP Content
-                    Entities](REST-API-for-AMP-Content-Entities)
-
-                <!-- -->
-
-                -   [REST API for Workflow/Job Related
-                    Actions](683706340.html)
-
-            <!-- -->
-
-            -   [Development Environment
-                Setup](Development-Environment-Setup)
-
-            <!-- -->
-
-            -   [Galaxy Workflow
-                Editor](Galaxy-Workflow-Editor)
-
-            <!-- -->
-
-            -   [MGM Adapters](MGM-Adapters)
+      - [MGM Template](MGM-Template)
+      - [Speech-to-Text](Speech-to-Text)
+      - [Forced Alignment](Forced-Alignment)
+      - [Named Entity Recognition - NER](Named-Entity-Recognition---NER)
+      - [Vocabulary Tagging](Vocabulary-Tagging)
+      - [Audio Segmentation](Audio-Segmentation)
+      - [Applause Detection](Applause--Detection)
+      - [Facial Recognition](Facial-Recognition)
+      - [Shot Detection](Shot-Detection)
+      - [Video Optical Character Recognition - VOCR](Video-Optical-Character-Recognition---VOCR)
+      - [Transcript Editor HMGM](Transcript-Editor-HMGM)
+      - [NER Editor HMGM](NER-Editor-HMGM)
+      - [Azure Video Indexer](Azure-Video-Indexer)
+      - [Contact Sheets](Contact-Sheets)
+      - [Extract Audio](Extract-Audio)
+    - [Transferring files to the AMP Dropbox (IU only)](Transferring-files-to-the-AMP-Dropbox--IU-only-)
+    - [Supplemental Files in Workflows](Supplemental-Files-in-Workflows)
+  - [For System Administrators](For-System-Administrators)
+    - [Access Control](Access-Control)
+    - [Known Issues](Known-Issues)
+    - [Search](Search)
+    - [Set up a Task Manager for Human MGMs](Set-up-a-Task-Manager-for-Human-MGMs)
+    - [System Architecture](System-Architecture)
+  - [For Developers](For-Developers)
+    - [AMPPD REST API](AMPPD-REST-API)
+    - [REST API for AMP Content Entities](REST-API-for-AMP-Content-Entities)
+    - [REST API for Workflow/Job Related Actions](REST-API-for-Workflow-Job-Related-Actions)
+    - [Development Environment Setup](Development-Environment-Setup)
+    - [Galaxy Workflow Editor](Galaxy-Workflow-Editor)
+    -   [MGM Adapters](MGM-Adapters)
                 -   [Applause
                     Detection](Applause-Detection)
 
