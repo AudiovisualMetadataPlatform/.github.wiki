@@ -6,76 +6,26 @@
   - [AMP Presentations](AMP-Presentations)
   - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
 
-        -   [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
-            -   [AMP User Guide](AMP-User-Guide)
-                -   [Introduction](Introduction)
-
-                -   [Create an
-                    Account](Create-an-Account)
-
-                <!-- -->
-
-                -   [Content
-                    Structure](Content-Structure)
-                    -   [Units](Units)
-
-                    <!-- -->
-
-                    -   [Collections](Collections)
-
-                    <!-- -->
-
-                    -   [Items](Items)
-
-                    <!-- -->
-
-                    -   [Content File](Content-File)
-
-                <!-- -->
-
-                -   [Uploading Files via Batch
-                    Ingest](Uploading-Files-via-Batch-Ingest)
-
-                <!-- -->
-
-                -   [Workflow
-                    Submissions](Workflow-Submissions)
-
-                <!-- -->
-
-                -   [Dashboard](Dashboard)
-
-                <!-- -->
-
-                -   [Deliverables](Deliverables)
-
-                <!-- -->
-
-                -   [Tips for Creating a
-                    Workflow](Tips-for-Creating-a-Workflow)
-
-                <!-- -->
-
-                -   [MGM Evaluation](MGM-Evaluation)
-
-                <!-- -->
-
-                -   [Supplemental
-                    Files](Supplemental-Files)
-
-            <!-- -->
-
-            -   [Glossary](Glossary)
-
-            <!-- -->
-
-            -   [Resources](Resources)
-
-        <!-- -->
-
-        -   [For Collection
-            Managers](For-Collection-Managers)
-            -   [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
+  - [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
+    - [AMP User Guide](AMP-User-Guide)
+      - [Introduction](Introduction)
+      - [Create an Account](Create-an-Account)
+      - [Content Structure](Content-Structure)
+        - [Units](Units)
+        - [Collections](Collections
+        - [Items](Items)
+        - [Content File](Content-File)
+      - [Uploading Files via BatchIngest](Uploading-Files-via-Batch-Ingest)
+      - [Workflow Submissions](Workflow-Submissions)
+      - [Dashboard](Dashboard)
+      - [Deliverables](Deliverables)
+      - [Tips for Creating a Workflow](Tips-for-Creating-a-Workflow)
+      - [MGM Evaluation](MGM-Evaluation)
+      - [Supplemental Files](Supplemental-Files)
+    - [Glossary](Glossary)
+    - [Resources](Resources)
+  - [For Collection Managers](For-Collection-Managers)
+    - [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
                 -   [\[MGM Template\]](711721892.html)
 
                 <!-- -->
