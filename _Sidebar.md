@@ -87,8 +87,7 @@
   - [Survey of ML tools 2023](Survey-of-ML-tools-2023)
   - [HPC Whisper Experiment notes (2024)](HPC-Whisper-Experiment-notes--2024-)
   - [Resources](Resources)
-<!--
-    - [Archived Pages](Archived-Pages)
+### [Archived Pages](Archived-Pages)
       - [Batch Manifest](Batch-Manifest)
       - [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
       - [Evaluation Criteria](Evaluation-Criteria)
