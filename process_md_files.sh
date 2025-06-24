@@ -28,6 +28,9 @@ for filename in ./*.md; do
     ## Need to clean up things that look like (Known-Issues_770048326.html) to look like (Known-Issues)
     ## This looks for any pattern _*.html and removes everything starting at the underscore. Md page names contain only dashes, not underscores
     sed -i.bak 's/\(.*\)_.*\.html/\1/' "$filename"
+    
+    ## This looks for the navigation pattern that begins with and removes the first options and re-numbers the remaining
+    perl -i.bak -ne 'if (/^\s*1\.\s+\[IUB Libraries - AMP \(Audiovisual Metadata Platform\)\]\(index\.html\)/) { $in_list = 1; $i = 1; next } if ($in_list && /^\s*\d+\.\s+\[.*?\]\(.*?\)/) { s/^\s*\d+\./($i++) . "."/e } else { $in_list = 0 } print' "filename"
 
     # To make header navigation work, need to fix all the nav links
     #sed -i.bak 's/Documentation_683706281\.html/Documentation/g' "$filename"
