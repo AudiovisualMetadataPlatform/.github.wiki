@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Development Environment Setup ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Development Environment Setup <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ### Tools <a id='DevelopmentEnvironmentSetup-Tools'></a>

@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMPPD Data Model ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# AMPPD Data Model <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 \

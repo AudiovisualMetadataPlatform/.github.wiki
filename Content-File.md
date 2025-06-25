@@ -4,7 +4,7 @@
 4.  [AMP User Guide](AMP-User-Guide)
 5.  [Content Structure](Content-Structure)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Content File ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Content File <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 A Content File can be viewed and edited using the Content File Page.

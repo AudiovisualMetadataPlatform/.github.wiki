@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM Adapters ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM Adapters <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 David] on Sep 19, 2023
 

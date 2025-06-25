@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Extract Audio ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Extract Audio <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [Inputs](#ExtractAudio-Inputs)

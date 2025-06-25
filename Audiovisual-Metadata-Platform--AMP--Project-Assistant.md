@@ -1,7 +1,7 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 2.  [Documentation](Documentation)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Audiovisual Metadata Platform (AMP) Project Assistant ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Audiovisual Metadata Platform (AMP) Project Assistant <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-4968d] on Jun 27, 2022
 

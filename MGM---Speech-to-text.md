@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Speech-to-text ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM - Speech-to-text <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 by [ Feng, Ying] on Jun 01, 2022
 

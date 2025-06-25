@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Collection Managers](For-Collection-Managers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Transferring files to the AMP Dropbox (IU only) ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Transferring files to the AMP Dropbox (IU only) <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Lynema, Emily] on Sep 05, 2023
 

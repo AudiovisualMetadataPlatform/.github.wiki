@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Evaluation Criteria ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Evaluation Criteria <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 For each MGM category, we consider the following criteria in evaluating

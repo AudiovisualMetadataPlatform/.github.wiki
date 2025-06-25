@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Tesseract ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Tesseract <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Ying] on Apr 29, 2022
 

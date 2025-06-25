@@ -5,7 +5,7 @@
 4.  [AMP User Guide](AMP-User-Guide)
 
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Dashboard ]
+# Dashboard 
 
 Page Sections:
 

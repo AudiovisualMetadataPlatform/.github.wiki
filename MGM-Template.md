@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers.md)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : \[MGM Template\] ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# \[MGM Template\] <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [Inputs](#id-%5BMGMTemplate%5D-Inputs)

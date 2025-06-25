@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : spaCy ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# spaCy <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on Nov 19, 2019
 

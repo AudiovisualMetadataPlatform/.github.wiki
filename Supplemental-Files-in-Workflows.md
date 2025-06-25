@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Collection Managers](For-Collection-Managers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Supplemental Files in Workflows ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Supplemental Files in Workflows <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Emily] on Sep 05, 2023
 

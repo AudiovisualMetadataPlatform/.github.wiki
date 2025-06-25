@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Music Program OCR ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM - Music Program OCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 2020
 

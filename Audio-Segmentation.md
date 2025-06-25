@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Audio Segmentation ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Audio Segmentation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-53829] on Dec 23, 2022
 

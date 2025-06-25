@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [Archived Pages](Archived-Pages)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Storage Manager Filesystem Layout ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Storage Manager Filesystem Layout <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 []

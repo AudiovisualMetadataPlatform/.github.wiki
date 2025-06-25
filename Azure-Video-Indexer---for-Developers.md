@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Azure Video Indexer - for Developers ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Azure Video Indexer - for Developers <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-93e8d] on Jan 31, 2023
 

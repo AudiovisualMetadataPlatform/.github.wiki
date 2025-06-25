@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Facial Recognition (FR) ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Facial Recognition (FR) <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ## FR Process <a id='FacialRecognition(FR)-FRProcess'></a>

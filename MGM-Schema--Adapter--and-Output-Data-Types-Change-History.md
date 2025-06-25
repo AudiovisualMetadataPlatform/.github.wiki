@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM Schema, Adapter, and Output Data Types Change History ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM Schema, Adapter, and Output Data Types Change History <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 This page documents the change history of MGM schema formats (as

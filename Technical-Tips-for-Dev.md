@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Technical Tips for Dev ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Technical Tips for Dev <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 User (dan@portalmedia.com)] on May 13, 2021
 

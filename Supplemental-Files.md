@@ -3,7 +3,7 @@
 3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
 4.  [AMP User Guide](AMP-User-Guide)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Supplemental Files ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Supplemental Files <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 The supplemental files page allows the user to upload additional files

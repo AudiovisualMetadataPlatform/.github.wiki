@@ -3,7 +3,7 @@
 3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
 4.  [AMP User Guide](AMP-User-Guide)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Content Structure ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Content Structure <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 In this section we will go through how data is structured using the AMP

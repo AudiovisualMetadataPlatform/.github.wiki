@@ -4,7 +4,7 @@
 4.  [AMP User Guide](AMP-User-Guide)
 5.  [Content Structure](Content-Structure)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Items ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Items <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 Items can be created, viewed, and edited using the Item Page.**\

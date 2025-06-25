@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : NER Editor HMGM ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# NER Editor HMGM <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-93e8d] on Feb 28, 2023
 

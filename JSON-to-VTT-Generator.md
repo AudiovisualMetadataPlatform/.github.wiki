@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : JSON to VTT Generator ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# JSON to VTT Generator <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 2020
 

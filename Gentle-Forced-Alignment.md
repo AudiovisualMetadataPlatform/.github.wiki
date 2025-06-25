@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Gentle Forced Alignment ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Gentle Forced Alignment <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on May 04, 2021
 

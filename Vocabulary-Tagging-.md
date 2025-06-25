@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Vocabulary Tagging. ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Vocabulary Tagging. <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 by [ user-4968d] on Oct 14, 2022
 

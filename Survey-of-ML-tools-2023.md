@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Survey of ML tools 2023 ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Survey of ML tools 2023 <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 Tool evaluation categories:

@@ -3,7 +3,7 @@
 4.  [For System
     Administrators](For-System-Administrators)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Set up a Task Manager for Human MGMs ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Set up a Task Manager for Human MGMs <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 AMP has the capability to create issues in either Jira or Trello when a

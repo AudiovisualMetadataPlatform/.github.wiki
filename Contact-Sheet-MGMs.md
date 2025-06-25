@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Contact Sheet MGMs ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Contact Sheet MGMs <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 by [ Feng, Ying] on Apr 27, 2022
 

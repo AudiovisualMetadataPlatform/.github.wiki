@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : torque_amp - An experiment in external Galaxy scheduling ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# torque_amp - An experiment in external Galaxy scheduling <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 2022
 

@@ -1,6 +1,6 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Documentation ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Documentation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 [ Feng, Ying] on Sep 13, 2019
 

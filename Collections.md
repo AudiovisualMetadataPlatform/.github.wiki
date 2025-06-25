@@ -4,7 +4,7 @@
 4.  [AMP User Guide](AMP-User-Guide)
 5.  [Content Structure](Content-Structure)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Collections ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Collections <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 Collections are exist within a Unit. **\

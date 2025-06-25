@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Human MGMs ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Human MGMs <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ## Source Code <a id='HumanMGMs-SourceCode'></a>

@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Speech-to-Text ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Speech-to-Text <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Emily] on Sep 07, 2023
 

@@ -3,7 +3,7 @@
 4.  [For System
     Administrators](For-System-Administrators)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Search ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Search <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ## Item Search <a id='Search-ItemSearch'></a>

@@ -3,7 +3,7 @@
 3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
 4.  [AMP User Guide](AMP-User-Guide)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow Submissions ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Workflow Submissions <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Emily] on Sep 05, 2023
 

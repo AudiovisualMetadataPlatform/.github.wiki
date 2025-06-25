@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Kaldi HPC ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Kaldi HPC <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 2021
 

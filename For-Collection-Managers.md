@@ -1,7 +1,7 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 2.  [Documentation](Documentation)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : For Collection Managers ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# For Collection Managers <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)

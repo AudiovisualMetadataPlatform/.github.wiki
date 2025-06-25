@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Contact Sheets ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Contact Sheets <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-4968d] on Feb 27, 2023
 

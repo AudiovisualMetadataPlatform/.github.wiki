@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Vocabulary Tagging ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Vocabulary Tagging <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-93e8d] on Jan 17, 2023
 

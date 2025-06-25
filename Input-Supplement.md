@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Input Supplement ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Input Supplement <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ## Process <a id='InputSupplement-Process'></a>

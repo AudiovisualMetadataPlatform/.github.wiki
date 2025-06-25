@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AWS Comprehend ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# AWS Comprehend <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on Dec 02, 2019
 

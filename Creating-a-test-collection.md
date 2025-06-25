@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Creating a test collection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Creating a test collection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 \

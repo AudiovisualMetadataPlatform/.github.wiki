@@ -1,6 +1,6 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Our Team ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Our Team <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Lynema, Emily] on Sep 12, 2023
 

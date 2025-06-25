@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Forced Alignment ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM - Forced Alignment <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on Apr 02, 2021
 

@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Named Entity Recognition - NER ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Named Entity Recognition - NER <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [Inputs](#NamedEntityRecognitionNER-Inputs)

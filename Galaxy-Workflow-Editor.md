@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Galaxy Workflow Editor ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Galaxy Workflow Editor <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 Summary of most relevant knowledge learned so far regarding WF editor

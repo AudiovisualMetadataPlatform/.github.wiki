@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : INA Speech Segmenter ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# INA Speech Segmenter <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   About

@@ -3,7 +3,7 @@
 4.  [For System
     Administrators](For-System-Administrators)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Known Issues ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Known Issues <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 ## Release 1.0.1 <a id='KnownIssues-Release1.0.1'></a>

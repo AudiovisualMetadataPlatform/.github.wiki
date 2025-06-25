@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [AMPPD REST API](AMPPD-REST-API)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : REST API for Workflow/Job Related Actions ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# REST API for Workflow/Job Related Actions <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 (naresh.marri@htcindia.com)] on Jun 18, 2021
 

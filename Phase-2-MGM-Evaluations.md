@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [Archived Pages](Archived-Pages)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Phase 2 MGM Evaluations ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Phase 2 MGM Evaluations <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Butcher] on Aug 01, 2023
 

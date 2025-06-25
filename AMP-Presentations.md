@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [Presentations & Demos](Presentations-and-Demos)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP Presentations ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# AMP Presentations <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Lynema, Emily] on Sep 07, 2023
 

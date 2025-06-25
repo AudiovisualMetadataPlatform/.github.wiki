@@ -3,7 +3,7 @@
 3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
 4.  [AMP User Guide](AMP-User-Guide)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Uploading Files via Batch Ingest ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Uploading Files via Batch Ingest <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Brandon] on Oct 30, 2023
 

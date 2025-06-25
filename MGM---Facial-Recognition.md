@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Facial Recognition ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM - Facial Recognition <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 by [ Unknown User (shawn@weareavp.com)] on Jul 08, 2021
 

@@ -3,7 +3,7 @@
 3.  [Archived Pages](Archived-Pages.md)
 4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations.md)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Applause Detection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# MGM - Applause Detection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on May 21, 2021
 

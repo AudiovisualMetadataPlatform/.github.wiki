@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow display debug information ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Workflow display debug information <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 2023
 

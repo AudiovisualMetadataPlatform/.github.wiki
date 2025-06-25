@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For System Administrators](For-System-Administrators)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Access Control ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Access Control <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 In addition to the hard-coded Administrator role, AMP provides 5 roles.

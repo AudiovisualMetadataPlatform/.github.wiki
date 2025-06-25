@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For_Developers.md)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow Engine Analysis ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Workflow Engine Analysis <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 [[![](rest/documentConversion/latest/conversion/thumbnail/683707204/1)](/confluence-prd/download/attachments/683706223/WorkflowEnginesAnalysis.docx?version=1&modificationDate=1562837373000&api=v2)[]]

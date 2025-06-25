@@ -3,7 +3,7 @@
 4.  [For System
     Administrators](For-System-Administrators)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : System Architecture ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# System Architecture <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 Ying] on Oct 03, 2023
 

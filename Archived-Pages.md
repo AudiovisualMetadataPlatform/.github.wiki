@@ -1,7 +1,7 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 2.  [Documentation](Documentation)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Archived Pages ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Archived Pages <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
   - [Batch Manifest](Batch-Manifest)
   - [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)

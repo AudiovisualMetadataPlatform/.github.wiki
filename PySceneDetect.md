@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : PySceneDetect ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# PySceneDetect <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 on Sep 08, 2020
 

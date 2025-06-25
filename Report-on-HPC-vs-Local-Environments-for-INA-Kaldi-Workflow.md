@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [For Developers](For-Developers)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Report on HPC vs Local Environments for INA/Kaldi Workflow ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Report on HPC vs Local Environments for INA/Kaldi Workflow <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-4968d] on Jan 23, 2023
 

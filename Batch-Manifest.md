@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [Archived Pages](Archived-Pages)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Batch Manifest ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Batch Manifest <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 AMP\'s *batch ingest* feature is currently the only method provided for

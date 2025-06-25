@@ -1,7 +1,7 @@
 1.  [AMP: Audiovisual Metadata Platform](Home)
 2.  [Documentation](Documentation)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : For System Administrators ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# For System Administrators <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [Access Control](Access-Control)

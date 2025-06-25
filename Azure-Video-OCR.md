@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Azure Video OCR ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Azure Video OCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 by [ Feng, Ying] on Apr 29, 2022
 

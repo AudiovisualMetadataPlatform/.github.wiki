@@ -3,7 +3,7 @@
 3.  [For Developers](For-Developers)
 4.  [MGM Adapters](MGM-Adapters)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Azure Shot Detection ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Azure Shot Detection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
 -   [About ]
