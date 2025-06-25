@@ -2,7 +2,6 @@
 
 # Our Team <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Lynema, Emily] on Sep 12, 2023
 
 # CURRENT AMP TEAM MEMBERS <a id='OurTeam-CURRENTAMPTEAMMEMBERS'></a>
 
@@ -160,7 +159,7 @@ Caroline**](https://www.portalmedia.com/about-us/) - Developer; Portal Media / 
 Tanya](https://liberalarts.utexas.edu/english/faculty/tc24933) **- Associate Professor; University of Texas\--Austin,
 Department of English
 
-**[[Choi, Kahyun](http://kahyunchoi.com/) ]**[- Assistant Professor of
+**[Choi, Kahyun](http://kahyunchoi.com/)**[- Assistant Professor of
 Information and Library Science; Indiana
 University]
 
@@ -170,15 +169,15 @@ Specialist;] Library of Congress Labs
 
 [**Giarlo, Michael**](https://mike.giarlo.name/) - Technical Manager; Stanford University Library 
 
-**[[Lepczyk, Tim](https://timlepczyk.com/cv)]**[ - Repository and
+**[Lepczyk, Tim](https://timlepczyk.com/cv)**[ - Repository and
 Metadata Systems Manager; GBH Archives]
 
-**[[Pustejovsky, James ](http://jamespusto.com/)]**[- TJX/Feldberg Chair of
+**[Pustejovsky, James ](http://jamespusto.com/)**[- TJX/Feldberg Chair of
 Computer Science; Brandeis University, Department of Computer
 Science]
 
-**[[Plale,
-Beth](https://engineering.indiana.edu/contact/profile/?Beth_Plale)]**[ - Professor of Computer
+**[Plale,
+Beth](https://engineering.indiana.edu/contact/profile/?Beth_Plale)**[ - Professor of Computer
 Engineering; Director, Data to Insight Center; Executive Director,
 Pervasive Technology Institute]
 

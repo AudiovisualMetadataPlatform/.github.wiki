@@ -113,7 +113,7 @@ supplemental file, you need four fields:
     place the file at the Collection, Item, or Content File level
 -   **Supplemental File** - the filename of the binary file (which needs
     to be found in the same Dropbox as the media files)
--   **Supplemental File Label **- the user must provide a label (or
+-   **Supplemental File Label**- the user must provide a label (or
     title) for the supplemental file. That label will be used to
     uniquely identify the file in association with the item. One cannot
     have multiple supplementary files with the same name associated with

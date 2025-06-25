@@ -34,7 +34,10 @@ for filename in ./*.md; do
     #perl -i.bak -ne 'if (/^\s*1\.\s+\[IUB Libraries - AMP \(Audiovisual Metadata Platform\)\]\(index\.html\)/) { $in_list = 1; $i = 1; next } if ($in_list && /^\s*\d+\.\s+\[.*?\]\(.*?\)/) { s/^\s*\d+\./($i++) . "."/e } else { $in_list = 0 } print' "$filename"
 
     ## Clean up the page headers to remove the unnecessary labels
-    sed -i.bak 's/^\(# \)\[ IUB Libraries - AMP (Audiovisual Metadata Platform) : \(.*\)\]/\1\2/' "$filename"
+    #sed -i.bak 's/^\(# \)\[ IUB Libraries - AMP (Audiovisual Metadata Platform) : \(.*\)\]/\1\2/' "$filename"
+    
+    ## Remove the entries about last editor at the top of the page
+    sed -i.bak -E '/[on [A-Za-z]{3} [0-9]{1,2}, [0-9]{4}$/d' "$filename"
     
   else
     echo "No .md files found in the current directory."
