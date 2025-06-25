@@ -5,7 +5,6 @@
 
 # Azure Video Indexer - for Developers <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d] on Jan 31, 2023
 
 -   [About ]
     -   [Video indexer builds upon media AI technologies to make it

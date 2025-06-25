@@ -48,8 +48,8 @@ Center/Archive, Indiana University]
 **Cram, Greg** - Collections Partner; Director of Copyright, Permissions
 and Information Policy, New York Public Library
 
-**[Curtis, Carmel](https://libraries.indiana.edu/carmel-curtis)** - [Collections Partner; Film Digitization Specialist,
-Indiana University]
+**[Curtis, Carmel](https://libraries.indiana.edu/carmel-curtis)** - Collections Partner; Film Digitization Specialist,
+Indiana University
 
 **Duryee, Alex - Collections Partner; Metadata Archivist, New York
 Public Library**
@@ -79,27 +79,27 @@ Indiana University**
 Allison**](https://libraries.indiana.edu/allison-mcclanahan) - Librarian, Archives of Traditional Music
 
 **Mellon, Mary** - Collections
-Partner[; ]Digital Archivist, Indiana
+Partner; Digital Archivist, Indiana
 University
 
 **[Mitchell, Madeline](https://libraries.indiana.edu/madeline-webb-mitchell)** - Collections Partner[; Media Archivist & Assistant
 Librarian, Indiana University]
 
-[**O\'Brien, Molly** - Collections Partner; Manager of Metadata
-Services, New York Public Library]
+**O\'Brien, Molly** - Collections Partner; Manager of Metadata
+Services, New York Public Library
 
-[**Rangel, Crystal** - Manager of Audio and Moving Image
-Description]
+**Rangel, Crystal** - Manager of Audio and Moving Image
+Description
 
 **[Stoeltje,
 Rachael](https://libraries.indiana.edu/rachael-stoeltje)** - Collections Partner; [Director
 of ][IU Libraries Moving Image Archive,
 Indiana University]
 
-[[**Vanden
+[**Vanden
 Dries, William**](https://aaamc.indiana.edu/About/Staff) - Collections Partner; Project Manager of the Archives
 of African American Music and Culture, Indiana
-University]
+University
 
 **[Van
 Malssen, Kara](https://www.weareavp.com/team/kara-van-malssen/)** - UX Research; Managing Director of Consulting, AVP
@@ -159,27 +159,27 @@ Caroline**](https://www.portalmedia.com/about-us/) - Developer; Portal Media / 
 Tanya](https://liberalarts.utexas.edu/english/faculty/tc24933) **- Associate Professor; University of Texas\--Austin,
 Department of English
 
-**[Choi, Kahyun](http://kahyunchoi.com/)**[- Assistant Professor of
+**[Choi, Kahyun](http://kahyunchoi.com/)**- Assistant Professor of
 Information and Library Science; Indiana
-University]
+University
 
 **[Ferriter,
-Meghan](https://blogs.loc.gov/thesignal/author/mefe/)** - [Senior Innovation
-Specialist;] Library of Congress Labs
+Meghan](https://blogs.loc.gov/thesignal/author/mefe/)** - Senior Innovation
+Specialist; Library of Congress Labs
 
 [**Giarlo, Michael**](https://mike.giarlo.name/) - Technical Manager; Stanford University Library 
 
-**[Lepczyk, Tim](https://timlepczyk.com/cv)**[ - Repository and
-Metadata Systems Manager; GBH Archives]
+**[Lepczyk, Tim](https://timlepczyk.com/cv)** - Repository and
+Metadata Systems Manager; GBH Archives
 
-**[Pustejovsky, James ](http://jamespusto.com/)**[- TJX/Feldberg Chair of
+**[Pustejovsky, James ](http://jamespusto.com/)**- TJX/Feldberg Chair of
 Computer Science; Brandeis University, Department of Computer
-Science]
+Science
 
 **[Plale,
-Beth](https://engineering.indiana.edu/contact/profile/?Beth_Plale)**[ - Professor of Computer
+Beth](https://engineering.indiana.edu/contact/profile/?Beth_Plale)** - Professor of Computer
 Engineering; Director, Data to Insight Center; Executive Director,
-Pervasive Technology Institute]
+Pervasive Technology Institute
 
 \
 

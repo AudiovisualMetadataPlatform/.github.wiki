@@ -5,7 +5,6 @@
 
 # Workflow Submissions <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 05, 2023
 
 [ ]
 

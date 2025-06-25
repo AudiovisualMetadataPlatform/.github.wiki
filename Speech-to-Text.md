@@ -5,7 +5,6 @@
 
 # Speech-to-Text <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 07, 2023
 
 
 -   [Inputs](#SpeechtoText-Inputs)

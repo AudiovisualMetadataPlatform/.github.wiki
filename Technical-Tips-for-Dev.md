@@ -4,7 +4,6 @@
 
 # Technical Tips for Dev <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-User (dan@portalmedia.com)] on May 13, 2021
 
 This is a place for technical notes describing how some problems were
 solved, which may help others who would implement deployments in the

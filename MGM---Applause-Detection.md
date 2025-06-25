@@ -5,7 +5,6 @@
 
 # MGM - Applause Detection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on May 21, 2021
 
 -   [Category description and use
     cases](#MGMApplauseDetection-Categorydescriptionandusecases)

@@ -5,7 +5,6 @@
 
 # spaCy <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on Nov 19, 2019
 
 \
 

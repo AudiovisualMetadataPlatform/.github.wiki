@@ -4,7 +4,6 @@
 
 # AMP Presentations <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Lynema, Emily] on Sep 07, 2023
 
 This is a complete list of presentations given about the AMP project. It
 is organized by date (YYYY-MM-DD), presentation title, presenters, and

@@ -5,7 +5,6 @@
 
 # Contact Sheet MGMs <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying] on Apr 27, 2022
 
 -   About
     -   The Contact Sheet MGMs are python based tools that take in a

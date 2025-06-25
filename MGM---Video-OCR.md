@@ -5,7 +5,6 @@
 
 # MGM - Video OCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMVideoOCR-Categorydescriptionandusecases)

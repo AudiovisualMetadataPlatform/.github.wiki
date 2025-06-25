@@ -5,7 +5,6 @@
 
 # Video Optical Character Recognition - VOCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d] on Jan 31, 2023
 
 -   [Inputs](#VideoOpticalCharacterRecognitionVOCR-Inputs)
 -   [Output

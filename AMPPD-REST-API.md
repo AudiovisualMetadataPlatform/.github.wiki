@@ -4,7 +4,6 @@
 
 # AMPPD REST API <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Jan 26, 2023
 
 For the staging environment, external (non-IU) users can access AMPPD UI
 via [https://amppd.dlib.indiana.edu/](https://amppd.dlib.indiana.edu/rest/), and the AMPPD backend (rest API)

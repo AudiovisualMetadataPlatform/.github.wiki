@@ -5,7 +5,6 @@
 
 # PySceneDetect <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on Sep 08, 2020
 
 -   About
     -   The PySceneDetect adapter is a python based tool that takes a

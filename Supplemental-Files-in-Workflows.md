@@ -4,7 +4,6 @@
 
 # Supplemental Files in Workflows <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 05, 2023
 
 The Audiovisual Metadata Platform (AMP) facilitates the generation of
 metadata to support discovery and use of digitized and born-digital

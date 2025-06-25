@@ -5,7 +5,6 @@
 
 # Gentle Forced Alignment <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on May 04, 2021
 
 -   About
     -   The Forced Alignment tool is a wrapper around the python tool

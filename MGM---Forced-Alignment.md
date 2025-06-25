@@ -5,7 +5,6 @@
 
 # MGM - Forced Alignment <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on Apr 02, 2021
 
 -   [Category description and use
     cases](#MGMForcedAlignment-Categorydescriptionandusecases)

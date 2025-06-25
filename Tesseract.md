@@ -5,7 +5,6 @@
 
 # Tesseract <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Ying] on Apr 29, 2022
 
 -   About 
     -   [Tesseract is an optical character recognition engine for

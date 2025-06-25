@@ -4,7 +4,6 @@
 
 # Phase 2 MGM Evaluations <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Butcher] on Aug 01, 2023
 
 -   [Evaluation Criteria](Evaluation-Criteria)
 -   [MGM - Applause Detection](MGM---Applause-Detection)

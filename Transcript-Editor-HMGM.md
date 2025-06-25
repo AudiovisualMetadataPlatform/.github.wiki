@@ -5,7 +5,6 @@
 
 # Transcript Editor HMGM <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 07, 2023
 
 -   [Inputs](#TranscriptEditorHMGM-Inputs)
 -   [Output Formats](#TranscriptEditorHMGM-OutputFormats)

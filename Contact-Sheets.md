@@ -5,7 +5,6 @@
 
 # Contact Sheets <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d] on Feb 27, 2023
 
 -   [Inputs](#ContactSheets-Inputs)
 -   [Output Formats](#ContactSheets-OutputFormats)

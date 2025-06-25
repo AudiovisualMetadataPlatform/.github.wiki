@@ -2,7 +2,6 @@
 
 # Documentation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Feng, Ying] on Sep 13, 2019
 
 All finalized decisions about AMP functionality, architecture, and
 development are provided in this section of the wiki.

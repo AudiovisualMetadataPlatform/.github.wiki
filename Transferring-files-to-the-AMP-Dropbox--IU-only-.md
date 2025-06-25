@@ -4,7 +4,6 @@
 
 # Transferring files to the AMP Dropbox (IU only) <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Lynema, Emily] on Sep 05, 2023
 
 Before a batch ingest can transfer the files to the database that the
 workflows pulls data from, all media files need to be uploaded to the

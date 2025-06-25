@@ -5,7 +5,6 @@
 
 # Uploading Files via Batch Ingest <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Brandon] on Oct 30, 2023
 
 \
 

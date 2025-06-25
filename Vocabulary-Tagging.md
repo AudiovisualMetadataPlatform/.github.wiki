@@ -5,7 +5,6 @@
 
 # Vocabulary Tagging <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d] on Jan 17, 2023
 
 -   [Inputs](#VocabularyTagging-Inputs)
 -   [Output Formats](#VocabularyTagging-OutputFormats)

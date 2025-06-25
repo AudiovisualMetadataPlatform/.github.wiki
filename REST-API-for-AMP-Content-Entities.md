@@ -5,7 +5,6 @@
 
 # REST API for AMP Content Entities <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(naresh.marri@htcindia.com)] on Jun 30, 2021
 
 ## Index <a id='RESTAPIforAMPContentEntities-Index'></a>
 

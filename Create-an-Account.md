@@ -5,7 +5,6 @@
 
 # Create an Account <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 07, 2023
 
 If this is your first time using AMP or you are not currently logged in,
 you will be directed to the Sign In page upon visiting the AMP URL. To

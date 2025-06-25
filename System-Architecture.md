@@ -5,7 +5,6 @@
 
 # System Architecture <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Ying] on Oct 03, 2023
 
 \
 

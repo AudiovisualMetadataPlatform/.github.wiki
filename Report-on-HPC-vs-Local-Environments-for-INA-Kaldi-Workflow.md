@@ -4,7 +4,6 @@
 
 # Report on HPC vs Local Environments for INA/Kaldi Workflow <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d] on Jan 23, 2023
 
 The following is a report on the results of a test of two different
 computing environments for a Kaldi-based transcript workflow in AMP: a

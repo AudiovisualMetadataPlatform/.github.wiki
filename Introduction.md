@@ -5,7 +5,6 @@
 
 # Introduction <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-Emily] on Sep 07, 2023
 
 The Audiovisual Metadata Platform, or AMP, is a software platform that
 aims to generate metadata for digitized and born digital audiovisual

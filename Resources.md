@@ -4,7 +4,6 @@
 
 # Resources <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(jacksutt)] on Jan 13, 2020
 
 ## Galaxy <a id='Resources-Galaxy'></a>
 

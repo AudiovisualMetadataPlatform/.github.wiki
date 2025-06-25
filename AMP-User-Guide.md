@@ -4,7 +4,6 @@
 
 # AMP User Guide <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d] on Sep 21, 2021
 
 -   [Introduction](Introduction)
 -   [Create an Account](Create-an-Account)

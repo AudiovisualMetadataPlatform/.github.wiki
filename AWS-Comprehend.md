@@ -5,7 +5,6 @@
 
 # AWS Comprehend <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on Dec 02, 2019
 
 -   About
     -   The AWS Comprehend adapter is a python based tool that takes in

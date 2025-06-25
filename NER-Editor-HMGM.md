@@ -5,7 +5,6 @@
 
 # NER Editor HMGM <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-93e8d] on Feb 28, 2023
 
 -   [Inputs](#NEREditorHMGM-Inputs)
 -   [Output Formats](#NEREditorHMGM-OutputFormats)

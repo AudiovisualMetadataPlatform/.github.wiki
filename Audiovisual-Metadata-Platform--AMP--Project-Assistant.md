@@ -3,7 +3,6 @@
 
 # Audiovisual Metadata Platform (AMP) Project Assistant <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-4968d] on Jun 27, 2022
 
 **To apply, please send a resume to Jon Dunn, Assistant Dean for Library
 Technologies, jwd \*at\* iu.edu**

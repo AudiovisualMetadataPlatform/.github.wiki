@@ -5,7 +5,6 @@
 
 # Azure Video OCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying] on Apr 29, 2022
 
 -   [About ]
     -   [Azure Video OCR utilizes the results produced by Azure Video

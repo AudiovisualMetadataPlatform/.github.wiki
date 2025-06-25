@@ -4,7 +4,6 @@
 
 # MGM Adapters <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-David] on Sep 19, 2023
 
 MGM adapters are really a subset of Galaxy tools that use the Tool XML
 file

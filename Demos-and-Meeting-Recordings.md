@@ -4,7 +4,6 @@
 
 # Demos and Meeting Recordings <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Lynema, Emily] on Sep 11, 2023
 
 ### All recordings are available [here](https://amp.aviaryplatform.com/collections/1023). <a id='DemosandMeetingRecordings-Allrecordingsareavailablehere.'></a>
 

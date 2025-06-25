@@ -5,7 +5,6 @@
 
 # MGM - Vocabulary Tagging. <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ user-4968d] on Oct 14, 2022
 
 -   [Category description and use
     cases](#MGMVocabularyTagging.-Categorydescriptionandusecases)

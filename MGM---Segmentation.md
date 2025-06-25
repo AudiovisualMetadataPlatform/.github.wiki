@@ -5,7 +5,6 @@
 
 # MGM - Segmentation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Unknown User (lfischer@utexas.edu)] on May 13, 2021
 
 -   [Category description and use
     cases](#MGMSegmentation-Categorydescriptionandusecases)

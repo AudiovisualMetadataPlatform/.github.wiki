@@ -5,7 +5,6 @@
 
 # Shot Detection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-53829] on Dec 26, 2022
 
 -   [Inputs](#ShotDetection-Inputs)
 -   [Output Formats](#ShotDetection-OutputFormats)

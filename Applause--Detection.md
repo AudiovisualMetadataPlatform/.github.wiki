@@ -5,7 +5,6 @@
 
 # Applause Detection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-user-53829] on Dec 23, 2022
 
 -   [Inputs](#ApplauseDetection-Inputs)
 -   [Output Formats](#ApplauseDetection-OutputFormats)

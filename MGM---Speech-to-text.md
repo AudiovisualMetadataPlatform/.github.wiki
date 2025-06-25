@@ -5,7 +5,6 @@
 
 # MGM - Speech-to-text <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Feng, Ying] on Jun 01, 2022
 
 -   [Category description and use
     cases](#MGMSpeechtotext-Categorydescriptionandusecases)

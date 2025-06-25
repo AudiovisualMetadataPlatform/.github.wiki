@@ -5,7 +5,6 @@
 
 # MGM - Facial Recognition <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-by [ Unknown User (shawn@weareavp.com)] on Jul 08, 2021
 
 -   [Category description and use
     cases](#MGMFacialRecognition-Categorydescriptionandusecases)

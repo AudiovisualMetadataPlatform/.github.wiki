@@ -5,7 +5,6 @@
 
 # REST API for Workflow/Job Related Actions <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-(naresh.marri@htcindia.com)] on Jun 18, 2021
 
 Most workflow/job related requests are sent via AMP UI (or REST
 endpoints), upon which AMP generates corresponding REST request to

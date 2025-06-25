@@ -4,7 +4,6 @@
 
 # MGMs (Metadata Generation Mechanisms) <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-[ Lynema, Emily] on Sep 07, 2023
 
 ## List of MGMs <a id='MGMs(MetadataGenerationMechanisms)-ListofMGMs'></a>
 

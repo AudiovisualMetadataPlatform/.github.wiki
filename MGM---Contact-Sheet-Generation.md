@@ -5,7 +5,6 @@
 
 # MGM - Contact Sheet Generation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-on Aug 13, 2020
 
 \
 
