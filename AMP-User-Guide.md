@@ -2,7 +2,7 @@
 2.  [Documentation](Documentation)
 3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP User Guide ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# AMP User Guide <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-4968d] on Sep 21, 2021
 

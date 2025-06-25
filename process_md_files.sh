@@ -33,6 +33,8 @@ for filename in ./*.md; do
     ## This looks for the navigation pattern that begins with 1. [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)and removes the that first 1. in the list and re-numbers the remaining navigation items in the list
     #perl -i.bak -ne 'if (/^\s*1\.\s+\[IUB Libraries - AMP \(Audiovisual Metadata Platform\)\]\(index\.html\)/) { $in_list = 1; $i = 1; next } if ($in_list && /^\s*\d+\.\s+\[.*?\]\(.*?\)/) { s/^\s*\d+\./($i++) . "."/e } else { $in_list = 0 } print' "$filename"
 
+    ## Clean up the page headers to remove the unnecessary labels
+    sed -i.bak 's/^\(# \)\[ IUB Libraries - AMP (Audiovisual Metadata Platform) : \(.*\)\]/\1\2/' "$filename"
     
   else
     echo "No .md files found in the current directory."

@@ -3,7 +3,7 @@
 3.  [For Collection Managers](For-Collection-Managers)
 4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
-# [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Video Optical Character Recognition - VOCR ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
+# Video Optical Character Recognition - VOCR <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 user-93e8d] on Jan 31, 2023
 
