@@ -1,8 +1,7 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [For Developers](For-Developers)
-5.  [MGM Adapters](MGM-Adapters)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [For Developers](For-Developers)
+4.  [MGM Adapters](MGM-Adapters)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : JSON to VTT Generator ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

@@ -1,8 +1,7 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
-5.  [AMP User Guide](AMP-User-Guide)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [AMP User Guide & Glossary](AMP-User-Guide-and-Glossary)
+4.  [AMP User Guide](AMP-User-Guide)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Tips for Creating a Workflow ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

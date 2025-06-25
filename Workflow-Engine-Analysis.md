@@ -1,7 +1,6 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [For Developers](For_Developers.md)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [For Developers](For_Developers.md)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Workflow Engine Analysis ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

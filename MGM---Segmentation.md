@@ -1,8 +1,7 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [Archived Pages](Archived-Pages)
-5.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [Archived Pages](Archived-Pages)
+4.  [Phase 2 MGM Evaluations](Phase-2-MGM-Evaluations)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : MGM - Segmentation ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

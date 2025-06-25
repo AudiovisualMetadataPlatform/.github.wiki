@@ -1,7 +1,6 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [Presentations & Demos](Presentations-and-Demos)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [Presentations & Demos](Presentations-and-Demos)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : AMP Presentations ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

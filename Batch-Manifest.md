@@ -1,7 +1,6 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [Archived Pages](Archived-Pages)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [Archived Pages](Archived-Pages)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Batch Manifest ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

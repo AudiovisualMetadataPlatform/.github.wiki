@@ -1,7 +1,6 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [For Developers](For-Developers)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [For Developers](For-Developers)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Galaxy Workflow Editor ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
@@ -16,7 +15,7 @@ customizations):
 2.  How authentication works in Galaxy:
     1.  We currently use the default authentication mechanism, i.e. via
         username/password validation against local Galaxy DB.
-        (see [https://docs.galaxyproject.org/en/release_21.05/admin/authentication.html](https://docs.galaxyproject.org/en/release))
+        (see [https://docs.galaxyproject.org/en/release](https://docs.galaxyproject.org/en/release))
     2.  Most pages involving data/workflow operation require login
         (including WF editor). User will be redirected to login page if
         no active session is in place.
@@ -67,7 +66,7 @@ customizations):
         points which can be used to extend the client with content. This
         content can consists out of simple HTML, JS or dynamically
         generated content from a python function.
-        (see [https://docs.galaxyproject.org/en/release_21.05/admin/special_topics/webhooks.html#:\~:text=Galaxy%20webhooks%20provides%20a%20simple,content%20from%20a%20python%20function](https://docs.galaxyproject.org/en/release_21.05/admin/special#:~:text=Galaxy%20webhooks%20provides%20a%20simple,content%20from%20a%20python%20function).)
+        (see [https://docs.galaxyproject.org/en/release_21.05/admin/special#:\~:text=Galaxy%20webhooks%20provides%20a%20simple,content%20from%20a%20python%20function](https://docs.galaxyproject.org/en/release_21.05/admin/special#:~:text=Galaxy%20webhooks%20provides%20a%20simple,content%20from%20a%20python%20function).)
 5.  How Galaxy workflow editor works:
     1.  The editor page is reachable by directly enter URL
         /workflow/editor?id=) in browser, or via edit menu, or

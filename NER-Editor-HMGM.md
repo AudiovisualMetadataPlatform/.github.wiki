@@ -1,8 +1,7 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [For Collection Managers](For-Collection-Managers)
-5.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [For Collection Managers](For-Collection-Managers)
+4.  [MGMs (Metadata Generation Mechanisms)](MGMs-Metadata-Generation-Mechanisms)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : NER Editor HMGM ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

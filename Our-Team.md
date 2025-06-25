@@ -1,5 +1,4 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
+1.  [AMP: Audiovisual Metadata Platform](Home)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : Our Team ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 

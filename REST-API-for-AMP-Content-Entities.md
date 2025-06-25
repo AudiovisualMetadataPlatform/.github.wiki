@@ -1,8 +1,7 @@
-1.  [IUB Libraries - AMP (Audiovisual Metadata Platform)](index.html)
-2.  [AMP: Audiovisual Metadata Platform](Home)
-3.  [Documentation](Documentation)
-4.  [For Developers](For-Developers)
-5.  [AMPPD REST API](AMPPD-REST-API)
+1.  [AMP: Audiovisual Metadata Platform](Home)
+2.  [Documentation](Documentation)
+3.  [For Developers](For-Developers)
+4.  [AMPPD REST API](AMPPD-REST-API)
 
 # [ IUB Libraries - AMP (Audiovisual Metadata Platform) : REST API for AMP Content Entities ]<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
