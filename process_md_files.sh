@@ -43,10 +43,13 @@ for filename in ./*.md; do
     #sed -i.bak -E '/^!\[\]\(attachments\/.*\)\]$/s/\]$//' "$filename"
     
     ## Remove lines that contain only a backslash
-    sed -i.bak -E '/^[[:space:]]*\\[[:space:]]*$/d' "$filename"
+    #sed -i.bak -E '/^[[:space:]]*\\[[:space:]]*$/d' "$filename"
     
     ## Remove lines that contain only [ ]
-    sed -i.bak -E '/^[[:space:]]*\[[[:space:]]*\][[:space:]]*$/d' "$filename"
+    #sed -i.bak -E '/^[[:space:]]*\[[[:space:]]*\][[:space:]]*$/d' "$filename"
+    
+    ## Remove line containing [Atlassian] at the bottom of every page
+    sed -i.bak -E '/^\[Atlassian\]$/d' "$filename"
     
   else
     echo "No .md files found in the current directory."
