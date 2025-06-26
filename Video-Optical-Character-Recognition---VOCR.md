@@ -97,7 +97,7 @@ VTT transcript.
 
 \
 
-![](attachments/711721895/712935198.png)]
+![](attachments/711721895/712935198.png)
 
 Notes:
 
@@ -116,7 +116,7 @@ texts along with a contact sheet of frames of texts detected in the
 video and their corresponding timestamps that they can use as reference
 as they're adding metadata to the records. 
 
-![](attachments/711721895/712935199.png)]
+![](attachments/711721895/712935199.png)
 
 Notes:
 

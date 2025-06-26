@@ -91,7 +91,7 @@ use the BBC React Transcript Editor to follow along with each video and
 make the nessisary corrections to the transcripts for more accurate
 captions.
 
-![](attachments/714048064/736231729.png)]
+![](attachments/714048064/736231729.png)
 
 \
 

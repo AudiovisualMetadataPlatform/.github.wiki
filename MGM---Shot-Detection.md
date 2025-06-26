@@ -21,7 +21,7 @@
 
 ### Workflow example: <a id='MGMShotDetection-Workflowexample:'></a>
 
-![](attachments/683706233/683707223.png)]
+![](attachments/683706233/683707223.png)
 
 # Output standard <a id='MGMShotDetection-Outputstandard'></a>
 

@@ -71,7 +71,7 @@ through audio segmentation to identify the segments containing speech so
 that AMP can separate those segments out for the speech-to-text tool,
 saving processing time.
 
-![](attachments/711721660/711722403.png)]
+![](attachments/711721660/711722403.png)
 
 Notes:
 
@@ -99,7 +99,7 @@ actual content (or trim the audio files for access) for each recording.
 They send each file through audio segmentation to identify segments of
 silence.
 
-![](attachments/711721660/711722411.png)]
+![](attachments/711721660/711722411.png)
 
 Notes:
 

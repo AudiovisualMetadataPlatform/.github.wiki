@@ -25,7 +25,7 @@ Drive. Click the Open Connection button in the top left corner of the
 program, or use the keyboard shortcut Ctrl + O. One this is clicked a
 new window with a drop-down menu will appear. Select Google Drive.
 
-![](attachments/683706283/683707211.png?effects=drop-shadow)]
+![](attachments/683706283/683707211.png?effects=drop-shadow)
 
 Connect using the your Google account information and navigate to where
 the media files that will be added to the AMP Dropbox are contained.
@@ -39,7 +39,7 @@ new window for your SFTP client. From there, you will need to be sure
 that your connection selection is using SFTP (SSH File Transfer
 Protocol), which is selected from the drop-down menu. 
 
-![](attachments/683706283/754517306.png)]
+![](attachments/683706283/754517306.png)
 
 To batch ingest files to the test server, the server connection must be
 filled in as: **liger.dlib.indiana.edu**. For the production server,
@@ -56,7 +56,7 @@ personal folder. In the top middle of the program window there is a
 navigation bar that opens as a drop-down menu. Open this and click the
 root folder which is labelled as \"/\".
 
-![](attachments/683706283/683707220.png)]
+![](attachments/683706283/683707220.png)
 
 Once you have navigated to / there should be several folder options
 presented. You will open the \"srv\" folder, followed by the
@@ -70,7 +70,7 @@ Unit/*CollectionFolderName***. If you accidentally open the wrong
 folder, use the navigation bar to either reset your path or go up one
 folder.
 
-![](attachments/683706283/754517308.png)]
+![](attachments/683706283/754517308.png)
 
 From here, simply open the collection folder that you are going to be
 adding files to and move on to the final step.

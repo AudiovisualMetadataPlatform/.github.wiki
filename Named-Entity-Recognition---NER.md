@@ -137,7 +137,7 @@ collection of oral histories through a workflow that includes NER and
 output the time codes, entity names, and types in a structured format
 that can be ingested by their media platform.
 
-![](attachments/731710126/731710127.png)]
+![](attachments/731710126/731710127.png)
 
 Notes:
 
@@ -159,7 +159,7 @@ their labels for each file. The archivist then skims each list and
 merges misspelled entities or entity variations to finalize the lists of
 access points to add to the finding aid.
 
-![](attachments/731710126/731710128.png)]
+![](attachments/731710126/731710128.png)
 
 Notes:
 

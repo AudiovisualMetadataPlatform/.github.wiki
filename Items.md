@@ -10,7 +10,7 @@
 Items can be created, viewed, and edited using the Item Page.**\
 **
 
-![](attachments/683706236/730595462.png)]
+![](attachments/683706236/730595462.png)
 
 ## **Item Page** <a id='Items-ItemPage'></a>
 

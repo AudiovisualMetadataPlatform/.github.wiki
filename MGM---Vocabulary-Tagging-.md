@@ -19,7 +19,7 @@ case: giving content warnings about offensive terms.
 
 ### Workflow example: <a id='MGMVocabularyTagging.-Workflowexample:'></a>
 
-![](attachments/683706418/683707010.png)]
+![](attachments/683706418/683707010.png)
 
 Speech-to-text  → Vocabulary Tagging
 

@@ -42,7 +42,7 @@ both at the root level of the zip file.
 Example of workflow using Facial Recognition (with a contact sheet MGM
 for a user-friendly output):
 
-![](attachments/698746670/729448724.png)]
+![](attachments/698746670/729448724.png)
 
 ### Vocabulary Tagging <a id='SupplementalFilesinWorkflows-VocabularyTagging'></a>
 
@@ -63,7 +63,7 @@ identified per line.
 
 Example of Workflow using Vocabulary Tagging:
 
-![](attachments/698746670/729448722.png)]
+![](attachments/698746670/729448722.png)
 
 ### Timecoding Transcripts <a id='SupplementalFilesinWorkflows-TimecodingTranscripts'></a>
 
@@ -84,7 +84,7 @@ Alignment:
 
 \
 
-![](attachments/698746670/736231771.png)]
+![](attachments/698746670/736231771.png)
 
 ## How to provide Supplemental Files to AMP <a id='SupplementalFilesinWorkflows-HowtoprovideSupplementalFilestoAMP'></a>
 
@@ -132,7 +132,7 @@ Suppose the user is submitting the Content File *Lunchroom Manners* to
 the WF *Test Facial Recognition.* The submission page will look like
 this:
 
-![](attachments/698746670/698746706.png)]
+![](attachments/698746670/698746706.png)
 
 \
 
@@ -143,7 +143,7 @@ uploaded. If there is one and only one, AMP will submit the PF to the WF
 with that SF as input. If, however, there are multiple possible SFs, AMP
 will prompt the user to pick one of the possible options:
 
-![](attachments/698746670/698746709.png)]
+![](attachments/698746670/698746709.png)
 
 Note that this modal page has a toggle on the bottom. This is to help
 when multiple PFs are submitted to the same WF and AMP should use the
@@ -158,13 +158,13 @@ described above to determine which SF to use.
 The Supplemental File node is found under the *Get Data* heading in the
 Workflow Editor:
 
-![](attachments/698746670/736231774.png)]
+![](attachments/698746670/736231774.png)
 
 Once you add that node to the workflow, you specify its attributes on
 the right-hand panel. For instance, for the Transcript, this is how it
 looks like:
 
-![](attachments/698746670/736231779.png)]
+![](attachments/698746670/736231779.png)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

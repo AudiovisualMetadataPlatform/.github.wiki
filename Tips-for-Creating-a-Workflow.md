@@ -18,7 +18,7 @@ Start by naming your workflow (WF). The right-hand panel has the data
 about the workflow itself when you first come to the WF Editor. You can
 go back to that by clicking on the pen icon.
 
-![](attachments/698745308/698745403.png)]
+![](attachments/698745308/698745403.png)
 
 ## 2.  <a id='TipsforCreatingaWorkflow-2.'></a>
 
@@ -27,7 +27,7 @@ the users will create in AMP will need an AV file as input. The node for
 input is located under the Input category in the Tools menu and is
 called *Input dataset*:
 
-![](attachments/698745308/698745309.png)]
+![](attachments/698745308/698745309.png)
 
 Once you click on the node name, a node of that type is added to the
 workflow.
@@ -39,12 +39,12 @@ data types. Thus, when an audio file is expected, a video file is not
 accepted as input. You can resolve this by extracting the audio from a
 video file to use the audio file as input to audio tools.
 
-![](attachments/698745308/698745318.png)]
+![](attachments/698745308/698745318.png)
 
 The *Extract Audio* tool is located under the *Audio Extraction*
 category in the Tools menu:
 
-![](attachments/698745308/698745321.png)]
+![](attachments/698745308/698745321.png)
 
 ## 4. <a id='TipsforCreatingaWorkflow-4.'></a>
 
@@ -54,7 +54,7 @@ that separates them from the outputs in the bottom part. Also, inputs
 have an arrow pointing in on the left border and outputs have an arrow
 pointing out in the right border:
 
-![](attachments/698745308/698745358.png)]
+![](attachments/698745308/698745358.png)
 
 ## 5. <a id='TipsforCreatingaWorkflow-5.'></a>
 
@@ -67,7 +67,7 @@ but is interested on the transcript in the WebVTT format, the box for
 be checked. In the following screenshot, note that the only output that
 has a checkbox checked is the *WebVTT* output:
 
-![](attachments/698745308/698745352.png)]
+![](attachments/698745308/698745352.png)
 
 ## 6. <a id='TipsforCreatingaWorkflow-6.'></a>
 
@@ -75,7 +75,7 @@ When connecting nodes,  the WF Editor will give you an orange or green
 highlight to indicate where a connection is not valid or valid
 respectively:
 
-![](attachments/698745308/698745365.png)]
+![](attachments/698745308/698745365.png)
 
 ## 7. <a id='TipsforCreatingaWorkflow-7.'></a>
 
@@ -86,7 +86,7 @@ what you are currently seeing on the right panel is the information on a
 tool rather than the WF Attributes, click on the pencil on top to view
 the WF Attributes.
 
-![](attachments/698745308/698745757.png)]
+![](attachments/698745308/698745757.png)
 
 ## 8. <a id='TipsforCreatingaWorkflow-8.'></a>
 

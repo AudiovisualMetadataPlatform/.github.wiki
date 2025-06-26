@@ -40,7 +40,7 @@ results for collection managers to review.)
 
 ### Workflow example: <a id='MGMVideoOCR-Workflowexample:'></a>
 
-![](attachments/683706396/683706819.png)]
+![](attachments/683706396/683706819.png)
 
 # Output standard <a id='MGMVideoOCR-Outputstandard'></a>
 

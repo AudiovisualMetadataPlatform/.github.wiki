@@ -10,7 +10,7 @@
 Units can be viewed and edited via the *Unit Details* page. They are
 created by the AMP administrator.\
 
-![](attachments/683706257/730595458.png)]
+![](attachments/683706257/730595458.png)
 
 ## **Unit Details** <a id='Units-UnitDetails'></a>
 
@@ -18,7 +18,7 @@ Once you have signed-in to AMP, you will see the Unit Details form. This
 form is pre-populated with the data of the unit that your user account
 is connected to by default. 
 
-![](attachments/683706257/683707100.png)]
+![](attachments/683706257/683707100.png)
 
 The unit name and description fields can be changed by users; however,
 Created By, Date Created, Modified By, and Modified Date fields cannot
@@ -37,9 +37,8 @@ entry displays a title, a brief summary (optional), and basic data. 
 Collections in this section can be disabled and enabled using the toggle
 switch on the right-hand side of the entry.
 
-![](attachments/683706257/683707098.png)]
+![](attachments/683706257/683707098.png)
 
-\
 
 To create a new collection under the Unit, click the \"Create New
 Collection\" button. This will take you to the *Create Collection* page
@@ -51,17 +50,14 @@ and a modal page is displayed:
 
 ![](attachments/683706257/683707197.png)]\
 
-\
 
 To find a collection, type the title or keyword into the search box and
 click "Go"; the collections matching your search criteria should be
 listed. 
 
-\
 
-![](attachments/683706257/683707206.png)]
+![](attachments/683706257/683707206.png)
 
-\
 
 Once you have found the collection, select it by clicking the box on the
 left-hand side of the collection title. Make sure the box(es) you've
@@ -71,7 +67,6 @@ form. 
 You can also use the "Cancel button" to dismiss the Search pop-up
 window.
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

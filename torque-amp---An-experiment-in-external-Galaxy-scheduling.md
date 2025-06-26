@@ -110,7 +110,7 @@ check the queuing system, not how many current tasks can be run.
 
 The galaxy workflow is this:
 
-![](attachments/689439755/689439773.png)]
+![](attachments/689439755/689439773.png)
 
 AWS_Transcribe is a cloud-based MGM and it uses the LWLW protocol, the
 rest run synchronously  The AWS Transcript to WebVTT and AWS Comprehend
@@ -126,7 +126,7 @@ The first few nodes finished quickly, each sequentially within their
 workflow, never exceeding four jobs running concurrently.  When AWS
 Transcribe came up, the queue looked like this:
 
-![](attachments/689439755/689439775.png)]
+![](attachments/689439755/689439775.png)
 
 There are 6 jobs running even though I limited the CPU count to 4 --
 that\'s because async jobs have a cpu load of 0 -- so they\'re basically
@@ -137,7 +137,7 @@ WebVTT MGMs are synchronous, so they obeyed the 4 CPU limit.  Galaxy has
 scheduled both of these nodes from the workflow because from its
 perspective, there\'s nothing stopping them from running.
 
-![](attachments/689439755/689439777.png)]
+![](attachments/689439755/689439777.png)
 
 After about 20 minutes all six workflow invocations had completed
 without error.

@@ -44,7 +44,7 @@ When using an intermediary file, only intermediary files from a single
 content file can be submitted to the workflow at a time. A user cannot
 run an intermediary workflow on multiple content files at the same time.
 
-![](attachments/683706295/755695825.png)]
+![](attachments/683706295/755695825.png)
 
 \
 

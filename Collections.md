@@ -16,7 +16,7 @@ They are viewed and edited using the *Collection* page.
 
 ## **Collection page** <a id='Collections-Collectionpage'></a>
 
-![](attachments/683706256/683707214.png)]
+![](attachments/683706256/683707214.png)
 
 Note the breadcrumbs on the top right that allow you to go back to the
 *Unit Details* for the unit where this collection belongs.
@@ -52,7 +52,7 @@ name the collection, give your collection a description, and indicate
 the task manager you will use (Jira or Trello) to manage the Human MGM
 tasks.
 
-![](attachments/683706256/683707066.png)]
+![](attachments/683706256/683707066.png)
 
 Similar to the Unit Details form, some fields are not available for the
 user to edit. Created By, Modified By, Date Created, and Modified Date

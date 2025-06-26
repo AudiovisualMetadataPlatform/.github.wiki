@@ -55,7 +55,7 @@ the \"create item\" action in the spreadsheet, all higher-level roles
 (Unit Manager, Collection Manager, and Collection Staff) can also
 perform that action.
 
-![](attachments/768835896/768835952.png)]
+![](attachments/768835896/768835952.png)
 
 The next release of AMP will allow system administrators to configure
 the ac_role_action.csv sheet in order to customize which roles have the
@@ -73,18 +73,18 @@ To assign users to either global or unit level roles, a user with
 Administrator or Unit Manager privileges should navigate to a specific
 unit and select the \"Assign Roles\" button.
 
-![](attachments/768835896/768835916.jpeg)]
+![](attachments/768835896/768835916.jpeg)
 
 In the Select User box, search for system users via first name, last
 name, or username. The system will suggest existing users. Select the
 correct user from the drop-down and click Add.
 
-![](attachments/768835896/768835917.png)]
+![](attachments/768835896/768835917.png)
 
 Don\'t forget to select a role for the user and click Save below the
 list of users to save your changes.
 
-![](attachments/768835896/768835918.png)]
+![](attachments/768835896/768835918.png)
 
 To un-assign a user from a role, simply un-check the box next to the
 role and click Save.
@@ -100,7 +100,7 @@ each unit, a user with Administrator or Unit Manager privileges should
 navigate to a specific unit and select the \"Unit Roles Settings\"
 button.
 
-![](attachments/768835896/768835911.png)]
+![](attachments/768835896/768835911.png)
 
 Use check boxes to turn on specific permissions for the Unit Staff
 and/or Unit Helper role. Note that users assigned to these roles will
@@ -108,11 +108,11 @@ have no permissions by default, only those that are activated here. Look
 for these permissions in the sample spreadsheet to learn more about what
 they do.
 
-![](attachments/768835896/768835912.png)]
+![](attachments/768835896/768835912.png)
 
 When you are done, click Save at the bottom of the list of permissions.
 
-![](attachments/768835896/768835913.png)]
+![](attachments/768835896/768835913.png)
 
 The Unit Staff and Unit Helper roles will not be available to assign to
 users (and will not exist in the database) until you configure and save

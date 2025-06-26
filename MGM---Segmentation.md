@@ -32,7 +32,7 @@ need to be handled by another tool, such as ffmpeg.
 
 ### Workflow example: <a id='MGMSegmentation-Workflowexample:'></a>
 
-![](attachments/683706402/683707181.png)]
+![](attachments/683706402/683707181.png)
 
 # Output standard <a id='MGMSegmentation-Outputstandard'></a>
 

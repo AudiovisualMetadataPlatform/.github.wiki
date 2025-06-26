@@ -13,7 +13,7 @@ A Content File can be viewed and edited using the Content File Page.
 
 # Primary File page <a id='ContentFile-PrimaryFilepage'></a>
 
-![](attachments/683706234/683707183.png)]
+![](attachments/683706234/683707183.png)
 
 \
 

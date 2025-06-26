@@ -1,6 +1,6 @@
 # AMP: Audiovisual Metadata Platform<a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
-![](attachments/683706341/683706849.jpg)]
+![](attachments/683706341/683706849.jpg)
 
 AMP, or Audiovisual Metadata Platform, is an open source software
 system, currently under development, that enables the efficient

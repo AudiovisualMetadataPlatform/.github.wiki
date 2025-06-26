@@ -19,24 +19,24 @@ collection.
 Supplemental files can be found in the drop-down under the \"Content\"
 section of the navigation.
 
-![](attachments/736231759/736231770.png)]
+![](attachments/736231759/736231770.png)
 
 Once on the page, you have options to create a new file, search
 pre-existing files, and to view the existing files.
 
-![](attachments/736231759/736231765.png)]
+![](attachments/736231759/736231765.png)
 
 # Create New <a id='SupplementalFiles-CreateNew'></a>
 
 To create a new file you can find the \"Create New File\" on the right
 hand side of the screen.
 
-![](attachments/736231759/736231798.png)]
+![](attachments/736231759/736231798.png)
 
 When clicked you will be brought to a page where you can upload your
 files.
 
-![](attachments/736231759/736231799.png)]
+![](attachments/736231759/736231799.png)
 
 Once you have uploaded your file(s) you will need to enter additional
 information identifying your files, such as:
@@ -70,7 +70,7 @@ narrow the scope under which the supplemental items apply, choose the
 specific collection/item/content file to be specific. If only the Unit
 is provided, the supplemental files will apply to the entire unit.
 
-![](attachments/736231759/736231800.png)]
+![](attachments/736231759/736231800.png)
 
 # Search <a id='SupplementalFiles-Search'></a>
 
@@ -78,11 +78,11 @@ To efficiently search for a specific file within the supplemental files,
 you have the option to use the search feature by clicking the orange
 button in the upper right-hand corner labeled \"Search Files\".
 
-![](attachments/736231759/736231811.png)]
+![](attachments/736231759/736231811.png)
 
 You should then see a search window pop-out over the screen.
 
-![](attachments/736231759/736231812.png)]
+![](attachments/736231759/736231812.png)
 
 To narrow your search you may type in any keywords that relate to the
 supplemental files you are searching for then click the button labeled
@@ -90,12 +90,12 @@ supplemental files you are searching for then click the button labeled
 searching for select the box next to the corresponding file and click
 the button labeled \"Done\".
 
-![](attachments/736231759/736231813.png)]
+![](attachments/736231759/736231813.png)
 
 This should take you to a screen where you can choose to view the
 supplemental file.
 
-![](attachments/736231759/736231816.png)]
+![](attachments/736231759/736231816.png)
 
 \
 

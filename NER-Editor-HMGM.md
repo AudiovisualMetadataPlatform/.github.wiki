@@ -61,7 +61,7 @@ also to add new ones.
 
 A collection has already generated and corrected a transcript and would
 like to generate and correct a list of named entities. 
-![](attachments/714048066/736231715.png)]
+![](attachments/714048066/736231715.png)
 
 \
 

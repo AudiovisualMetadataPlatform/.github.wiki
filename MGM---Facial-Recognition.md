@@ -24,7 +24,7 @@ person appears, a face recognition tool would provide that information.
 
 ### Workflow example: <a id='MGMFacialRecognition-Workflowexample:'></a>
 
-![](attachments/683706350/683707222.png)]
+![](attachments/683706350/683707222.png)
 
 # Output standard <a id='MGMFacialRecognition-Outputstandard'></a>
 

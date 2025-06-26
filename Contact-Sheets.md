@@ -102,7 +102,7 @@ the shots and outputs a contact sheet for each video showing a thumbnail
 for each shot along with timecodes, in case the specialist needs to
 reference the video.
 
-![](attachments/731710135/735117782.png)]
+![](attachments/731710135/735117782.png)
 
 \
 
@@ -133,7 +133,7 @@ segments of video as their own thumbnails and includes the timecodes, so
 that the CM can easily skip over these segments and even cut them out
 for access copies.
 
-![](attachments/731710135/735118542.png)]
+![](attachments/731710135/735118542.png)
  
 
 \

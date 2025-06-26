@@ -117,7 +117,7 @@ segments of video as their own thumbnails and includes the timecodes, so
 that the CM can easily skip over these segments and even cut them out
 for access copies.
 
-![](attachments/711721887/711722629.png)]
+![](attachments/711721887/711722629.png)
 
 Notes:
 

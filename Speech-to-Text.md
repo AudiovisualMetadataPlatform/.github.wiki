@@ -149,7 +149,7 @@ their university's web accessibility requirements. They first send the
 videos through a speech-to-text workflow, then download the WebVTT files
 for upload into their video streaming service.
 
-![](attachments/711721398/711721640.png)]
+![](attachments/711721398/711721640.png)
 
 **Notes**
 
@@ -171,7 +171,7 @@ files through a speech-to-text \> NER workflow, then export the NER
 results in a CSV file which they open in Excel to find the names they
 are looking for. 
 
-![](attachments/711721398/768835826.png)]
+![](attachments/711721398/768835826.png)
 
 **Notes**
 

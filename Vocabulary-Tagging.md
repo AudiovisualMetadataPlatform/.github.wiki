@@ -52,7 +52,7 @@ for occurrences of the vocabulary entries provided by the user.
 A collection manager has received a request for content with references
 to *John Doe* in the lecture series.
 
-![](attachments/712934028/729448729.png)]
+![](attachments/712934028/729448729.png)
 
 **Notes:**
 

@@ -46,7 +46,7 @@ can be used to generate lists of terms for users to review, timed-text
 transcripts with entity annotations (JSON) or entities with time offset
 annotations (JSON). 
 
-![](attachments/683706380/683707188.png)]
+![](attachments/683706380/683707188.png)
 
 ### AMPPD parameters: <a id='MGMEntityExtraction-AMPPDparameters:'></a>
 

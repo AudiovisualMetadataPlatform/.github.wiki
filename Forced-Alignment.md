@@ -58,7 +58,7 @@ chunks of speech, which the BBC editor did not align with time codes.
 The CM wants the resulting transcript to go through Forced Alignment to
 correct the problems.
 
-![](attachments/712934030/732923163.png)]
+![](attachments/712934030/732923163.png)
 
 \
 

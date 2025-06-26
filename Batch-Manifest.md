@@ -36,7 +36,7 @@ Excel, Google Sheets, LibreOffice Calc, or other spreadsheet software.
 
 The following is a sample of a batch manifest:
 
-![](attachments/683706375/683707199.png)]
+![](attachments/683706375/683707199.png)
 
 #### Collection name <a id='BatchManifest-Collectionname'></a>
 

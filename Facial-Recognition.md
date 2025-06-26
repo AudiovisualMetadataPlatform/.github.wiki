@@ -83,7 +83,7 @@ names of people appearing in each video and confirm the MGM was correct
 by looking at the faces in the thumbnail frames. They spotcheck a few of
 the videos with contact sheets, then add the names to the finding aid.
 
-![](attachments/711721391/711722580.png)]
+![](attachments/711721391/711722580.png)
 
 Notes:
 
@@ -107,7 +107,7 @@ run the videos through the MGM workflow. They download CSV files for the
 videos, which include time codes and labels for each face detected, then
 upload them to their video platform as index points.
 
-![](attachments/711721391/711722584.png)]
+![](attachments/711721391/711722584.png)
 
 Notes:
 

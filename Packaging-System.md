@@ -826,7 +826,7 @@ stack is started to generate it
 
 ### TADA! <a id='PackagingSystem-TADA!'></a>
 
-![](attachments/687309661/687309815.png)]
+![](attachments/687309661/687309815.png)
 
 \
 

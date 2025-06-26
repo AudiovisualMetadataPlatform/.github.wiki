@@ -76,7 +76,7 @@ applause detection and both outputs in a combined CSV file that they can
 use to easily scrub to where applause or music are present to index the
 performance.
 
-![](attachments/711721703/711722446.png)]
+![](attachments/711721703/711722446.png)
 
 Notes:
 
@@ -104,7 +104,7 @@ chapters in Avalon's structural editor.
 
 \
 
-![](attachments/711721703/711722448.png)]
+![](attachments/711721703/711722448.png)
 
 Notes:
 
