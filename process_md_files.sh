@@ -37,7 +37,10 @@ for filename in ./*.md; do
     #sed -i.bak 's/^\(# \)\[ IUB Libraries - AMP (Audiovisual Metadata Platform) : \(.*\)\]/\1\2/' "$filename"
     
     ## Remove the entries about last editor at the top of the page
-    sed -i.bak -E '/[on [A-Za-z]{3} [0-9]{1,2}, [0-9]{4}$/d' "$filename"
+    #sed -i.bak -E '/[on [A-Za-z]{3} [0-9]{1,2}, [0-9]{4}$/d' "$filename"
+    
+    ## Clean up trailing brackets around attachments
+    sed -i.bak -E '/^!\[\]\(attachments\/.*\)\]$/s/\]$//' "$filename"
     
   else
     echo "No .md files found in the current directory."
