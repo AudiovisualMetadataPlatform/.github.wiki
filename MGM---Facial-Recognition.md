@@ -30,7 +30,6 @@ person appears, a face recognition tool would provide that information.
 
 **Summary:** 
 
-\
 
   ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------
   **Element**                               **Datatype**                       **Obligation**   **Definition**
@@ -293,7 +292,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMFacialRecognition-Recommendedtool(s)'></a>
 
@@ -354,7 +352,6 @@ List of timestamps where face was found
 00:03:42
 ```
 
-\
 
 # Evaluation summary <a id='MGMFacialRecognition-Evaluationsummary'></a>
 

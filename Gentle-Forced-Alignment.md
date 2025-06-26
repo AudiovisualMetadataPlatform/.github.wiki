@@ -27,14 +27,11 @@
         dependencies needed built-in
     -   galaxy/tools/amp_stt/gentle_forced_alignment.py: Python wrapper
         script to run forced alignment in the singularity container\
-        \
 -   Dependencies
     -   All dependencies are included in the singularity sif file, no
         extra installation needed.\
-        \
 -   Usage: See details on how to install, build, and
     run @[https://github.com/AudiovisualMetadataPlatform/gentle](https://github.com/AudiovisualMetadataPlatform/gentle)      \
-    \
 -   Parameters
     -   \$input_audio_file: Input audio file in wav format
     -   \$input_transcript_file: Input transcript file in the form of

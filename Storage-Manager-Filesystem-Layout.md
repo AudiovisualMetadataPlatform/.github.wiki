@@ -5,7 +5,6 @@
 # Storage Manager Filesystem Layout <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[]
 
 This is a work in progress
 
@@ -16,7 +15,6 @@ will be referred here as \$ROOT.  \$ROOT is installation-specific, so
 the Storage Manager should be configurable for the storage to be rooted
 at any path.
 
-[]
 
 For the IU instances, \$ROOT must not reside on the same filesystem as
 the system root.  IU VMs are limited to 40G for a system volume, and
@@ -97,7 +95,6 @@ $WORKING
         └── input.csv
 ```
 
-\
 
 Each directory at the top level of \$WORKING corresponds to a job
 execution that is currently in progress. In the example above, two jobs
@@ -186,23 +183,14 @@ that created the file (via an ingest or an MGM Adapter output), the
 other system users cannot write to the file, but they can all read since
 they share a common group.
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
 ## Comments: <a id='comments .pageSectionTitle'></a>
 

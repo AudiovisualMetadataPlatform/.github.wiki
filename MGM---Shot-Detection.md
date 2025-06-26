@@ -27,7 +27,6 @@
 
 **Summary:** 
 
-\
 
   ------------------- -------------- ---------------- ---------------------------------------------------
   **Element**         **Datatype**   **Obligation**   **Definition**
@@ -168,7 +167,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMShotDetection-Recommendedtool(s)'></a>
 
@@ -188,14 +186,12 @@ source]][]
 
 ### Installation & requirements <a id='MGMShotDetection-Installation&requirements'></a>
 
-\
 
 ### Parameters <a id='MGMShotDetection-Parameters'></a>
 
 [Input
 formats]
 
-\
 
 ### Example Usage <a id='MGMShotDetection-ExampleUsage'></a>
 
@@ -405,15 +401,12 @@ Documentation](https://cloud.google.com/video-intelligence/docs/analyze-shots)
 
 ### Installation & requirements <a id='MGMShotDetection-Installation&requirements.2'></a>
 
-\
 
 ### Parameters <a id='MGMShotDetection-Parameters.2'></a>
 
-\
 
 ### Input formats <a id='MGMShotDetection-Inputformats'></a>
 
-\
 
 ### Example Usage <a id='MGMShotDetection-ExampleUsage.2'></a>
 

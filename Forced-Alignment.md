@@ -60,9 +60,7 @@ correct the problems.
 
 ![](attachments/712934030/732923163.png)
 
-\
 
-\
 
 ## **AMP JSON Output** <a id='ForcedAlignment-AMPJSONOutput'></a>
 
@@ -86,7 +84,6 @@ source]][]
 }
 ```
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

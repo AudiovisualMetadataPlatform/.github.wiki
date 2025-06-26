@@ -26,14 +26,11 @@
         script to run applause-detection singularity
     -   galaxy/tools/ina_speech_segmenter/segmentation_schema.py: Set of
         classes representing the segmentation schema\
-        \
 -   Dependencies
     -   All dependencies are included in the singularity sif file, no
         extra installation needed.\
-        \
 -   Usage: See details on how to install, build, and
     run @[https://github.com/AudiovisualMetadataPlatform/applause-detectionAll](https://github.com/AudiovisualMetadataPlatform/applause-detectionAll) de       \
-    \
 -   Parameters
     -   \$input_audio: Input audio file in wav format
     -   \$min_segment_duration: Minimum segment duration in miliseconds

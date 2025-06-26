@@ -24,7 +24,6 @@ a video based on a model trained with images of known individuals.
 
 \[Output Format\]
 
-\
 
 **MGMs in AMP**
 
@@ -50,7 +49,6 @@ Parameters: 
 
 \[Notes\]
 
-\
 
 ## **AMP JSON Output** <a id='id-[MGMTemplate]-AMPJSONOutput'></a>
 

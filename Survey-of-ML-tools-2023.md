@@ -53,11 +53,9 @@ chosen.  For example for ACLS it will only identify silence.
 There\'s no word-level STT.  Object/Face detection doesn\'t include the
 bounding box.
 
-\
 
 ## Whisper <a id='SurveyofMLtools2023-Whisper'></a>
 
-\
 
 ## INA Speech Segmenter <a id='SurveyofMLtools2023-INASpeechSegmenter'></a>
 

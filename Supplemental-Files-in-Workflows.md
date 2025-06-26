@@ -82,7 +82,6 @@ transcript as output.
 Example of Workflow using Timecoding of Transcripts using Gentle Forced
 Alignment:
 
-\
 
 ![](attachments/698746670/736231771.png)
 
@@ -134,7 +133,6 @@ this:
 
 ![](attachments/698746670/698746706.png)
 
-\
 
 When the user clicks on *Submit to workflow*, AMP will determine that
 the WF selected requires a SF of category *Face Recognition* and will
@@ -151,7 +149,6 @@ same selection for all of them when it is a **valid** selection for the
 PF; when that SF is not a valid choice, AMP will follow the same logic
 described above to determine which SF to use.
 
-\
 
 ## Adding a Supplemental node to a Workflow <a id='SupplementalFilesinWorkflows-AddingaSupplementalnodetoaWorkflow'></a>
 

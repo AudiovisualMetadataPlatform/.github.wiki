@@ -29,7 +29,6 @@ be able to use them in newly created workflows.
     the AMP Transcript type will carry this typo. New AMP Transcript
     outputs from the date staging is upgraded will have this typo fixed.
 
-\
 
 ## MGM Data Type Changes <a id='MGMSchema,Adapter,andOutputDataTypesChangeHistory-MGMDataTypeChanges'></a>
 

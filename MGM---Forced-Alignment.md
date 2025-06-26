@@ -47,7 +47,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMForcedAlignment-Recommendedtool(s)'></a>
 
@@ -151,15 +150,12 @@ curl -F "audio=@audio.mp3" -F "transcript=@words.txt" "http://localhost:8765/tra
 
 ### Installation & requirements <a id='MGMForcedAlignment-Installation&requirements.1'></a>
 
-\
 
 ### Parameters <a id='MGMForcedAlignment-Parameters.1'></a>
 
-\
 
 ### Input formats <a id='MGMForcedAlignment-Inputformats'></a>
 
-\
 
 ### Example Usage <a id='MGMForcedAlignment-ExampleUsage.1'></a>
 
@@ -177,7 +173,6 @@ curl -F "audio=@audio.mp3" -F "transcript=@words.txt" "http://localhost:8765/tra
 
 # Evaluation summary <a id='MGMForcedAlignment-Evaluationsummary'></a>
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

@@ -68,7 +68,6 @@ the following, depending on the skills of the successful candidate:
 -   Knowledge of JSON and/or XML data formats
 -   Experience using Windows, Mac, and Linux systems
 
-\
 
 **To apply, please send a resume to Jon Dunn, Assistant Dean for Library
 Technologies, jwd \*at\* iu.edu**

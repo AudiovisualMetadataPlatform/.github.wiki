@@ -20,7 +20,6 @@
     -   galaxy/tools/video/pyscenedetect-shot-detection.py\
         Python script to call PySceneDetect tool and conform json to
         schema\
-        \
 -   Dependencies
     -   PySceneDetect
     -   open-cv
@@ -33,7 +32,6 @@
     -   The tool can be invoked from Galaxy UI as other tools. User
         needs to supply input video.  Optionally, the user can supply a
         sensitivity threshold.  The default is 30. \
-        \
 -   Parameters
     -   \$input: the video input file
 

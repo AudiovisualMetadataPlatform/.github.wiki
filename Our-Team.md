@@ -181,17 +181,11 @@ Beth](https://engineering.indiana.edu/contact/profile/?Beth_Plale)** - Professor
 Engineering; Director, Data to Insight Center; Executive Director,
 Pervasive Technology Institute
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

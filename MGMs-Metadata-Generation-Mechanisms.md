@@ -50,9 +50,7 @@ Criteria](https://uisapp2.iu.edu/confluence-prd/display/AMP/Evaluation+Criteria)
 [Evaluation
 Template](https://uisapp2.iu.edu/confluence-prd/display/AMP/MGM+Evaluation+Template){rel="nofollow"}
 
-\
 
-\
 
 *This page will grow as more MGMs are evaluated.*
 

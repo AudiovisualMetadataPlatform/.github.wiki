@@ -79,7 +79,6 @@ the INA speech segmenter, there is a reduction of 94.84% (median times
 of 31.24 seconds and 605.5 seconds). This again shows enormous
 performance increases in the HPC workflow.
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

@@ -89,7 +89,6 @@ Notes:
 -   The final result is the transcript in AMP JSON format (see
     Speech-to-text for details). 
 
-\
 
 **Use case 2: Archival processing/digital access files**
 

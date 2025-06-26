@@ -139,7 +139,6 @@ Parameters: 
 
 ## **Use Cases and Example Workflows** <a id='SpeechtoText-UseCasesandExampleWorkflows'></a>
 
-\
 
 **Use Case 1: Captioning for accessibility**
 
@@ -160,7 +159,6 @@ for upload into their video streaming service.
     the diarization feature to distinguish between the multiple speakers
     in the interviews.
 
-\
 
 **Use case 2: NER for controlled access points**
 

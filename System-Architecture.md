@@ -6,13 +6,10 @@
 # System Architecture <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
 ![](attachments/683706383/683707008.png)
 
-\
 
-\
 
   --------- ---------- --------------------------------------------------
   LInk      Proto      Notes

@@ -93,7 +93,6 @@ captions.
 
 ![](attachments/714048064/736231729.png)
 
-\
 
 ## **AMP JSON Output** <a id='TranscriptEditorHMGM-AMPJSONOutput'></a>
 

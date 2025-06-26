@@ -33,7 +33,6 @@ uploaded as an intermediary file
 -   *[amp_entities_corrected:]*[ Entities
     in AMP JSON format corrected]
 
-\
 
 **NER Editor in AMP**
 
@@ -63,9 +62,7 @@ A collection has already generated and corrected a transcript and would
 like to generate and correct a list of named entities. 
 ![](attachments/714048066/736231715.png)
 
-\
 
-\
 
 ## **AMP JSON Output** <a id='NEREditorHMGM-AMPJSONOutput'></a>
 

@@ -88,7 +88,6 @@ Notes:
 -   There is not yet an MGM to export the results to CSV, so the current
     outputs are in AMP JSON format.
 
-\
 
 **Use case 2: Chaptering videos**
 
@@ -102,7 +101,6 @@ the collection of files through a workflow including applause detection,
 then import the resulting data into Avalon, so they can edit the
 chapters in Avalon's structural editor.
 
-\
 
 ![](attachments/711721703/711722448.png)
 

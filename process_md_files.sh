@@ -40,7 +40,13 @@ for filename in ./*.md; do
     #sed -i.bak -E '/[on [A-Za-z]{3} [0-9]{1,2}, [0-9]{4}$/d' "$filename"
     
     ## Clean up trailing brackets around attachments
-    sed -i.bak -E '/^!\[\]\(attachments\/.*\)\]$/s/\]$//' "$filename"
+    #sed -i.bak -E '/^!\[\]\(attachments\/.*\)\]$/s/\]$//' "$filename"
+    
+    ## Remove lines that contain only a backslash
+    sed -i.bak -E '/^[[:space:]]*\\[[:space:]]*$/d' "$filename"
+    
+    ## Remove lines that contain only [ ]
+    sed -i.bak -E '/^[[:space:]]*\[[[:space:]]*\][[:space:]]*$/d' "$filename"
     
   else
     echo "No .md files found in the current directory."

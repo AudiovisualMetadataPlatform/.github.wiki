@@ -58,9 +58,7 @@ Similar to the Unit Details form, some fields are not available for the
 user to edit. Created By, Modified By, Date Created, and Modified Date
 fields will be populated with the record data when you hit save.
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

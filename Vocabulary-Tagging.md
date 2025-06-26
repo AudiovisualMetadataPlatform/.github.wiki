@@ -27,7 +27,6 @@ or short phrases in transcripts.
 The tool output is in the CSV format, specifying the identified word and
 its start time point. There will be one word/phrase per line.
 
-\
 
 **MGMs in AMP**
 

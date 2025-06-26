@@ -20,7 +20,6 @@
 
 ### Workflow example: <a id='MGMMusicProgramOCR-Workflowexample:'></a>
 
-\
 
 # Output standard <a id='MGMMusicProgramOCR-Outputstandard'></a>
 
@@ -48,7 +47,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMMusicProgramOCR-Recommendedtool(s)'></a>
 
@@ -68,14 +66,12 @@ source]][]
 
 ### Installation & requirements <a id='MGMMusicProgramOCR-Installation&requirements'></a>
 
-\
 
 ### Parameters <a id='MGMMusicProgramOCR-Parameters'></a>
 
 [Input
 formats]
 
-\
 
 ### Example Usage <a id='MGMMusicProgramOCR-ExampleUsage'></a>
 
@@ -109,15 +105,12 @@ formats]
 
 ### Installation & requirements <a id='MGMMusicProgramOCR-Installation&requirements.1'></a>
 
-\
 
 ### Parameters <a id='MGMMusicProgramOCR-Parameters.1'></a>
 
-\
 
 ### Input formats <a id='MGMMusicProgramOCR-Inputformats'></a>
 
-\
 
 ### Example Usage <a id='MGMMusicProgramOCR-ExampleUsage.1'></a>
 
@@ -135,7 +128,6 @@ formats]
 
 # Evaluation summary <a id='MGMMusicProgramOCR-Evaluationsummary'></a>
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

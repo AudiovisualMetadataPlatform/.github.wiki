@@ -6,9 +6,8 @@
 # Uploading Files via Batch Ingest <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
-[[![](attachments/683706308/683706988.png)]]
+![](attachments/683706308/683706988.png)
 
 The Batch Ingest feature is how files are uploaded to AMP. To use the
 Batch Ingest, you will need to create a batch manifest in CSV format,

@@ -75,7 +75,6 @@ Theoretically, any software that implements these three commands would
 have full control of MGM scheduling without any changes needed in
 Galaxy!
 
-\
 
 ## torque_amp example <a id='torque_ampAnexperimentinexternalGalaxyscheduling-torque_ampexample'></a>
 
@@ -216,7 +215,6 @@ job = QueuedJob(jobid)  # read the data
 job.release_file() # but immediately release the lock for others
 ```
 
-\
 
 Process-level locking was also implemented to guarantee a single
 instance of a program executing.  That happens in two cases:  when a
@@ -272,7 +270,6 @@ hinting.  These are the current settings:
   aproto   lwlw      What protocol to use for async job managment.  Right now the values \'lwlw\' and \'full\' are supported
   -------- --------- ---------------------------------------------------------------------------------------------------------
 
-\
 
 While a non-galaxy job could supply the #AMP_REQ data easily by
 including it into the submitted job, for our use, how does this
@@ -369,19 +366,12 @@ It\'s possible to add other hints, so we could do things like
 automatically kill a job if it has run beyond a certain wall clock time,
 won\'t be started if load average is high, or whatever.
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

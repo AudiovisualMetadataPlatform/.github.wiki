@@ -357,7 +357,6 @@ source]][]
 }
 ```
 
-\
 
 ### Sample output - full <a id='MGMEntityExtraction-Sampleoutput-full'></a>
 
@@ -471,7 +470,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMEntityExtraction-Recommendedtool(s)'></a>
 
@@ -510,12 +508,10 @@ referenced in a call to API using the StartEntitiesDetectionJob method.
 
     aws comprehend start-entities-detection-job --data-access-role-arn=arn:aws:iam::[access_role] --language-code=en --input-data-config S3Uri=s3://[input_bucket]/myfile.txt, InputFormat=ONE_DOC_PER_FILE --output-data-config S3Uri=s3://[output_bucket]/
 
-\
 This should return a job id and job status. Example:
 
     {"JobId": "4ee1548fec685f96f76361276e588eba", "JobStatus": "SUBMITTED"}
 
-\
 
 To check on the status of a job, use the DescribeEntitiesDetectionJob:
 
@@ -550,7 +546,6 @@ parameters: [https://docs.aws.amazon.com/comprehend/latest/dg/API](https://docs
   TITLE             An official name given to any creation or creative work, such as movies, books, songs, etc.
   ----------------- ---------------------------------------------------------------------------------------------
 
-\
 
 AWS Comprehend entity types mapped to common types used for testing.
 
@@ -566,7 +561,6 @@ AWS Comprehend entity types mapped to common types used for testing.
 'TITLE':'concept'}
 ```
 
-\
 
 ### Example Usage <a id='MGMEntityExtraction-ExampleUsage'></a>
 
@@ -701,7 +695,6 @@ at [https://spacy.io/api/annotation#named-entities](https://spacy.io/api/annota
   `ORDINAL`       "first", "second", etc.
   `CARDINAL`      Numerals that do not fall under another type.
 
-\
 
 SpaCy types mapped to common types used for testing:
 
@@ -726,7 +719,6 @@ SpaCy types mapped to common types used for testing:
 'CARDINAL':'do not use'}
 ```
 
-\
 
 ### Example Usage <a id='MGMEntityExtraction-ExampleUsage.1'></a>
 
@@ -857,7 +849,6 @@ formats]
 
 plain text, raw html, public URL, 50000 character limit
 
-\
 
 ## [Google Cloud Natural Language API] <a id='MGMEntityExtraction-GoogleCloudNaturalLanguageAPI'></a>
 

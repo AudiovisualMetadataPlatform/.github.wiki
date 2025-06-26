@@ -35,7 +35,6 @@ re-directed to the sign in / home page. You will not see a success
 message in the browser, but you should now be able to sign in with the
 email and password you provided during registration.
 
-\
 
 ![](attachments/683706259/766345310.png)
 

@@ -130,11 +130,8 @@ A few specific recommendations for assigning permissions are included in
 the [list of all
 permissions](attachments/768835896/768835942.csv).
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

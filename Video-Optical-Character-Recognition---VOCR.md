@@ -95,7 +95,6 @@ the video and their corresponding timestamps on a contact sheet. The CM
 then has a student assistant edit and incorporate these texts into the
 VTT transcript.
 
-\
 
 ![](attachments/711721895/712935198.png)
 
@@ -285,7 +284,6 @@ as they're adding metadata to the records. 
   frames\[\*\]objects\[\*\].vertices.ymax   number                             required         The bottom right y coordinate.
   ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-\
 
 ### Sample output <a id='VideoOpticalCharacterRecognitionVOCR-Sampleoutput'></a>
 

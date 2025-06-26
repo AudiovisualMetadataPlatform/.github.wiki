@@ -120,11 +120,8 @@ of the information of the primary file with the new supplemental file
 attached. When the batch ingest is uploaded, it will present an error
 message, but the new supplemental file will have been transferred. 
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

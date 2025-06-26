@@ -6,7 +6,6 @@
 # Workflow Submissions <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[ ]
 
 Once files have been ingested, they can be submitted to a workflow. If
 you have selected an intermediary workflow, *Intermediary Files* will be
@@ -21,9 +20,8 @@ convenience, each *Item* has an \"add all files\" button that adds every
 box. Once files have been selected, they can either be submitted
 directly to a workflow or saved as a bundle.
 
-[[![](attachments/683706295/683706986.png)]]
+![](attachments/683706295/683706986.png)
 
-\
 
 #### Intermediary files and Partial workflows <a id='WorkflowSubmissions-IntermediaryfilesandPartialworkflows'></a>
 
@@ -46,7 +44,6 @@ run an intermediary workflow on multiple content files at the same time.
 
 ![](attachments/683706295/755695825.png)
 
-\
 
 #### Selecting from saved bundles <a id='WorkflowSubmissions-Selectingfromsavedbundles'></a>
 
@@ -60,13 +57,11 @@ Note that if a bundle is created with files from multiple units, it will
 only show up in the list of saved bundles if the user has permission to
 submit files to workflows in all units in the bundle. 
 
-\
 
-[[![](attachments/683706295/683706980.png)]]
+![](attachments/683706295/683706980.png)
 
-[[![](attachments/683706295/683707193.png)]]
+![](attachments/683706295/683707193.png)
 
-\
 
 #### Running the Workflow <a id='WorkflowSubmissions-RunningtheWorkflow'></a>
 
@@ -80,11 +75,9 @@ and how many failed. Additionally, if one or more files fail, the
 message will display detailed information about the error, including the
 collection name, item name, file ID, filename, and file label.
 
-\
 
-[[![](attachments/683706295/683707194.png)]]
+![](attachments/683706295/683707194.png)
 
-\
 
 Please see [Supplemental Files in
 Workflows](Supplemental-Files-in-Workflows) for

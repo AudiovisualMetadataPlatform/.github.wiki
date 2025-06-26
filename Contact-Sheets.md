@@ -104,7 +104,6 @@ reference the video.
 
 ![](attachments/731710135/735117782.png)
 
-\
 
 -   In this example, the rights specialist is using Azure for shot
     detection. Because Azure rolls all of its video tools into one
@@ -117,7 +116,6 @@ reference the video.
 -   The **Contact Sheet by Shot** step converts the shots in the AMP
     JSON format into contact sheet images.
 
-\
 
 **Use Case #2: Contact Sheet by Frame**
 
@@ -136,11 +134,8 @@ for access copies.
 ![](attachments/731710135/735118542.png)
  
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

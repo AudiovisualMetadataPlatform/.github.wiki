@@ -46,7 +46,6 @@ results for collection managers to review.)
 
 **Summary:** 
 
-\
 
   ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Element**                               **Datatype**                       **Obligation**   **Definition**
@@ -75,8 +74,6 @@ results for collection managers to review.)
   frames\[\*\]objects\[\*\].vertices.ymax   number                             required         The bottom right y coordinate.
   ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-\
-\
 
 ### JSON Schema <a id='MGMVideoOCR-JSONSchema'></a>
 
@@ -321,7 +318,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMVideoOCR-Recommendedtool(s)'></a>
 
@@ -457,11 +453,9 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 
 ### Installation & requirements <a id='MGMVideoOCR-Installation&requirements'></a>
 
-\
 
 ### Parameters <a id='MGMVideoOCR-Parameters'></a>
 
-\
 
 ### Example Usage <a id='MGMVideoOCR-ExampleUsage'></a>
 
@@ -504,7 +498,6 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 
 ### Basic information <a id='MGMVideoOCR-Basicinformation'></a>
 
-\
 
 +--------------------------------+------------------------------------+
 | **Open source or proprietary** | Open source                        |
@@ -759,7 +752,6 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
 
 ### Evaluation <a id='MGMVideoOCR-Evaluation.2'></a>
 
-\
 
   ---------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   **Input formats**                  Wide range of video inputs accepted. Language(s) may either be specified in API call or auto-detection may be used.
@@ -775,7 +767,6 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
   **Training**                       The only customizations that appear to be available are specification of languages present in the video. AutoML not yet available for video OCR.
   ---------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

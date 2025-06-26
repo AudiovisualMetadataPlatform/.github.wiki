@@ -59,7 +59,6 @@ be built based on Docker images or can be created from scratch using
 apptainer recipes.  By default AMP is shipped with several apptainers:
 amp_python, whisper, applause_detection, and ina_speech_segmenter.
 
-\
 
 Below are the various Metadata Generation Mechanisms (MGM) adapters that
 have been selected for use in the project. You can find more information

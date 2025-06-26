@@ -44,7 +44,6 @@ Basic steps to set up a task manager:
     :::
     ::::
 
-    \
 
 -   AMP is set up to create an issue in a specific Jira project with a
     Component that matches the name of the Unit that the item in the
@@ -60,7 +59,6 @@ Basic steps to set up a task manager:
     -   Transcript
     -   NER
 
-\
 
 ## Trello <a id='SetupaTaskManagerforHumanMGMs-Trello'></a>
 
@@ -76,7 +74,6 @@ Basic steps to set up a task manager:
 
 -   Update the configuration in \${AMP_HOME}/amp_bootstrap/amp.yaml
 
-    \
 
     :::: 
     ::: 
@@ -88,7 +85,6 @@ Basic steps to set up a task manager:
     :::
     ::::
 
-    \
 
 -   AMP is set up to create an issue in Trello on the Board that matches
     the name of the Unit that the item in the HMGM workflow belongs to.

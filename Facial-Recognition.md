@@ -95,7 +95,6 @@ Notes:
     supplementary file associated with the collection or item into the
     workflow.
 
-\
 
 **Use case 2: Indexing people in a video**
 

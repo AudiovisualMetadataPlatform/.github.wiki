@@ -230,7 +230,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMSegmentation-Recommendedtool(s)'></a>
 

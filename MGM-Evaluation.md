@@ -96,7 +96,6 @@ select your test and proceed. Select the radio button for the test you
 want to run. If there are additional parameters to set for the test they
 will display below the test list.
 
-\
 
 **2) Set Parameters**: In some cases, you may need to specify additional
 parameters for running a test. These parameters are different than the
@@ -119,7 +118,6 @@ category\'s wiki page.
 
 ![](attachments/722994396/725156245.png)
 
-\
 
 **3) Select MGM Outputs to Test**: The MGM Evaluation module assumes you
 have already run your file through an MGM to generate output. If you
@@ -140,7 +138,6 @@ Data.\"
 
 ![](attachments/722994396/725156256.png)
 
-\
 
 **4) Upload or Select Ground Truth Data**: After selecting your MGM
 outputs, you will need to associate the ground truth data with each one
@@ -337,11 +334,8 @@ formula:
 While F1 can be used as a rough measure of quality, none of these
 metrics alone should be trusted to reveal the whole picture of quality.
 
-\
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

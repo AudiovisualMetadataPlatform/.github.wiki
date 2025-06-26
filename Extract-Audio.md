@@ -21,7 +21,6 @@
 
 \[Output Format\]
 
-\
 
 **MGMs in AMP**
 
@@ -47,7 +46,6 @@ Parameters: 
 
 \[Notes\]
 
-\
 
 ## **AMP JSON Output** <a id='ExtractAudio-AMPJSONOutput'></a>
 

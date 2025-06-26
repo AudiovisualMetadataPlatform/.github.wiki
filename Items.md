@@ -71,7 +71,6 @@ Similar to the Unit Details and Collection Details forms, the sections
 titled Created By, Modified By, Date Created, and Modified Date, will be
 populated with the record data when you hit save.
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

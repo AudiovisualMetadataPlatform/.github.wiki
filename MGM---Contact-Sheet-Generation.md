@@ -6,7 +6,6 @@
 # MGM - Contact Sheet Generation <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
 **Inputs:** Shot Detection JSON, video file.
 

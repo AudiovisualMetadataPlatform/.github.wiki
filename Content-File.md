@@ -15,7 +15,6 @@ A Content File can be viewed and edited using the Content File Page.
 
 ![](attachments/683706234/683707183.png)
 
-\
 
 Note the breadcrumbs on the top right that allow you to go back to the
 *Unit Details, Collection Details,* or *Item Details* in the
@@ -44,9 +43,7 @@ future be shown in the Dashboard as well.
 A Primary File is added to an Item using the the
 [Items](https://wiki.dlib.indiana.edu/display/AMP/Items) page (see the page documentation for details).
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

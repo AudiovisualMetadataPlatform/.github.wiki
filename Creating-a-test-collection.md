@@ -5,7 +5,6 @@
 # Creating a test collection <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
 1.  Create a collection that has your name or initials as part of the
     name

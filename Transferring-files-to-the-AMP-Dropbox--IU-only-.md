@@ -84,13 +84,11 @@ may take a moment to transfer, and you may need to physically click on
 the window for it to refresh and show you that the file has been placed
 there. 
 
-\
 
 After transferring your files over to the Dropbox, you will be ready to
 move on to [making a batch
 manifest](https://wiki.dlib.indiana.edu/display/AMP/Batch+Manifest+-+this+is+a+work+in+progress+page) to prepare the files to be put into Galaxy.
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

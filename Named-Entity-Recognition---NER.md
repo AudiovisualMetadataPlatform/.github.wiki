@@ -640,7 +640,6 @@ source]][]
 }
 ```
 
-\
 
 ### Sample output - full <a id='NamedEntityRecognitionNER-Sampleoutput-full'></a>
 
@@ -754,7 +753,6 @@ source]][]
 }
 ```
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

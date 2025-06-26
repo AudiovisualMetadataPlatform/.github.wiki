@@ -20,7 +20,6 @@
 
 ### Workflow example: <a id='MGMApplauseDetection-Workflowexample:'></a>
 
-\
 
 # Output standard <a id='MGMApplauseDetection-Outputstandard'></a>
 
@@ -40,7 +39,6 @@ end are timestamps in seconds. The label may be one of \"applause\" or
   segments\[\*\].end     string         required         End time in seconds.
   ---------------------- -------------- ---------------- ----------------------------------------------------
 
-\
 
 ### JSON Schema <a id='MGMApplauseDetection-JSONSchema'></a>
 
@@ -140,7 +138,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMApplauseDetection-Recommendedtool(s)'></a>
 
@@ -301,15 +298,12 @@ python run.py -s pretrained/applause-binary-20210203 /path/to/media/folder -o /p
 
 ### Installation & requirements <a id='MGMApplauseDetection-Installation&requirements.1'></a>
 
-\
 
 ### Parameters <a id='MGMApplauseDetection-Parameters.1'></a>
 
-\
 
 ### Input formats <a id='MGMApplauseDetection-Inputformats'></a>
 
-\
 
 ### Example Usage <a id='MGMApplauseDetection-ExampleUsage.1'></a>
 
@@ -327,7 +321,6 @@ python run.py -s pretrained/applause-binary-20210203 /path/to/media/folder -o /p
 
 # Evaluation summary <a id='MGMApplauseDetection-Evaluationsummary'></a>
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

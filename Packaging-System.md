@@ -19,13 +19,11 @@ The AMP Packaging System creates a consistent environment to:
 
 # Building AMP code <a id='PackagingSystem-BuildingAMPcode'></a>
 
-[]
 
 The examples below were run on a large server with a high bandwidth
 network connection.  Building in other environments may take
 substantially longer
 
-\
 
 Each AMP github repository contains an amp_build.py script which is used
 to build the code in the repository.
@@ -53,7 +51,6 @@ for their usage.
 The galaxy repo at
 [https://github.com/AudiovisualMetadataPlatform/galaxy](https://github.com/AudiovisualMetadataPlatform/galaxy) is the AMP fork of the galaxy project.
 
-[]
 
 At the time of this writing, galaxy requires Python \<= 3.9 to build and
 run correctly.
@@ -232,19 +229,16 @@ user    144m11.803s
 sys     11m13.561s
 ```
 
-[]
 
 The kaldi MGM package only builds the CPU-enabled version, not the GPU
 enabled version.  For some reason the upstream repo cannot regenerate
 the GPU version.
 
-[]
 
 The MGM versions above are packaging dates because the repo branch which
 sets the mgm_version for each of them was not available on the build
 machine.  They are functionally equivalent.
 
-\
 
 ## AMPPD Repo <a id='PackagingSystem-AMPPDRepo'></a>
 
@@ -252,7 +246,6 @@ The AMPPD repo at
 [https://github.com/AudiovisualMetadataPlatform/amppd](https://github.com/AudiovisualMetadataPlatform/amppd.git) contains the REST backend of the AMP system that does
 all of the heavy lifting.
 
-[]
 
 At the time of writing, Java 11 is required for the build
 
@@ -310,7 +303,6 @@ sys     0m10.813s
 The AMPPD-UI repository at
 [https://github.com/AudiovisualMetadataPlatform/amppd-ui](https://github.com/AudiovisualMetadataPlatform/amppd-ui.git) contains the source for the UI component of AMP
 
-[]
 
 At the time of writing node.js v12 is required for building
 
@@ -398,7 +390,6 @@ name: amp_mgms-mgm_python
 version: '20220511_105742'
 ```
 
-\
 
 # Bootstrapping a new installation <a id='PackagingSystem-Bootstrappinganewinstallation'></a>
 
@@ -482,7 +473,6 @@ Receiving objects: 100% (63/63), 25.73 KiB | 585.00 KiB/s, done.
 Resolving deltas: 100% (21/21), done.
 ```
 
-\
 
 # Install the AMP packages <a id='PackagingSystem-InstalltheAMPpackages'></a>
 
@@ -505,7 +495,6 @@ options:
   --yes       Automatically answer yes to questions
 ```
 
-\
 
 The amp_galaxy package must be installed first, and then the rest of
 them can be installed.
@@ -743,20 +732,16 @@ f35eca4491d7f2d6
 [bdwheele@fedora amp_bootstrap]$ 
 ```
 
-[]
 
 At this time the installation may require a C-compiler to create the
 galaxy python venv.
 
-\
 
-[]
 
 Do not reconfigure AMP while the system is running!  At best case it
 will create system instability.  I don\'t even want to think about worst
 case.
 
-\
 
 # Start/Start/Restart the AMP stack <a id='PackagingSystem-Start/Start/RestarttheAMPstack'></a>
 
@@ -811,26 +796,21 @@ Tomcat started.
 [bdwheele@fedora amp_bootstrap]$ 
 ```
 
-[]
 
 On the first start up, galaxy will download and install a bunch of
 packages -- it can take \> 5 minutes on the first startup
 
-[]
 
 The admin unit in AMP is not initialized on first startup.  Until that
 gets resolved, the bootstrap_rest_init.py script can be run after the
 stack is started to generate it
 
-\
 
 ### TADA! <a id='PackagingSystem-TADA!'></a>
 
 ![](attachments/687309661/687309815.png)
 
-\
 
-\
 
 Likewise, one can shut down the amp stack:
 
@@ -850,9 +830,7 @@ Executing: .venv/bin/uwsgi   --stop "galaxy.pid"
 [bdwheele@fedora amp_bootstrap]$
 ```
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

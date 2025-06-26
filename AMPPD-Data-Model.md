@@ -5,7 +5,6 @@
 # AMPPD Data Model <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
 This includes content related data and workflow related data.
 
@@ -66,7 +65,6 @@ added (each corresponding to a new table in DB):
         -   text: the actual content of the note
         -   hmgmTask: the task the note is associated with
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

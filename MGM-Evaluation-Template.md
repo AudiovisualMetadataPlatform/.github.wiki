@@ -20,7 +20,6 @@
 
 ### Workflow example: <a id='MGMEvaluationTemplate-Workflowexample:'></a>
 
-\
 
 # Output standard <a id='MGMEvaluationTemplate-Outputstandard'></a>
 
@@ -48,7 +47,6 @@ source]][]
 }
 ```
 
-\
 
 # Recommended tool(s) <a id='MGMEvaluationTemplate-Recommendedtool(s)'></a>
 
@@ -68,14 +66,12 @@ source]][]
 
 ### Installation & requirements <a id='MGMEvaluationTemplate-Installation&requirements'></a>
 
-\
 
 ### Parameters <a id='MGMEvaluationTemplate-Parameters'></a>
 
 [Input
 formats]
 
-\
 
 ### Example Usage <a id='MGMEvaluationTemplate-ExampleUsage'></a>
 
@@ -109,15 +105,12 @@ formats]
 
 ### Installation & requirements <a id='MGMEvaluationTemplate-Installation&requirements.1'></a>
 
-\
 
 ### Parameters <a id='MGMEvaluationTemplate-Parameters.1'></a>
 
-\
 
 ### Input formats <a id='MGMEvaluationTemplate-Inputformats'></a>
 
-\
 
 ### Example Usage <a id='MGMEvaluationTemplate-ExampleUsage.1'></a>
 
@@ -135,7 +128,6 @@ formats]
 
 # Evaluation summary <a id='MGMEvaluationTemplate-Evaluationsummary'></a>
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 

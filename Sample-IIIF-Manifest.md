@@ -5,7 +5,6 @@
 # Sample IIIF Manifest <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-\
 
 This sample IIIF Manifest contains the minimum information needed for
 the segmentation tool.
@@ -22,11 +21,9 @@ the segmentation tool.
 3.  Same to Metadata
 4.  Same to Rendering, which I show empty.
 
-\
 
 [http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json](http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom-manners-for-AMP.json)
 
-\
 
 ``` 
 {

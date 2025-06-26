@@ -49,9 +49,7 @@ potato, 15.6
 apple sauce, 2
 ```
 
-\
 
-\
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
