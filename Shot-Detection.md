@@ -197,13 +197,12 @@ handles different types of transitions.
 
 Example:
 
-  --------- --------- -----------------
-  start     end       transition_type
-  0:00:00   0:00:40   cut
-  0:00:40   0:00:50   dissolve
-  0:00:50   0:01:05   cut
-  0:01:05   0:01:17   zoom in
-  --------- --------- -----------------
+  start     | end       | transition_type |
+|-----------|-----------|-----------------|
+| 0:00:00   | 0:00:40   | cut             |
+| 0:00:40   | 0:00:50   | dissolve        |
+| 0:00:50   | 0:01:05   | cut             |
+| 0:01:05   | 0:01:17   | zoom in         |
 
 ### Sample Evaluation Use Cases <a id='ShotDetection-SampleEvaluationUseCases style=""'></a>
 
@@ -267,22 +266,20 @@ Shot detection correctly detects transitions before and after dead air. 
 
 ## **AMP JSON Output** <a id='ShotDetection-AMPJSONOutput'></a>
 
-  ------------------- -------------- ---------------- ---------------------------------------------------
-  **Element**         **Datatype**   **Obligation**   **Definition**
-  media               object         required         Wrapper for metadata about the source media file.
-  media.filename      string         required         Filename of the source file.
-  media.duration      string         required         The duration of the source file..
-  shots               array          required         The list of shots in the video. 
-  shots\[\*\]         object         optional         A shot in a video. 
-  shots\[\*\].type    string         required         The type of shot, "scene" or "shot".
-  shots\[\*\].start   string         required         The start time in seconds (s.fff).
-  shots\[\*\].end     string         required         The end time in seconds (s.fff).
-  ------------------- -------------- ---------------- ---------------------------------------------------
+| **Element**       | **Datatype** | **Obligation** | **Definition**                                                |
+|-------------------|--------------|----------------|---------------------------------------------------------------|
+| media             | object       | required       | Wrapper for metadata about the source media file.             |
+| media.filename    | string       | required       | Filename of the source file.                                  |
+| media.duration    | string       | required       | The duration of the source file..                             |
+| shots             | array        | required       | The list of shots in the video.                               |
+| shots[*]          | object       | optional       | A shot in a video.                                            |
+| shots[*].type     | string       | required       | The type of shot, "scene" or "shot".                          |
+| shots[*].start    | string       | required       | The start time in seconds (s.fff).                            |
+| shots[*].end      | string       | required       | The end time in seconds (s.fff).                              |
 
 ### Sample output <a id='ShotDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ][Expand
-source]][]
+**Sample Output**
 
 ``` 
 {
