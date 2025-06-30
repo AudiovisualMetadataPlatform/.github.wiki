@@ -103,7 +103,7 @@ datasets are accessed:
     set label to the original label of D.
 -   Define sniffer for D\' (most likely, reuse same logic as the
     original sniffer of D), add D\' to the sniffers section in
-    tool+conf.xml.
+    tool-conf.xml.
 -   Replace D with D\' in tools that reference D.
 
 This way, old datasets referencing the deprecated data type will still

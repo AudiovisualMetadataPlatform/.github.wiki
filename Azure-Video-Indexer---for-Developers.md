@@ -19,8 +19,8 @@
         ]
     -   [This MGM should be used as the depended MGM which outputs to
         [Azure Video
-        OCR](https://wiki.dlib.indiana.edu/display/AMP/Azure+Video+OCR) and/or [Azure Shot
-        Detection](https://wiki.dlib.indiana.edu/display/AMP/Azure+Shot+Detection).]
+        OCR](https://wiki.dlib.indiana.edu/display/AMP/Azure-Video-OCR) and/or [Azure Shot
+        Detection](https://wiki.dlib.indiana.edu/display/AMP/Azure-Shot-Detection).]
 
 <!-- -->
 

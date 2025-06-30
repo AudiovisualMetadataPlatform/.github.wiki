@@ -22,7 +22,7 @@ slightly different depending on your chosen SFTP Client.
 
 After the program is installed, the first step is to connect to Google
 Drive. Click the Open Connection button in the top left corner of the
-program, or use the keyboard shortcut Ctrl + O. One this is clicked a
+program, or use the keyboard shortcut Ctrl - O. One this is clicked a
 new window with a drop-down menu will appear. Select Google Drive.
 
 ![](attachments/683706283/683707211.png?effects=drop-shadow)
@@ -34,7 +34,7 @@ When it asks if you will allow this key, click the Allow button.
 ## Step 2: Connect to liger <a id='TransferringfilestotheAMPDropbox(IUonly)-Step2:Connecttoliger style="text-align: center;"'></a>
 
 After connecting to Google Drive, go to File → New Browser at the top
-left corner of the program window or use the shortcut Ctrl + N to open a
+left corner of the program window or use the shortcut Ctrl - N to open a
 new window for your SFTP client. From there, you will need to be sure
 that your connection selection is using SFTP (SSH File Transfer
 Protocol), which is selected from the drop-down menu. 
@@ -87,7 +87,7 @@ there. 
 
 After transferring your files over to the Dropbox, you will be ready to
 move on to [making a batch
-manifest](https://wiki.dlib.indiana.edu/display/AMP/Batch+Manifest+-+this+is+a+work+in+progress+page) to prepare the files to be put into Galaxy.
+manifest](https://wiki.dlib.indiana.edu/display/AMP/Batch-Manifest---this-is-a-work-in-progress-page) to prepare the files to be put into Galaxy.
 
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>

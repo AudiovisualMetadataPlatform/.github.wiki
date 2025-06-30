@@ -257,9 +257,9 @@ the cluster and (usually) there are more people wanting for the GPU
 nodes than the CPU nodes.  Let\'s say the average wait time for a GPU
 job is 2 hours and a CPU job is 15 minutes.
 
-For sequential GPU, that\'s (10 minutes of processing + 2 hours of
+For sequential GPU, that\'s (10 minutes of processing - 2 hours of
 queue) \* 5 hours of content = 10 hours, 50 minutes.  For sequential CPU
-that works out to (70 minutes of processing + 15 minutes of queue) \* 5
+that works out to (70 minutes of processing - 15 minutes of queue) \* 5
 hours of content = 7 hours, 5  minutes.  So even though the CPU has a
 lower speed, the throughput is higher.
 
@@ -321,8 +321,8 @@ whisper (since it uses fewer CPUs per batch-thread), but alas, there\'s
 an issue where running more than one whisper thread will cause the
 process to slow down dramatically (or hang).  Faster whisper doesn\'t
 have this issue and multiple batch threads can run concurrently (I\'ve
-tested up to 4 concurrent batches) so the throughput of faster whisper +
-CPU is substantially higher than whisper + CPU.
+tested up to 4 concurrent batches) so the throughput of faster whisper -
+CPU is substantially higher than whisper - CPU.
 
 #### Models vs Ground Truth <a id='HPCWhisperExperimentnotes(2024)-ModelsvsGroundTruth'></a>
 
@@ -330,9 +330,9 @@ Compared to a ground truth, here are how the models fared, with \"word
 error rate\" and \"word information preserved\" stats.  Parenthetical
 stats are using compare with \--nocase and \--nopunc
 
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Engine     | Model  | WER           | WIP           | Notes         |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster     | Large  | 10% (6.28%)   | 84.69%        | ::::::::: co  |
 |            |        |               | (92.00%)      | ntent-wrapper |
 |            |        |               |               | Majority of   |
@@ -429,7 +429,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               |               |
 |            |        |               |               | \             |
 |            |        |               |               | :::::::::     |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster     | Medium | 0% (0%)       | 100% (100%)   | No errors     |
 |            |        |               |               | compared to   |
 |            |        |               |               | my            |
@@ -447,7 +447,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | ctor "slightl |
 |            |        |               |               | y smiling fac |
 |            |        |               |               | e")   |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster     | Small  | 3.95% (1.31%) | 93.01%        | ::::::: co    |
 |            |        |               | (98.17%)      | ntent-wrapper |
 |            |        |               |               | Punctuation,  |
@@ -527,7 +527,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | of            |
 |            |        |               |               | \'Abraham\'.  |
 |            |        |               |               | :::::::       |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Whisper    | Large  | 4.74% (1.57%) | 92.06%        | ::::::: co    |
 |            |        |               | (98.19%)      | ntent-wrapper |
 |            |        |               |               | Mostly        |
@@ -602,7 +602,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               |               |
 |            |        |               |               | \             |
 |            |        |               |               | :::::::       |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Whisper    | Medium | 5.79% (2.88%) | 90.25%        | ::::: co      |
 |            |        |               | (95.59%)      | ntent-wrapper |
 |            |        |               |               | Mostly        |
@@ -663,7 +663,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               | the one       |
 |            |        |               |               | above.        |
 |            |        |               |               | :::::         |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Whisper    | Small  | 16.58%        | 79.94%        | ::::::: co    |
 |            |        | (13.35%)      | (86.14%)      | ntent-wrapper |
 |            |        |               |               | Punctuation,  |
@@ -813,7 +813,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               |               |
 |            |        |               |               | \             |
 |            |        |               |               | :::::::       |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster/VAD | Large  | 10.79%        | 84.92%        | ::::::::: co  |
 |            |        |               |               | ntent-wrapper |
 |            |        |               |               | Some          |
@@ -953,7 +953,7 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               |               |
 |            |        |               |               | \             |
 |            |        |               |               | :::::::::     |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster/VAD | Medium | 15.53%        | 81.92%        | ::::::: co    |
 |            |        |               |               | ntent-wrapper |
 |            |        |               |               | Punctuation,  |
@@ -1122,10 +1122,10 @@ stats are using compare with \--nocase and \--nopunc
 |            |        |               |               |               |
 |            |        |               |               | \             |
 |            |        |               |               | :::::::       |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 | Faster/VAD | Small  | 5%            | 90.49%        | Punctuation   |
 |            |        |               |               | only.         |
-+------------+--------+---------------+---------------+---------------+
+-----------------------------------------------------------------------
 
 It looks like Faster/VAD in non-small models it gets a
 little\...deletey. 

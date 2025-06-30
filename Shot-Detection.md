@@ -88,7 +88,7 @@ the shots and outputs a contact sheet for each video showing a thumbnail
 for each shot along with timecodes, in case the specialist needs to
 reference the video.
 
-#### ***[![](attachments/711721887/711722635.png)] *** <a id='ShotDetection-'></a>
+#### ***![](attachments/711721887/711722635.png) *** <a id='ShotDetection-'></a>
 
 Notes:
 

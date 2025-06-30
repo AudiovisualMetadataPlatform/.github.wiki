@@ -4,12 +4,12 @@ AMP is an open source tool built with the goal of enabling efficient creation of
 
 * Watch a [brief video](https://amp.aviaryplatform.com/r/k649p2xk86) demonstrating how AMP can be used to create and run workflows. 
 * Learn more about the [Metadata Generation Mechanisms](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=683706400) (or MGMs) available in AMP
-* Use the [AMP User Guide](https://uisapp2.iu.edu/confluence-prd/display/AMP/AMP+User+Guide) to learn more about how to actually use AMP.
+* Use the [AMP User Guide](AMP-User-Guide) to learn more about how to actually use AMP.
 * View a [demo of the MGM evaluation ](https://amp.aviaryplatform.com/r/kd1qf8kz9x)[functionality](https://amp.aviaryplatform.com/r/kd1qf8kz9x) within AMP.
 * (coming in fall/winter 2023) Visit the demo site to try out AMP functionality.
 AMP components
 
-AMP consists of a number of components that are packaged together (see [system architecture diagram](https://uisapp2.iu.edu/confluence-prd/display/AMP/System+Architecture)).
+AMP consists of a number of components that are packaged together (see [system architecture diagram](System-Architecture)).
 
 * [AMP UI](https://github.com/AudiovisualMetadataPlatform/amppd-ui) - a front-end component built in Vue which communicates with the back-end via API 
 * [AMP Rest](https://github.com/AudiovisualMetadataPlatform/amppd)[ back-end](https://github.com/AudiovisualMetadataPlatform/amppd) - the back-end Java component that provides API and logic for access control, file management, etc. and communicates with Galaxy for workflow related tasks.
@@ -33,4 +33,4 @@ Initial AMP configuration is done before starting the server for the first time 
 
 Are there known issues?
 
-See the [list of known issues](https://uisapp2.iu.edu/confluence-prd/display/AMP/Known+Issues) in the current and past releases.
+See the [list of known issues](Known-Issues) in the current and past releases.

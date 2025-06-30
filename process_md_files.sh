@@ -49,7 +49,10 @@ for filename in ./*.md; do
     #sed -i.bak -E '/^[[:space:]]*\[[[:space:]]*\][[:space:]]*$/d' "$filename"
     
     ## Remove line containing [Atlassian] at the bottom of every page
-    sed -i.bak -E '/^\[Atlassian\]$/d' "$filename"
+    #sed -i.bak -E '/^\[Atlassian\]$/d' "$filename"
+    
+    ## Fix hard links to wiki on UITS to relative wiki links that will point to Github
+    sed -i.bak -E 's|https://uisapp2\.iu\.edu/confluence-prd/display/AMP/([^)\s]+)|\1|g; s/\+/-/g' "$filename"
     
   else
     echo "No .md files found in the current directory."

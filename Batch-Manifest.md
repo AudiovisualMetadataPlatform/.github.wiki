@@ -17,7 +17,7 @@ that collection-named sub-directory, which must be done before the batch
 ingest is uploaded through an SFTP client. Instructions for [how to
 properly transfer files with an SFTP client such as Cyberduck can be
 found
-here](https://wiki.dlib.indiana.edu/display/AMP/Transferring+files+to+the+AMP+Dropbox). A user can combine in a single batch manifest items for
+here](https://wiki.dlib.indiana.edu/display/AMP/Transferring-files-to-the-AMP-Dropbox). A user can combine in a single batch manifest items for
 different collections, and all the media files need to exist in the
 sub-directory that corresponds to the collection it belongs. The batch
 ingest should not duplicate an item, nor primary nor supplementary files

@@ -17,7 +17,7 @@ tools. 
 
 To learn more about shot detection with Azure Video Indexer, see the
 [Shot
-Detection](https://uisapp2.iu.edu/confluence-prd/display/AMP/Shot+Detection){rel="nofollow"}
+Detection](Shot-Detection){rel="nofollow"}
 MGM category page.
 
 To learn more about video OCR with Azure Video Indexer, see the [Video

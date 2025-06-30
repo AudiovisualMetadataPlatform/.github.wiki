@@ -77,7 +77,7 @@ conference/event presented at. 
     Joint Technical Symposium, Hilversum, Netherlands
 -   2019-09-20, [Lightning talk: Commercial ML Tools in Metadata
     Production](attachments/683706278/683707172.pdf), Jon Dunn and Shawn
-    Averkamp, Library of Congress Machine Learning + Libraries Summit,
+    Averkamp, Library of Congress Machine Learning - Libraries Summit,
     Washington, DC
 -   2019-04-26, [AMP: An Audiovisual Metadata Platform for Mass
     Description](attachments/683706278/683707175.pdf), Jon Dunn, IU Libraries
@@ -122,7 +122,7 @@ Up - DLF Forum 2019.pdf](attachments/683706278/683707178.pdf)
 ![](images/icons/bullet_blue.gif) [AMP JTS
 2019-10-05.pdf](attachments/683706278/683707173.pdf) (application/pdf)\
 ![](images/icons/bullet_blue.gif) [AMP LC
-ML+Libraries 2019-09-20.pdf](attachments/683706278/683707172.pdf)
+ML-Libraries 2019-09-20.pdf](attachments/683706278/683707172.pdf)
 (application/pdf)\
 ![](images/icons/bullet_blue.gif) [AMP DAB
 presentation 2019-04-26.pdf](attachments/683706278/683707175.pdf)

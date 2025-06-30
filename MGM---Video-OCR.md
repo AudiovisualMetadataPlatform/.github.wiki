@@ -12,7 +12,7 @@
 -   [Recommended tool(s)](#MGMVideoOCR-Recommendedtool(s))
     -   [Microsoft Azure Video
         Indexer](#MGMVideoOCR-MicrosoftAzureVideoIndexer)
-    -   [Tesseract + FFmpeg](#MGMVideoOCR-Tesseract+FFmpeg)
+    -   [Tesseract - FFmpeg](#MGMVideoOCR-Tesseract-FFmpeg)
 -   [Other evaluated tools](#MGMVideoOCR-Otherevaluatedtools)
     -   [Google Video Intelligence Text
         Detection](#MGMVideoOCR-GoogleVideoIntelligenceTextDetection)
@@ -328,9 +328,9 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 
 #### Basic Information <a id='MGMVideoOCR-BasicInformation'></a>
 
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Open source or proprietary** | Proprietary                        |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Cost**                       | \$0.001/GB/month for storage in    |
 |                                | Block Blob. Video Indexer: 40      |
 |                                | hours free (through API) for free  |
@@ -343,7 +343,7 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 |                                | analytics](https://azure.microsoft |
 |                                | .com/en-us/pricing/details/media-s |
 |                                | ervices/#analytics)                    |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Input**                      | Full list at:                      |
 |                                | [https://docs.microsoft.com/en-    |
 |                                | us/azure/media-services/latest/med |
@@ -351,16 +351,16 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 |                                | ://docs.microsoft.com/en-us/azure/ |
 |                                | media-services/latest/media-encode |
 |                                | r-standard-formats)                    |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Output**                     | JSON                               |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Languages Supported**        | 15 languages supported:            |
 |                                | [https://docs.microsoft.com/en-    |
 |                                | us/azure/cognitive-services/langua |
 |                                | ge-support](https://docs.microsoft |
 |                                | .com/en-us/azure/cognitive-service |
 |                                | s/language-support)                    |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other features**             | \"Included as part of a suite of   |
 |                                | video analysis services,           |
 |                                | including:                         |
@@ -404,16 +404,16 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 |                                | /azure.microsoft.com/en-us/blog/te |
 |                                | xt-recognition-for-video-in-micros |
 |                                | oft-video-indexer/)\"                  |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Custom vocabulary**          | no                                 |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Programming languages**      | API (Developer portal at:          |
 |                                | [https://api-portal.v              |
 |                                | ideoindexer.ai/](https://api-porta |
 |                                | l.videoindexer.ai/))                   |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Training data**              | no                                 |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Privacy/Access**             | \"Privacy info at:                 |
 |                                | [https://docs.microsoft.c          |
 |                                | om/en-us/azure/media-services/vide |
@@ -424,7 +424,7 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 |                                | Not very clear. Link to Azure      |
 |                                | Online Services Terms document     |
 |                                | does not return the policy.\"      |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other tech notes**           | API                                |
 |                                | reference: [https:                 |
 |                                | //api-portal.videoindexer.ai/api-d |
@@ -433,7 +433,7 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
 |                                | i-portal.videoindexer.ai/api-detai |
 |                                | ls#api=Operations&operation=Get-Ac |
 |                                | count-Access-Token)                    |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 
 ###  Evaluation <a id='MGMVideoOCR-Evaluation'></a>
 
@@ -491,7 +491,7 @@ documentation:** [[https://api-portal.videoindexer.ai/](https://api-portal.vide
    },...
 ```
 
-## Tesseract + FFmpeg <a id='MGMVideoOCR-Tesseract+FFmpeg .auto-cursor-target'></a>
+## Tesseract - FFmpeg <a id='MGMVideoOCR-Tesseract-FFmpeg .auto-cursor-target'></a>
 
 **Official
 documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)]
@@ -499,37 +499,37 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 ### Basic information <a id='MGMVideoOCR-Basicinformation'></a>
 
 
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Open source or proprietary** | Open source                        |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Cost**                       | Local compute/storage              |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Input**                      | BMP, PNM, PNG, JFIF, JPEG, and     |
 |                                | TIFF                               |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Output**                     | Determined by script               |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Languages Supported**        | Packages for over 130 languages    |
 |                                | and over 35 scripts are also       |
 |                                | available directly from the Linux  |
 |                                | distributions.                     |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other features**             | \                                  |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Custom vocabulary**          | yes                                |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Programming languages**      | Wrappers in almost every language  |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Training data**              | yes                                |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Privacy/Access**             | N/A                                |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other tech notes**           | \                                  |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 
 ### Evaluation <a id='MGMVideoOCR-Evaluation.1 .auto-cursor-target'></a>
 
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Input formats**                | Need to extract frames as images |
 |                                  | using ffmpeg or another tool and |
 |                                  | need to select an optimal nth    |
@@ -541,7 +541,7 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 |                                  | detection, but languages must be |
 |                                  | identified in advance and        |
 |                                  | respective libraries downloaded. |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Output formats**               | Output is flexible and designed  |
 |                                  | by the user writing the script.  |
 |                                  | That said, it will take some     |
@@ -549,7 +549,7 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 |                                  | appropriate output format.       |
 |                                  | Languages can be identified in   |
 |                                  | output.                          |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Accuracy**                     | see:                             |
 |                                  | [https://docs.googl              |
 |                                  | e.com/document/d/1CJA83fLvCABROG |
@@ -558,17 +558,17 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 |                                  | gle.com/document/d/1CJA83fLvCABR |
 |                                  | OGEtDDp78l9YcQEGouF6r3jJ5kIZSXc/ |
 |                                  | edit?usp=sharing)                  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Processing time**              | Highly variable; between .5 and  |
 |                                  | 3x real-time, with an average of |
 |                                  | 1.8x (for the whole process-     |
 |                                  | saving frames, running OCR, and  |
 |                                  | writing output)                  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Computing resources required** | \                                |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Growth rate**                  | \                                |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Social impact**                | It\'s not clear the source of    |
 |                                  | the training data, but Tesseract |
 |                                  | is trainable, either through     |
@@ -579,19 +579,19 @@ documentation:** [[https://github.com/tesseract-ocr/tesseract](https://github.c
 |                                  | the risk involved in false       |
 |                                  | positives and false negatives in |
 |                                  | output.                          |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Cost**                         | Local compute and storage costs  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Support**                      | Extensive documentation on the   |
 |                                  | Tesseract website and large user |
 |                                  | community with blogs and info on |
 |                                  | how to use and train.            |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Integration capabilities**     | \                                |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Training**                     | Font training capabilities,      |
 |                                  | custom dictionaries, zonal ocr.  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 
 ### Installation & requirements <a id='MGMVideoOCR-Installation&requirements.1'></a>
 
@@ -640,7 +640,7 @@ img = "path/to/image"
 from pytesseract import Output
 
  #Run OCR
- result = pytesseract.image_to_data(Image.open(directory+"/"+img), output_type=Output.DICT) 
+ result = pytesseract.image_to_data(Image.open(directory-"/"-img), output_type=Output.DICT) 
       
  #For every result, make a box & add it to the list of boxes for this frame
  for i in range(len(result["text"])): 
@@ -655,8 +655,8 @@ from pytesseract import Output
           "vertices": {
             "xmin": result["left"][i]/output["media"]["resolution"]["width"],
             "ymin": result["top"][i]/output["media"]["resolution"]["height"],
-            "xmax": (result["left"][i] + result["width"][i])/output["media"]["resolution"]["width"],
-            "ymax": (result["top"][i] + result["height"][i])/output["media"]["resolution"]["height"]
+            "xmax": (result["left"][i] - result["width"][i])/output["media"]["resolution"]["width"],
+            "ymax": (result["top"][i] - result["height"][i])/output["media"]["resolution"]["height"]
             }
       }
          frame["boundingBoxes"].append(box)
@@ -695,17 +695,17 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
 
 ### **Basic information** <a id='MGMVideoOCR-Basicinformation.1'></a>
 
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Open source or proprietary** | Proprietary                        |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Cost**                       | First 1000 minutes free/month.     |
 |                                | Additional \$0.15/minute after     |
 |                                | first 1000 minutes.                |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Input**                      | .MOV, .MPEG4, .MP4, and .AVI       |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Output**                     | JSON                               |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Languages Supported**        | [https://                          |
 |                                | cloud.google.com/vision/docs/langu |
 |                                | ages](https://cloud.google.com/vis |
@@ -715,17 +715,17 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
 |                                | languageHints parameter, otherwise |
 |                                | default language detection is      |
 |                                | used.                              |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other features**             | startTimeOffset and endTimeOffset  |
 |                                | can be specified to detect text in |
 |                                | just a segment of the video.       |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Custom vocabulary**          | no                                 |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Programming languages**      | API                                |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Training data**              | no                                 |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Privacy/Access**             | Data usage terms at:               |
 |                                | [                                  |
 |                                | https://cloud.google.com/video-int |
@@ -736,7 +736,7 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
 |                                | Appears to not be used by          |
 |                                | Google\'s services. No tiered      |
 |                                | pricing like STT                   |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 | **Other tech notes**           | API reference:                     |
 |                                | [https://cl                        |
 |                                | oud.google.com/video-intelligence/ |
@@ -748,7 +748,7 @@ documentation:** [https://cloud.google.com/video-intelligence/docs/text-detecti
 |                                | e/docs/text-detection](https://clo |
 |                                | ud.google.com/video-intelligence/d |
 |                                | ocs/text-detection)                    |
-+--------------------------------+------------------------------------+
+-----------------------------------------------------------------------
 
 ### Evaluation <a id='MGMVideoOCR-Evaluation.2'></a>
 

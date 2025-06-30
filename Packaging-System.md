@@ -716,7 +716,7 @@ Activating virtualenv at .venv
 INFO:galaxy.model.migrate.check:Creating database for URI [sqlite:///./database/universe.sqlite?isolation_level=IMMEDIATE]
 INFO:galaxy.model.migrate.check:Creating new database from scratch, skipping migrations
 INFO: Using database at sqlite:////home/bdwheele/work_projects/AMP/test_installation/galaxy/database/universe.sqlite?isolation_level=IMMEDIATE
-/home/bdwheele/work_projects/AMP/test_installation/galaxy/.venv/lib/python3.9/site-packages/sqlalchemy/sql/sqltypes.py:661: SAWarning: Dialect sqlite+pysqlite does *not* support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
+/home/bdwheele/work_projects/AMP/test_installation/galaxy/.venv/lib/python3.9/site-packages/sqlalchemy/sql/sqltypes.py:661: SAWarning: Dialect sqlite-pysqlite does *not* support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
   util.warn(
 INFO: Creating user
 INFO: Resetting password

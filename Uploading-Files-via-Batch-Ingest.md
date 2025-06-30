@@ -17,7 +17,7 @@ collection\'s subfolder in the dropbox via an SFTP client; the Batch
 Ingest will fail if a file is not found in the expected dropbox
 subfolder. Detailed instructions for how to upload files to a dropbox
 using a tool like Cyberduck or WinSCP can be
-found [here](https://uisapp2.iu.edu/confluence-prd/display/AMP/Transferring+files+to+the+AMP+Dropbox){rel="nofollow"}.
+found [here](Transferring-files-to-the-AMP-Dropbox){rel="nofollow"}.
 It is highly recommended that users use Cyberduck, as it has built-in
 integration with Google Drive.
 

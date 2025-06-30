@@ -92,19 +92,19 @@ development are provided in this section of the wiki.
     -   [Galaxy Workflow Editor](Galaxy-Workflow-Editor)
     -   [HPC Whisper Experiment notes (2024)](795903771.html)
     -   [Internal
-        Documentation](https://uisapp2.iu.edu/confluence-prd/display/AMP/Internal+Documentation)
+        Documentation](Internal-Documentation)
         -   [Decisions regarding
-            sprints](https://uisapp2.iu.edu/confluence-prd/display/AMP/Decisions+regarding+sprints)
+            sprints](Decisions-regarding-sprints)
         -   [Development
-            Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Development+Workflow)
+            Workflow](Development-Workflow)
         -   [Environment
-            Configuration](https://uisapp2.iu.edu/confluence-prd/display/AMP/Environment+Configuration)
+            Configuration](Environment-Configuration)
         -   [Server
-            setup](https://uisapp2.iu.edu/confluence-prd/display/AMP/Server+setup)
+            setup](Server-setup)
         -   [Workflow Management Options
             (AMP-3098)](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=792266409)
             -   [Alternate workflow editor
-                libraries](https://uisapp2.iu.edu/confluence-prd/display/AMP/Alternate+workflow+editor+libraries)
+                libraries](Alternate-workflow-editor-libraries)
     -   [MGM Adapters](MGM-Adapters)
         -   [Applause Detection](Applause-Detection)
         -   [AWS Comprehend](AWS-Comprehend)

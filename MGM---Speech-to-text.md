@@ -240,20 +240,20 @@ Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation'></a>
 
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Open  | Proprietary                                                |
 | source  |                                                            |
 | or      |                                                            |
 | propri  |                                                            |
 | etary** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | \$0.0004/second of audio                                   |
 | *Cost** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **      | ["supports both 16 kHz and 8kHz audio streams, and         |
 | Input** | multiple audio encodings, including WAV, MP3, MP4 and      |
 |         | FLAC." (from FAQ)]             |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **O     | \- JSON file (ex.                                          |
 | utput** | [https://docs.aws.amazon.com/transcribe/latest/dg          |
 |         | /getting-started-cli.html](https://docs.aws.amazon.com/tra |
@@ -261,7 +261,7 @@ Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 |         | - Word-level objects w/ timestamp, confidence\             |
 |         | - There are third-party libraries for converting AWS       |
 |         | Transcribe JSON to VTT and TTML                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **      | [- Yes\                                                    |
 | Speaker | ][- "You can specify that      |
 | diariza | Amazon Transcribe identify between 2 and 10 speakers in    |
@@ -272,28 +272,28 @@ Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 |         | - Supports channel                                         |
 |         | identif                                                    |
 |         | ication] |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **La    | [English, French, German, Italian, Korean, Portuguese,     |
 | nguages | Spanish](https://docs.aws.amazon.                          |
 | Supp    | com/transcribe/latest/dg/how-it-works.html)                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Other | \                                                          |
 | fea     |                                                            |
 | tures** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | [[Yes, supports files 50kb or                              |
 | *Custom | less](https://docs.aws.amazon.com/transcribe/              |
 | vocab   | latest/dg/how-it-works.html#how-vocabulary)]             |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Prog  | [.NET, Go, Java, Javascript, PHP, Python and               |
 | ramming | Ruby]                          |
 | lang    |                                                            |
 | uages** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **T     | Unknown/black box                                          |
 | raining |                                                            |
 | data**  |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pr    | ["Amazon Transcribe may store and use voice inputs         |
 | ivacy/A | processed by the service solely to provide and maintain    |
 | ccess** | the service and to improve and develop the quality of      |
@@ -302,38 +302,38 @@ Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 |         | "Only authorized employees will have access to your        |
 |         | content that is processed by Amazon                        |
 |         | Transcribe."]                  |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 
 ### Evaluation <a id='MGMSpeechtotext-Evaluation'></a>
 
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Input | [16 kHz and 8kHz WAV, MP3, MP4 and                         |
 | fo      | FLAC]                          |
 | rmats** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | [JSON output needs to be reshaped by script into text or   |
 | *Output | VTT formats for use in                                     |
 | fo      | production.]                   |
 | rmats** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Acc   | [58% average accuracy (or 42% WER) across our              |
 | uracy** | samples]                       |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pro   | [.22x-real-time]               |
 | cessing |                                                            |
 | time**  |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Co    | N/A (cloud-based)                                          |
 | mputing |                                                            |
 | re      |                                                            |
 | sources |                                                            |
 | req     |                                                            |
 | uired** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | N/A                                                        |
 | *Growth |                                                            |
 | rate**  |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | AWS Transcribe\'s algorithm is proprietary, It is unknown  |
 | *Social | what pre-processing steps or models are used to generate   |
 | i       | transcripts or how results will change over time as the    |
@@ -344,30 +344,30 @@ Guide](https://cloud.google.com/speech-to-text/docs/basics#phrase-hints)
 |         | will use your data to \"improve\" their services, which    |
 |         | may make it an undesirable choice for processing materials |
 |         | that will not be made public.                              |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | *       | \$0.0004/second of audio                                   |
 | *Cost** |                                                            |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Su    | [AWS offers detailed API documentation for Transcribe.     |
 | pport** | Logs can be generated for jobs to assess success or        |
 |         | completion of jobs.]           |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Inte  | [AWS makes it easy to integrate Transcribe into a pipeline |
 | gration | of other AWS services, such as S3 for storage and          |
 | capabil | Comprehend for NLP. If not using S3 for primary storage,   |
 | ities** | assets must still be transferred to S3 in order to run     |
 |         | them through Transcribe.]      |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 | **Tra   | [Accuracy would likely benefit from using custom           |
 | ining** | vocabularies, but they would need to be created custom for |
 |         | each group of like materials.                              |
 |         | ]                              |
-+---------+------------------------------------------------------------+
+------------------------------------------------------------------------
 
 **Notes:**[ AWS returns diarization data in addition to speech-to-text.
 The AWS adapter should output both STT JSON (see schema above) and
 ][diarization/segmentation
-JSON](https://wiki.dlib.indiana.edu/display/AMP/MGM+-+Segmentation#MGM-Segmentation-Outputstandard)[. See below for
+JSON](https://wiki.dlib.indiana.edu/display/AMP/MGM---Segmentation#MGM-Segmentation-Outputstandard)[. See below for
 details. ][Accuracy would likely benefit
 from using [custom
 vocabularies](https://docs.aws.amazon.com/transcribe/latest/dg/how-vocabulary.html), but they would need to be created custom for each group
@@ -875,18 +875,18 @@ instance]{rel="nofollow"}
 
 ### **Basic information** <a id='MGMSpeechtotext-Basicinformation.1'></a>
 
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Open source or proprietary**   | Open source                      |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Cost**                         | Free                             |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Input**                        | 16kHz wav; but this              |
 |                                  | containerized version contains a |
 |                                  | bash script that converts MP3,   |
 |                                  | MP4, WAV, and MOV files to the   |
 |                                  | appropriate spec before sending  |
 |                                  | to Kaldi scripts.                |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Output**                       | - JSON and txt file\             |
 |                                  | - word-timestamped JSON (see     |
 |                                  | [[https://americanarchivepb.word |
@@ -896,55 +896,55 @@ instance]{rel="nofollow"}
 |                                  | m/2018/06/13/aapb-transcription- |
 |                                  | workflow-part-1/)] |
 |                                  | for an example)                  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Speaker                        | [No] |
 | diarization/identification**     |                                  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Languages Supported**          | English                          |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Other features**               | \                                |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Custom vocabulary**            | No                               |
-+----------------------------------+----------------------------------+
-| **Programming languages**        | Written in C++, bindings for     |
+-----------------------------------------------------------------------
+| **Programming languages**        | Written in C--, bindings for     |
 |                                  | Python and BASH                  |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Other tech notes**             | This version is containerized.   |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 | **Privacy/Access**               | [Will inherit whatever security  |
 |                                  | protocols IU requires in IT      |
 |                                  | syste                            |
 |                                  | ms.] |
-+----------------------------------+----------------------------------+
+-----------------------------------------------------------------------
 
 ### Evaluation <a id='MGMSpeechtotext-Evaluation.1'></a>
 
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Input  | 16kHz WAV audio file                                      |
 | f        |                                                           |
 | ormats** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Output | The WGBH fork outputs JSON with word-level timestamps and |
 | f        | confidence as well as plain text                          |
 | ormats** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Ac     | 46% average accuracy (or 64% WER) across our samples      |
 | curacy** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pr     | 4x-real-time                                              |
 | ocessing |                                                           |
 | time**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **C      | Each container requires at least 1 CPU an 6GB of memory.  |
 | omputing |                                                           |
 | r        |                                                           |
 | esources |                                                           |
 | re       |                                                           |
 | quired** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Growth | N/A                                                       |
 | rate**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Social | Uses open source tool. If AMP contributes to code this    |
 | impact** | will contribute to the community. Kaldi can be trained,   |
 |          | so there is more control over the output, but training a  |
@@ -952,18 +952,18 @@ instance]{rel="nofollow"}
 |          | care would need to be taken for Kaldi as for commercial   |
 |          | services to ensure that the risks of unintended           |
 |          | consequences are mitigated.                               |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Cost** | Cost is related to cost of IU servers and the average     |
 |          | throughput by users.                                      |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **S      | Open source community. Support is only via goodwill from  |
 | upport** | the community. Kaldi has an active community forum.       |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Int    | [N/A]                         |
 | egration |                                                           |
 | capabi   |                                                           |
 | lities** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Tr     | A requirement for successful training of Kaldi would be   |
 | aining** | one or more expert speech recognition researchers to      |
 |          | manage model development and training for all unique      |
@@ -974,7 +974,7 @@ instance]{rel="nofollow"}
 |          | the type of content will require different models (e.g.,  |
 |          | english read out of the WSJ, poetry, weather news; sports |
 |          | news, theater, etc.).                                     |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 
 ### [Installation & requirements] <a id='MGMSpeechtotext-Installation&requirements'></a>
 
@@ -1021,36 +1021,36 @@ Example Output
 
 **Evaluation**
 
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Input  | Encodings: MP3 (beta), FLAC, LINEAR16, MULAW, AMR,        |
 | f        | OGG_OPUS. See documentation for required sample rate for  |
 | ormats** | each:                                                     |
 |          | [https://cl                                               |
 |          | oud.google.com/speech-to-text/docs/encoding](https://clou |
 |          | d.google.com/speech-to-text/docs/encoding)                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Output | JSON with word-level timestamps, and \"sentence\"-level   |
 | f        | confidence (ability to enable word confidence). JSON      |
 | ormats** | output needs to be reshaped by script into text or VTT    |
 |          | formats for use in production.                            |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Ac     | 55% average accuracy (or 45% WER) across our samples      |
 | curacy** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pr     | .16x-real-time                                            |
 | ocessing |                                                           |
 | time**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **C      | N/A (cloud-based)                                         |
 | omputing |                                                           |
 | r        |                                                           |
 | esources |                                                           |
 | re       |                                                           |
 | quired** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Growth | N/A                                                       |
 | rate**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Social | Google\'s algorithm is proprietary, It is unknown what    |
 | impact** | pre-processing steps or models are used to generate       |
 |          | transcripts or how results will change over time as the   |
@@ -1061,26 +1061,26 @@ Example Output
 |          | data logging, but they are not specific about uses of the |
 |          | data, which may make it an undesirable choice for         |
 |          | processing materials that will not be made public.        |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Cost** | \$0.006 / 15 seconds (\$0.0004/second) for audio; \$0.009 |
 |          | / 15 seconds for video (\$0.0006/second)                  |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **S      | Well documented. Professional support team and many       |
 | upport** | community support forums                                  |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Int    | Google makes it easy to integrate Google Cloud STT into a |
 | egration | pipeline of other Google services, such as Google Cloud   |
 | capabi   | for storage and Natural Language for NLP. If not using    |
 | lities** | Google Cloud for primary storage, assets must still be    |
 |          | transferred to Google Cloud in order to run them through  |
 |          | STT.                                                      |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Tr     | Google offers four models to choose from:                 |
 | aining** | command_and_search, phone_call, video (premium model that |
 |          | costs more), and default. (Currently only phone_call      |
 |          | allows speaker diarization) It does not yet offer custom  |
 |          | vocabularies, but does offer \"phrase hints\"             |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 
 ## [Mozilla DeepSpeech] <a id='MGMSpeechtotext-MozillaDeepSpeech'></a>
 
@@ -1105,22 +1105,22 @@ documentation: **[https://github.com/mozilla/DeepSpeech](https://github.com/moz
 
 ### **Evaluation** <a id='MGMSpeechtotext-Evaluation.2'></a>
 
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Input  | 16bit mono WAV audio file                                 |
 | f        |                                                           |
 | ormats** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Output | Plain text only                                           |
 | f        |                                                           |
 | ormats** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Ac     | 25% average accuracy (or 75% WER) across our samples      |
 | curacy** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pr     | .25x-real-time                                            |
 | ocessing |                                                           |
 | time**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Social | Deep Speech can be trained, so there is more control over |
 | impact** | the output, but training a model is difficult and time    |
 |          | consuming. The same level of care would need to be taken  |
@@ -1131,25 +1131,25 @@ documentation: **[https://github.com/mozilla/DeepSpeech](https://github.com/moz
 |          | dialects, so while current outputs are still very         |
 |          | inaccurate, future versions may prove to offer more       |
 |          | accurate transcripts.                                     |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Cost** | Cost is related to cost of IU servers and the average     |
 |          | throughput by users.                                      |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **S      | Open source community. Support is only via goodwill from  |
 | upport** | the community. Deep Speech has an active user community:  |
 |          | [https://discourse.mozilla.org/c/deep-speech](ht          |
 |          | tps://discourse.mozilla.org/c/deep-speech)                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Int    | Deep Speech does not offer timestamps, so its use may be  |
 | egration | limited for other purposes beyond keyword searchable      |
 | capabi   | transcripts.                                              |
 | lities** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Tr     | Deep Speech allows training and looks easier to train     |
 | aining** | than Kaldi, but this will still take time and expertise   |
 |          | to get desired results. Different types of content will   |
 |          | require different models.                                 |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 
 [Example
 Usage]
@@ -1188,37 +1188,37 @@ documentation:** [[https://cmusphinx.github.io/](https://cmusphinx.github.io/)]
 
 ### **Evaluation** <a id='MGMSpeechtotext-Evaluation.3'></a>
 
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Input  | 16bit mono WAV audio file                                 |
 | f        |                                                           |
 | ormats** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Output | Sphinx4 outputs plain text, but timestamps could also be  |
 | f        | generated with some effort learning the tool. (Learning   |
 | ormats** | curve is steep.)                                          |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Ac     | 24% average accuracy (or 76% WER) across our samples      |
 | curacy** |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Pr     | .65x-real-time                                            |
 | ocessing |                                                           |
 | time**   |                                                           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Social | Sphinx can be trained, so there is more control over the  |
 | impact** | output, but training a model is difficult and time        |
 |          | consuming. The same level of care would need to be taken  |
 |          | for Sphinx as for commercial services to ensure that the  |
 |          | risks of unintended consequences are mitigated.           |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Cost** | Cost is related to cost of IU servers and the average     |
 |          | throughput by users.                                      |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **S      | Open source community. Support is only via goodwill from  |
 | upport** | the community.                                            |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 | **Tr     | Sphinx 4 allows training, but this will still take time   |
 | aining** | and expertise to get desired results.                     |
-+----------+-----------------------------------------------------------+
+------------------------------------------------------------------------
 
 ### [Example Usage] <a id='MGMSpeechtotext-ExampleUsage.2'></a>
 

@@ -39,31 +39,31 @@ resources and priority.  [It is also highly
 addictive.](https://theinfosphere.org/Slurm) Since there is a single resource, the order the jobs are
 submitted into the SLURM queue makes a huge difference:
 
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | Case | Order            | AMP        | AMP       | Notes            |
 |      |                  |            |           |                  |
 |      |                  | Start Time | Run Time  |                  |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | 1    | G1, G2, G3, G4,  | 8.5 hours  | 1 hour    | This is really   |
 |      | A1, A2, A3, A4,  |            |           | the worst case   |
 |      | A5               |            |           | for latency, and |
 |      |                  |            |           | there isn\'t     |
 |      |                  |            |           | anything we can  |
 |      |                  |            |           | do about it      |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | 2    | G1, A1, G2, A2,  | 2 hours    | 7.5 hours | Interleaved      |
 |      | G3, A3, G4, A4,  |            |           | requests.  Some  |
 |      | A5               |            |           | results coming   |
 |      |                  |            |           | back earlier,    |
 |      |                  |            |           | but the overall  |
 |      |                  |            |           | time is longer   |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | 3    | G1, A1, G2, A2,  | 2 hours    | 6 hours   | The batched AMP  |
 |      | A3, A4, G3, A5,  |            |           | processes get    |
 |      | G4               |            |           | queued together, |
 |      |                  |            |           | shortening the   |
 |      |                  |            |           | overall time     |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | 4    | G1, A1, A2, A3,  | 2 hours    | 1 hour    | All of the amp   |
 |      | A4, A5, G2, G3,  |            |           | jobs are run     |
 |      | G4               |            |           | when the first   |
@@ -72,14 +72,14 @@ submitted into the SLURM queue makes a huge difference:
 |      |                  |            |           | significantly    |
 |      |                  |            |           | shortening the   |
 |      |                  |            |           | overall time     |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 | 5    | G1, A1, A2, G2,  | 2 hours    | 5 hours   | A random job got |
 |      | A3, A4, A5, G3,  |            |           | scheduled in the |
 |      | G4               |            |           | middle of the    |
 |      |                  |            |           | AMP jobs,        |
 |      |                  |            |           | stalling the     |
 |      |                  |            |           | completion       |
-+------+------------------+------------+-----------+------------------+
+-----------------------------------------------------------------------
 
 Cases 1 and 4 are effectively the same case:  there is a number of
 random jobs head of the all of the AMP jobs and the random jobs after

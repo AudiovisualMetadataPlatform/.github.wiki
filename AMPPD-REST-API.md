@@ -9,7 +9,7 @@ For the staging environment, external (non-IU) users can access AMPPD UI
 via [https://amppd.dlib.indiana.edu/](https://amppd.dlib.indiana.edu/rest/), and the AMPPD backend (rest API)
 via [https://amppd.dlib.indiana.edu/rest](https://amppd.dlib.indiana.edu/rest)
 
-# [REST API for AMP Content Entities](https://uisapp2.iu.edu/confluence-prd/display/AMP/REST+API+for+AMP+Content+Entities){rel="nofollow"} <a id='AMPPDRESTAPI-RESTAPIforAMPContentEntities .with-breadcrumbs'></a>
+# [REST API for AMP Content Entities](REST-API-for-AMP-Content-Entities){rel="nofollow"} <a id='AMPPDRESTAPI-RESTAPIforAMPContentEntities .with-breadcrumbs'></a>
 
 # [REST API for Workflow/Job Related Actions](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=683706340){rel="nofollow"} <a id='AMPPDRESTAPI-RESTAPIforWorkflow/JobRelatedActions .with-breadcrumbs'></a>
 

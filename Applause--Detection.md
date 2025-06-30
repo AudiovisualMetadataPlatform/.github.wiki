@@ -59,7 +59,7 @@ start and end timecodes for each.
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
     on.] See [Tips for Creating a
-    Workflow](https://uisapp2.iu.edu/confluence-prd/display/AMP/Tips+for+Creating+a+Workflow){rel="nofollow"} for
+    Workflow](Tips-for-Creating-a-Workflow){rel="nofollow"} for
     an explanation of what each output option means.
 
 ## **Use Cases and Example Workflows** <a id='ApplauseDetection-UseCasesandExampleWorkflows'></a>

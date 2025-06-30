@@ -46,12 +46,12 @@
         found.  It produces a json node like this:
 
         ::: table-wrap
-        +----------------------------------------------------------------------+
+        ------------------------------------------------------------------------
         | ##### {    \"case\": \"not-found-in                                  |
         | -audio\",    \"endOffset\": 60941,    \"startOffset\": 60937,    \"w |
         | ord\": \"type\" } {#GentleForcedAlignment-{\"case\":\"not-found-in-a |
         | udio\",\"endOffset\":60941,\"startOffset\":60937,\"word\":\"type\"}} |
-        +----------------------------------------------------------------------+
+        ------------------------------------------------------------------------
         :::
 
     -   To accommodate for this, with input from the MGM team, we

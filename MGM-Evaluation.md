@@ -266,27 +266,27 @@ and you run a test to determine the accuracy of the MGM based on a
 comparison of the unique texts found in the MGM results and the ground
 truth. You might visualize these comparisons as follows: 
 
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | Ground Truth       | MGM                | Comparison     |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | Joe Louis          | Joe Louis          | true positive  |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | A Great Depression | \                  | false negative |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | \                  | A Great Depresslom | false positive |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | and World War II   | and World War II   | true positive  |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | American Hero      | American Hero      | true positive  |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | Lilly Library      | \                  | false negative |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | \                  | Liily Llbrary      | false positive |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | Indiana University | Indiana University | true positive  |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 | September 12, 1991 | September 12, 1991 | true positive  |
-+--------------------+--------------------+----------------+
+------------------------------------------------------------
 
 ## Precision, Recall, and F1 Scores <a id='MGMEvaluation-Precision,Recall,andF1Scores'></a>
 
@@ -300,7 +300,7 @@ ground truth. High precision means that the MGM did a good job of
 **only** matching with the ground truth without generating too many
 false positives. To calculate recall, we use this formula: 
 
--   Precision = True Positives / (True Positives + False Positives)
+-   Precision = True Positives / (True Positives - False Positives)
 
 Precision is an important measure to consider when the cost of false
 positives is high. For example, if there is concern about potentially
@@ -315,7 +315,7 @@ precision would help to minimize this risk.
 positives as possible, (even if it also identifies a lot of false
 positives). To calculate recall, we use this formua:
 
--   Recall = True Positives / (True Positives + False Negatives)
+-   Recall = True Positives / (True Positives - False Negatives)
 
 Recall is an important measure to consider when the cost of false
 negatives is high, for instance, when the risk of important terms not
@@ -329,7 +329,7 @@ recall score would help to mitigate this risk.
 considered a balance between the two. F1 is calculated using this
 formula:
 
--   F1 = 2 \* (Precision \* Recall) / (Precision + Recall)
+-   F1 = 2 \* (Precision \* Recall) / (Precision - Recall)
 
 While F1 can be used as a rough measure of quality, none of these
 metrics alone should be trusted to reveal the whole picture of quality.

@@ -10,7 +10,7 @@
 -   [Galaxy Workflow Editor](Galaxy-Workflow-Editor)
 -   [MGM Adapters](MGM-Adapters)
 -   [Internal
-    Documentation](https://uisapp2.iu.edu/confluence-prd/display/AMP/Internal+Documentation)
+    Documentation](Internal-Documentation)
 -   [Packaging System](Packaging-System)
 -   [Report on HPC vs Local Environments for INA/Kaldi
     Workflow](683706352.html)

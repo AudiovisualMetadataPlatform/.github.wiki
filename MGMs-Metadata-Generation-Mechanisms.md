@@ -9,11 +9,11 @@
 
 ### Audio and Text <a id='MGMs(MetadataGenerationMechanisms)-AudioandText'></a>
 
-1.  [Speech-to-text](https://uisapp2.iu.edu/confluence-prd/display/AMP/Speech-to-Text){rel="nofollow"}
+1.  [Speech-to-text](Speech-to-Text){rel="nofollow"}
     1.  AWS Transcribe
     2.  Whisper
 2.  [Forced
-    Alignment](https://uisapp2.iu.edu/confluence-prd/display/AMP/Forced+Alignment){rel="nofollow"}
+    Alignment](Forced-Alignment){rel="nofollow"}
     1.  Gentle
 3.  [Named Entity
     Recognition](Named-Entity-Recognition---NER)
@@ -22,10 +22,10 @@
 4.  [Vocabulary
     Tagging](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=712934028){rel="nofollow"}
 5.  [Audio
-    Segmentation](https://uisapp2.iu.edu/confluence-prd/display/AMP/Audio+Segmentation){rel="nofollow"}
+    Segmentation](Audio-Segmentation){rel="nofollow"}
     1.  INA Speech Segmenter
 6.  [Applause
-    Detection](https://uisapp2.iu.edu/confluence-prd/display/AMP/Applause++Detection){rel="nofollow"}
+    Detection](Applause--Detection){rel="nofollow"}
     1.  Acoustic Classification Segmentation
 
 ### Video <a id='MGMs(MetadataGenerationMechanisms)-Video'></a>
@@ -33,22 +33,22 @@
 1.  [Video
     OCR](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=711721895){rel="nofollow"}
     1.  MS Azure Video Indexer
-    2.  Tesseract+FFMPEG
+    2.  Tesseract-FFMPEG
 2.  [Shot
-    Detection](https://uisapp2.iu.edu/confluence-prd/display/AMP/Shot+Detection){rel="nofollow"}
+    Detection](Shot-Detection){rel="nofollow"}
     1.  MS Azure Video Indexer
     2.  PyScenedetect
 3.  [Facial
-    Recognition](https://uisapp2.iu.edu/confluence-prd/display/AMP/Facial+Recognition){rel="nofollow"}
+    Recognition](Facial-Recognition){rel="nofollow"}
     1.  Python face_recognition
 
 ## Other Documentation <a id='MGMs(MetadataGenerationMechanisms)-OtherDocumentation'></a>
 
 [Evaluation
-Criteria](https://uisapp2.iu.edu/confluence-prd/display/AMP/Evaluation+Criteria){rel="nofollow"}
+Criteria](Evaluation-Criteria){rel="nofollow"}
 
 [Evaluation
-Template](https://uisapp2.iu.edu/confluence-prd/display/AMP/MGM+Evaluation+Template){rel="nofollow"}
+Template](MGM-Evaluation-Template){rel="nofollow"}
 
 
 

@@ -70,7 +70,7 @@ Parameters: 
 
 -   based on Face Recognition
 -   See [Facial
-    Recognition](https://uisapp2.iu.edu/confluence-prd/display/AMP/Facial+Recognition) 
+    Recognition](Facial-Recognition) 
 
 #### Contact Sheet by Shot <a id='ContactSheets-ContactSheetbyShot'></a>
 
@@ -79,12 +79,12 @@ Parameters: 
 <!-- -->
 
 -   See [Shot
-    Detection](https://uisapp2.iu.edu/confluence-prd/display/AMP/Shot+Detection) 
+    Detection](Shot-Detection) 
 
 #### Contact Sheet by VOCR <a id='ContactSheets-ContactSheetbyVOCR'></a>
 
 -    based on [video
-    OCR](https://uisapp2.iu.edu/confluence-prd/display/AMP/Video+Optical+Character+Recognition+-+VOCR)
+    OCR](Video-Optical-Character-Recognition---VOCR)
 
 ## **Use Cases and Example Workflows** <a id='ContactSheets-UseCasesandExampleWorkflows'></a>
 
