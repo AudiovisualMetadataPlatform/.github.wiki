@@ -176,21 +176,14 @@ appropriate for your use case or collection. 
 
 Example:
 
-  ---------------- ---------- --------- --------- --------- ----------------------------
-  comparison       gt_start   gt_end    start     end       transition_type (optional)
-
-  true positive    0:00:00    0:00:40   0:00:00   0:00:40   cut
-
-  false negative   0:00:40    0:00:50   \         \         dissolve
-
-  false positive   \          \         0:00:40   0:00:56   \
-
-  false positive   \          \         0:00:56   0:00:58   \
-
-  true positive    0:00:50    0:01:05   0:00:59   0:01:06   cut
-
-  true positive    0:01:05    0:01:17   0:01:06   0:01:18   zoom in
-  ---------------- ---------- --------- --------- --------- ----------------------------
+| Comparison      | GT Start | GT End   | Start    | End      | Transition Type         |
+|-----------------|----------|----------|----------|----------|-------------------------|
+| true positive   | 0:00:00  | 0:00:40  | 0:00:00  | 0:00:40  | cut                     |
+| false negative  | 0:00:40  | 0:00:50  |          |          | dissolve                |
+| false positive  |          |          | 0:00:40  | 0:00:56  |                         |
+| false positive  |          |          | 0:00:56  | 0:00:58  |                         |
+| true positive   | 0:00:50  | 0:01:05  | 0:00:59  | 0:01:06  | cut                     |
+| true positive   | 0:01:05  | 0:01:17  | 0:01:06  | 0:01:18  | zoom in                 |
 
 #### Creating Ground Truth <a id='ShotDetection-CreatingGroundTruth style=""'></a>
 
