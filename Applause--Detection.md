@@ -16,10 +16,10 @@
     MGMs](#ApplauseDetection-EvaluatingSpeech-to-textMGMs)
 -   [AMP JSON Output](#ApplauseDetection-AMPJSONOutput)
 
-[Applause detection classifies segments of sound as "applause" or
+Applause detection classifies segments of sound as "applause" or
 "non-applause." When used in combination with audio segmentation, this
 MGM can be useful for finding start and end times of musical works or
-other types of performances.]
+other types of performances.
 
 ## **Inputs** <a id='ApplauseDetection-Inputs'></a>
 
@@ -28,12 +28,12 @@ Audio** MGM)
 
 ## **Output Formats** <a id='ApplauseDetection-OutputFormats'></a>
 
--   [*amp_applause_segments*: [ Audio segments labeled as applause or
+-   *amp_applause_segments*: Audio segments labeled as applause or
     non-applause with timecodes in AMP JSON format (see details
-    below).]]
--   [[[*avalon_applause_sme*: Applause and non-applause segments in XML
+    below).
+-   *avalon_applause_sme*: Applause and non-applause segments in XML
     format for ingest into the Avalon system\'s structural metadata
-    editor.]]]
+    editor.
 
 ## **MGMs in AMP** <a id='ApplauseDetection-MGMsinAMP'></a>
 
@@ -57,9 +57,9 @@ start and end timecodes for each.
     Sample Rate and \"Stereo\" for Channels.***
 -   Each of the tools has at least one of the outputs checked by
     default. Checked outputs will display the workflow step and output
-    in the dashboard when \"[Show Relevant Results Only\" is turned
-    on.] See [Tips for Creating a
-    Workflow](Tips-for-Creating-a-Workflow){rel="nofollow"} for
+    in the dashboard when \"Show Relevant Results Only\" is turned
+    on. See [Tips for Creating a
+    Workflow](Tips-for-Creating-a-Workflow) for
     an explanation of what each output option means.
 
 ## **Use Cases and Example Workflows** <a id='ApplauseDetection-UseCasesandExampleWorkflows'></a>
@@ -115,28 +115,28 @@ Notes:
 
 ## **Evaluating Speech-to-text MGMs** <a id='ApplauseDetection-EvaluatingSpeech-to-textMGMs'></a>
 
-[There is one test in the AMP MGM Evaluation module for evaluating the
-accuracy of applause detection.]
+There is one test in the AMP MGM Evaluation module for evaluating the
+accuracy of applause detection.
 
-### [Precision/Recall of Applause/Non-applause and Time Codes] <a id='ApplauseDetection-Precision/RecallofApplause/Non-applauseandTimeCodes'></a>
+### Precision/Recall of Applause/Non-applause and Time Codes <a id='ApplauseDetection-Precision/RecallofApplause/Non-applauseandTimeCodes'></a>
 
-[This test inputs a structured list of timestamp ranges and labels
+This test inputs a structured list of timestamp ranges and labels
 ("applause" or "non-applause")  and compares it to the Applause
 Detection output to find true positives, false positives, and false
 negatives, matching on both time ranges and labels. Notes may be
 included in a separate column in the ground truth to assist with
 qualitative review\--these will not be incorporated into the
-scoring.]
+scoring.
 
-#### [Parameters] <a id='ApplauseDetection-Parameters'></a>
+#### Parameters <a id='ApplauseDetection-Parameters'></a>
 
-[*Analysis threshold*: the number of seconds buffer (float) for counting
+*Analysis threshold*: the number of seconds buffer (float) for counting
 a true positive (match between the ground truth and MGM output). For
 example, a 2-second threshold will consider a GT and MGM text a match if
 both the start and end times for each fall within 2 seconds of each
-other.]
+other.
 
-#### [Scores generated] <a id='ApplauseDetection-Scoresgenerated'></a>
+#### Scores generated <a id='ApplauseDetection-Scoresgenerated'></a>
 
 -   Total GT segments of applause/non-applause
 -   Total MGM segments of applause/non-applause
@@ -160,19 +160,14 @@ important these errors are to your use case.
 
 Example:
 
-  ---------- --------- --------- --------- -------------- ----------------
-  gt_start   gt_end    start     end       label          comparison
+| gt_start | gt_end  | start    | end      | label         | comparison     |
+|----------|---------|----------|----------|---------------|----------------|
+| 0:00:00  | 0:00:10 | 0:00:00  | 0:00:10  | non-applause  | true positive  |
+| 0:00:10  | 0:00:13 | 0:00:10  | 0:00:12  | applause      | true positive  |
+|          |         | 0:00:12  | 0:01:19  | non-applause  | false positive |
+| 0:00:13  | 0:01:04 |          |          | non-applause  | false negative |
+| 0:01:04  | 0:01:42 |          |          | applause      | false negative |
 
-  0:00:00    0:00:10   0:00:00   0:00:10   non-applause   true positive
-
-  0:00:10    0:00:13   0:00:10   0:00:12   applause       true positive
-
-  \          \         0:00:12   0:01:19   non-applause   false positive
-
-  0:00:13    0:01:04   \         \         non-applause   false negative
-
-  0:01:04    0:01:42   \         \         applause       false negative
-  ---------- --------- --------- --------- -------------- ----------------
 
 #### Creating Ground Truth <a id='ApplauseDetection-CreatingGroundTruth'></a>
 
@@ -212,8 +207,6 @@ Key metrics
     the cataloger's time is not wasted scrubbing to extra points in the
     recording.)
 
-**\
-**
 
 ##### Qualitative measures <a id='ApplauseDetection-Qualitativemeasures'></a>
 
@@ -233,7 +226,7 @@ the collection of files through a workflow including applause detection,
 then import the resulting data into Avalon, so they can edit the
 chapters in Avalon's structural editor.
 
-##### ***Success*** measures <a id='ApplauseDetection-Successmeasures.1'></a>
+##### ***Success measures*** <a id='ApplauseDetection-Successmeasures.1'></a>
 
 As many segments as possible are correctly labeled as applause, so that
 the metadata specialist can be efficient in finding and identifying all
@@ -255,22 +248,21 @@ Key metrics
 
 ## **AMP JSON Output** <a id='ApplauseDetection-AMPJSONOutput'></a>
 
-  ---------------------- -------------- ---------------- ----------------------------------------------------
-  **Element**            **Datatype**   **Obligation**   **Definition**
-  media                  object         required         Wrapper for metadata about the source media file.
-  media.filename         string         required         Filename of the source file.
-  media.duration         string         required         The duration of the source file audio.
-  segments               array          required         Wrapper for segments of silence, speech, or audio.
-  segments\[\*\]         object         optional         A segment of silence, speech, or audio.
-  segments\[\*\].label   string         required         The type of segment: applause or non-applause
-  segments\[\*\].start   string         required         Start time in seconds.
-  segments\[\*\].end     string         required         End time in seconds.
-  ---------------------- -------------- ---------------- ----------------------------------------------------
+| **Element**             | **Datatype** | **Obligation** | **Definition**                                                                 |
+|-------------------------|--------------|----------------|---------------------------------------------------------------------------------|
+| media                   | object       | required       | Wrapper for metadata about the source media file.                              |
+| media.filename          | string       | required       | Filename of the source file.                                                   |
+| media.duration          | string       | required       | The duration of the source file audio.                                         |
+| segments                | array        | required       | Wrapper for segments of silence, speech, or audio.                             |
+| segments[*]             | object       | optional       | A segment of silence, speech, or audio.                                        |
+| segments[*].label       | string       | required       | The type of segment: applause or non-applause                                  |
+| segments[*].start       | string       | required       | Start time in seconds.                                                         |
+| segments[*].end         | string       | required       | End time in seconds.                                                           |
+
 
 ### Sample output <a id='ApplauseDetection-Sampleoutput'></a>
 
-**Sample Output**[[ ][Expand
-source]][]
+**Sample Output**
 
 ``` 
 {
