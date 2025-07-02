@@ -64,24 +64,18 @@ correct the problems.
 
 ## **AMP JSON Output** <a id='ForcedAlignment-AMPJSONOutput'></a>
 
-**Schema**[[ ][Expand
-source]][]
+**Schema**
 
 ``` 
-{
- 
-}
+
 ```
 
 ### Sample output <a id='ForcedAlignment-Sampleoutput'></a>
 
-**Sample Output**[[ ][Expand
-source]][]
+**Sample Output**
 
 ``` 
-{
 
-}
 ```
 
 
