@@ -229,27 +229,18 @@ match for a true positive). 
 
 Example (SpaCy entity set, match type parameter set to False):
 
-  ---------------- --------------- ------------------- --------- ------------------------- ---------- -------------
-  comparison       text_and_type   gt_text             gt_type   mgm_text                  mgm_type   beginOffset
+| comparison      | text_and_type | gt_text           | gt_type | mgm_text                | mgm_type | beginOffset |
+|----------------|---------------|-------------------|---------|-------------------------|----------|-------------|
+| false positive |               |                   |         | today                   | DATE     | 0           |
+| false positive |               |                   |         | a day                   | DATE     | 9           |
+| true positive  | TRUE          | americans         | NORP    | americans               | NORP     | 39          |
+| false positive |               |                   |         | this unofficial holiday | DATE     | 74          |
+| false negative |               | juneteenth        | EVENT   |                         |          | 111         |
+| true positive  | TRUE          | african americans | NORP    | african americans       | NORP     | 162         |
+| true positive  | FALSE         | juneteenth        | EVENT   | juneteenth              | ORG      | 194         |
+| true positive  | TRUE          | texas             | GPE     | texas                   | GPE      | 233         |
+| false positive |               |                   |         | a decade                | DATE     | 243         |
 
-  false positive   \               \                   \         today                     DATE       0
-
-  false positive   \               \                   \         a day                     DATE       9
-
-  true positive    TRUE            americans           NORP      americans                 NORP       39
-
-  false positive   \               \                   \         this unofficial holiday   DATE       74
-
-  false negative   \               juneteenth          EVENT     \                         \          111
-
-  true positive    TRUE            african americans   NORP      african americans         NORP       162
-
-  true positive    FALSE           juneteenth          EVENT     juneteenth                ORG        194
-
-  true positive    TRUE            texas               GPE       texas                     GPE        233
-
-  false positive   \               \                   \         a decade                  DATE       243
-  ---------------- --------------- ------------------- --------- ------------------------- ---------- -------------
 
 #### Creating ground truth <a id='NamedEntityRecognitionNER-Creatinggroundtruth'></a>
 
@@ -305,27 +296,18 @@ match for a true positive). 
 
 Example (match type parameter set to True):
 
-  ---------------- --------------- ------------------- ---------- ------------------------- ---------- -------------
-  comparison       text_and_type   gt_text             gt_type    mgm_text                  mgm_type   beginOffset
+| comparison      | text_and_type | gt_text           | gt_type   | mgm_text                | mgm_type  | beginOffset |
+|----------------|---------------|-------------------|-----------|-------------------------|-----------|-------------|
+| false positive |               |                   |           | today                   | DATE      | 0           |
+| false positive |               |                   |           | a day                   | DATE      | 9           |
+| true positive  | TRUE          | americans         | CONCEPT   | americans               | CONCEPT   | 39          |
+| false positive |               |                   |           | this unofficial holiday | DATE      | 74          |
+| false negative |               | juneteenth        | EVENT     |                         |           | 111         |
+| true positive  | TRUE          | african americans | CONCEPT   | african americans       | CONCEPT   | 162         |
+| false negative |               | juneteenth        | EVENT     |                         |           | 194         |
+| false positive |               |                   |           | juneteenth              | ORG       | 194         |
+| true positive  | TRUE          | texas             | LOCATION  | texas                   | LOCATION  | 233         |
 
-  false positive   \               \                   \          today                     DATE       0
-
-  false positive   \               \                   \          a day                     DATE       9
-
-  true positive    TRUE            americans           CONCEPT    americans                 CONCEPT    39
-
-  false positive   \               \                   \          this unofficial holiday   DATE       74
-
-  false negative   \               juneteenth          EVENT      \                         \          111
-
-  true positive    TRUE            african americans   CONCEPT    african americans         CONCEPT    162
-
-  false negative   \               juneteenth          EVENT      \                         \          194
-
-  false positive   \               \                   \          juneteenth                ORG        194
-
-  true positive    TRUE            texas               LOCATION   texas                     LOCATION   233
-  ---------------- --------------- ------------------- ---------- ------------------------- ---------- -------------
 
 #### Creating Ground Truth <a id='NamedEntityRecognitionNER-CreatingGroundTruth'></a>
 
@@ -378,31 +360,20 @@ match for a true positive). 
 
 Example:
 
-  ---------------- --------------- ---------------------------------------- --------- ---------- -------------------- ---------- -----------
-  comparison       text_and_type   gt_text                                  gt_type   gt_count   mgm_text             mgm_type   mgm_count
+| comparison      | text_and_type | gt_text                                  | gt_type | gt_count | mgm_text             | mgm_type | mgm_count |
+|----------------|---------------|-------------------------------------------|---------|----------|----------------------|----------|-----------|
+| true positive  | TRUE          | 18 65 june 19                             | DATE    | 1        | 18 65 june 19        | DATE     | 1         |
+| true positive  | TRUE          | 1863                                      | DATE    | 1        | 1863                 | DATE     | 1         |
+| true positive  | TRUE          | Gordon Granger                            | PERSON  | 2        | Gordon Granger       | PERSON   | 2         |
+| true positive  | TRUE          | World War                                 | EVENT   | 1        | World War            | EVENT    | 1         |
+| true positive  | TRUE          | indiana University                        | ORG     | 1        | indiana University   | ORG      | 1         |
+| false negative |               | double V campaign                         | EVENT   | 1        |                      |          |           |
+| false negative |               | johnny Mathis's                           | PERSON  | 1        |                      |          |           |
+| false negative |               | martin Luther king Jr national holiday    | EVENT   | 1        |                      |          |           |
+| false negative |               | om Bradley's                              | PERSON  | 1        |                      |          |           |
+| false positive |               |                                           |         |          | 18 63                | DATE     | 1         |
+| false positive |               |                                           |         |          | Dominion             | ORG      | 1         |
 
-  true positive    TRUE            18 65 june 19                            DATE      1          18 65 june 19        DATE       1
-
-  true positive    TRUE            1863                                     DATE      1          1863                 DATE       1
-
-  true positive    TRUE            Gordon Granger                           PERSON    2          Gordon Granger       PERSON     2
-
-  true positive    TRUE            World War                                EVENT     1          World War            EVENT      1
-
-  true positive    TRUE            indiana University                       ORG       1          indiana University   ORG        1
-
-  false negative   \               double V campaign                        EVENT     1          \                    \          \
-
-  false negative   \               johnny Mathis\'s                         PERSON    1          \                    \          \
-
-  false negative   \               martin Luther king Jr national holiday   EVENT     1          \                    \          \
-
-  false negative   \               om Bradley\'s                            PERSON    1          \                    \          \
-
-  false positive   \               \                                        \         \          18 63                DATE       1
-
-  false positive   \               \                                        \         \          Dominion             ORG        1
-  ---------------- --------------- ---------------------------------------- --------- ---------- -------------------- ---------- -----------
 
 #### Creating Ground Truth <a id='NamedEntityRecognitionNER-CreatingGroundTruth.1'></a>
 
@@ -457,33 +428,21 @@ not need to match for a true positive). 
 
 Example (match type parameter set to False):
 
-  ---------------- --------------- ---------------------------------------- -------------- ---------- -------------------- -------------- -----------
-  comparison       text_and_type   gt_text                                  gt_type        gt_count   mgm_text             mgm_type       mgm_count
+| comparison      | text_and_type | gt_text                                  | gt_type        | gt_count | mgm_text             | mgm_type       | mgm_count |
+|----------------|---------------|-------------------------------------------|----------------|----------|----------------------|----------------|-----------|
+| true positive  | TRUE          | 18 65 june 19                             | DATE           | 1        | 18 65 june 19        | DATE           | 1         |
+| true positive  | TRUE          | 1863                                      | DATE           | 1        | 1863                 | DATE           | 1         |
+| true positive  | TRUE          | Gordon Granger                            | PERSON         | 2        | Gordon Granger       | PERSON         | 2         |
+| true positive  | TRUE          | World War                                 | EVENT          | 1        | World War            | EVENT          | 1         |
+| true positive  | TRUE          | indiana University                        | ORGANIZATION   | 1        | indiana University   | ORGANIZATION   | 1         |
+| false negative |               | double V campaign                         | EVENT          | 1        |                      |                |           |
+| false negative |               | johnny Mathis's                           | PERSON         | 1        |                      |                |           |
+| false negative |               | martin Luther king Jr national holiday    | EVENT          | 1        |                      |                |           |
+| false negative |               | om Bradley's                              | PERSON         | 1        |                      |                |           |
+| false positive |               |                                           |                |          | 18 63                | DATE           | 1         |
+| false positive |               |                                           |                |          | Dominion             | ORGANIZATION   | 1         |
+| false positive |               |                                           |                |          | Jr national          | PERSON         | 1         |
 
-  true positive    TRUE            18 65 june 19                            DATE           1          18 65 june 19        DATE           1
-
-  true positive    TRUE            1863                                     DATE           1          1863                 DATE           1
-
-  true positive    TRUE            Gordon Granger                           PERSON         2          Gordon Granger       PERSON         2
-
-  true positive    TRUE            World War                                EVENT          1          World War            EVENT          1
-
-  true positive    TRUE            indiana University                       ORGANIZATION   1          indiana University   ORGANIZATION   1
-
-  false negative   \               double V campaign                        EVENT          1          \                    \              \
-
-  false negative   \               johnny Mathis\'s                         PERSON         1          \                    \              \
-
-  false negative   \               martin Luther king Jr national holiday   EVENT          1          \                    \              \
-
-  false negative   \               om Bradley\'s                            PERSON         1          \                    \              \
-
-  false positive   \               \                                        \              \          18 63                DATE           1
-
-  false positive   \               \                                        \              \          Dominion             ORGANIZATION   1
-
-  false positive   \               \                                        \              \          Jr national          PERSON         1
-  ---------------- --------------- ---------------------------------------- -------------- ---------- -------------------- -------------- -----------
 
 #### Creating Ground Truth <a id='NamedEntityRecognitionNER-CreatingGroundTruth.2'></a>
 
@@ -573,37 +532,35 @@ manual review low.
 
 **Summary:** 
 
-  ------------------------------------------------------- ---------------------------------- ---------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  **Element**                                             **Datatype**                       **Obligation**   **Definition**
-  media                                                   object                             required         Wrapper for metadata about the source media file.
-  media.filename                                          string                             required         Filename of the source file.
-  media.characters                                        integer                            required         Number of text characters from the file document evaluated by the NLP tool.
-  entities                                                array of objects                   required         Wrapper for entities extracted from the document.
-  entities\[\*\]                                          object                             required         An entity extracted from the document.
-  entities\[\*\].text                                     string                             required         The entity text extracted from the document.
-  entities\[\*\].type                                     string                             required         The type of entity as classified by the tool or service.
-  entities\[\*\].beginOffset                              integer                            required         The start character within the document of the extracted entity.
-  entities\[\*\].endOffset                                integer                            required         The end of the entity string within the document, (i.e. the offset of the character immediately after the last character of the entity).
-  entities\[\*\].start                                    string (s.fff)                     optional         The start time of entity string within the media, referenced from the timecoded transcript or video OCR, in seconds.
-  entities\[\*\].end                                      string (s.fff)                     optional         The end time of entity string within the media, referenced from the timecoded transcript or video OCR, in seconds.
-  entities\[\*\].subtype                                  array of strings                   optional         A list of subtypes of the entity type (string). (Provided by some NLP services, ex. IBM Watson.)
-  entities\[\*\].nounType                                 string (common \| proper)          optional         Whether the entity name is common or proper. (Used by Google NLP.)
-  entities\[\*\].score                                    object                             optional         A confidence or relevance score for the entity.
-  entities\[\*\].score.type                               string (confidence \| relevance)   required         The type of score, confidence or relevance. Confidence indicates the NLP service's confidence of correctly detecting the type of entity while relevance indicates the importance of an entity to the document. (Of the candidates we tested, AWS Comprehend "score" would map to "confidence" while IBM Watson's "relevance" and Google NLP's "salience" would map to "relevance".
-  entities\[\*\].score.value                              number                             required         The score value, typically a float in the range of 0-1.
-  entities\[\*\].normalizedForm                           object                             optional         A normalized form of the entity. Some services group mentions of similar terms and label them with a normalized term that may or may not correspond to an entity from an external knowledge base or graph. 
-  entities\[\*\].normalizedForm.text                      string                             required         The normalized text form of the entity.
-  entities.normalizedForm.externalEntities                array                              optional         A list of corresponding entity ids and/or urls from external knowledge bases or graphs.
-  entities.normalizedForm.externalEntities\[\*\]          object                             required         A corresponding entity id and/or url from an external knowledge base or graph.
-  entities.normalizedForm.externalEntities\[\*\].source   string                             required         The source of the external entity, ex. "Wikipedia".
-  entities.normalizedForm.externalEntities\[\*\].id       string                             optional         An id for a corresponding external entity.
-  entities.normalizedForm.externalEntities\[\*\].url      string                             optional         A URL for a corresponding external entity.
-  ------------------------------------------------------- ---------------------------------- ---------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| **Element**                                           | **Datatype**                       | **Obligation** | **Definition**                                                                                                                                                                                                                                                                                                                                                      |
+|-------------------------------------------------------|------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| media                                                 | object                             | required       | Wrapper for metadata about the source media file.                                                                                                                                                                                                                                                                                                                   |
+| media.filename                                        | string                             | required       | Filename of the source file.                                                                                                                                                                                                                                                                                                                                        |
+| media.characters                                      | integer                            | required       | Number of text characters from the file document evaluated by the NLP tool.                                                                                                                                                                                                                                                                                         |
+| entities                                              | array of objects                   | required       | Wrapper for entities extracted from the document.                                                                                                                                                                                                                                                                                                                   |
+| entities[*]                                           | object                             | required       | An entity extracted from the document.                                                                                                                                                                                                                                                                                                                              |
+| entities[*].text                                      | string                             | required       | The entity text extracted from the document.                                                                                                                                                                                                                                                                                                                        |
+| entities[*].type                                      | string                             | required       | The type of entity as classified by the tool or service.                                                                                                                                                                                                                                                                                                            |
+| entities[*].beginOffset                               | integer                            | required       | The start character within the document of the extracted entity.                                                                                                                                                                                                                                                                                                    |
+| entities[*].endOffset                                 | integer                            | required       | The end of the entity string within the document, i.e., the offset of the character immediately after the last character of the entity.                                                                                                                                                                                                                             |
+| entities[*].start                                     | string (s.fff)                     | optional       | The start time of entity string within the media, referenced from the timecoded transcript or video OCR, in seconds.                                                                                                                                                                                                                                               |
+| entities[*].end                                       | string (s.fff)                     | optional       | The end time of entity string within the media, referenced from the timecoded transcript or video OCR, in seconds.                                                                                                                                                                                                                                                 |
+| entities[*].subtype                                   | array of strings                   | optional       | A list of subtypes of the entity type (string). (Provided by some NLP services, e.g., IBM Watson.)                                                                                                                                                                                                                                                                  |
+| entities[*].nounType                                  | string (common \| proper)          | optional       | Whether the entity name is common or proper. (Used by Google NLP.)                                                                                                                                                                                                                                                                                                  |
+| entities[*].score                                     | object                             | optional       | A confidence or relevance score for the entity.                                                                                                                                                                                                                                                                                                                     |
+| entities[*].score.type                                | string (confidence \| relevance)   | required       | The type of score, confidence or relevance. Confidence indicates the NLP service's confidence of correctly detecting the type of entity while relevance indicates the importance of an entity to the document. (Of the candidates we tested, AWS Comprehend "score" maps to "confidence", IBM Watson's "relevance" and Google NLP's "salience" map to "relevance".) |
+| entities[*].score.value                               | number                             | required       | The score value, typically a float in the range of 0–1.                                                                                                                                                                                                                                                                                                              |
+| entities[*].normalizedForm                            | object                             | optional       | A normalized form of the entity. Some services group mentions of similar terms and label them with a normalized term that may or may not correspond to an entity from an external knowledge base or graph.                                                                                                                                                        |
+| entities[*].normalizedForm.text                       | string                             | required       | The normalized text form of the entity.                                                                                                                                                                                                                                                                                                                             |
+| entities.normalizedForm.externalEntities              | array                              | optional       | A list of corresponding entity IDs and/or URLs from external knowledge bases or graphs.                                                                                                                                                                                                                                                                             |
+| entities.normalizedForm.externalEntities[*]           | object                             | required       | A corresponding entity ID and/or URL from an external knowledge base or graph.                                                                                                                                                                                                                                                                                      |
+| entities.normalizedForm.externalEntities[*].source    | string                             | required       | The source of the external entity, e.g., "Wikipedia".                                                                                                                                                                                                                                                                                                               |
+| entities.normalizedForm.externalEntities[*].id        | string                             | optional       | An ID for a corresponding external entity.                                                                                                                                                                                                                                                                                                                          |
+| entities.normalizedForm.externalEntities[*].url       | string                             | optional       | A URL for a corresponding external entity.                                                                                                                                                                                                                                                                                                                          |
 
 ### Sample output -- minimum <a id='NamedEntityRecognitionNER-Sampleoutput–minimum'></a>
 
-**Sample Output - minimum**[[ ][Expand
-source]][]
+**Sample Output - minimum**
 
 ``` 
 {
@@ -643,8 +600,7 @@ source]][]
 
 ### Sample output - full <a id='NamedEntityRecognitionNER-Sampleoutput-full'></a>
 
-**Sample Output - full**[[ ][Expand
-source]][]
+**Sample Output - full**
 
 ``` 
 {
