@@ -118,7 +118,7 @@ Parameters: 
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
     on.] See [Tips for Creating a
-    Workflow](Tips-for-Creating-a-Workflow){rel="nofollow"}
+    Workflow](Tips-for-Creating-a-Workflow)
     for an explanation of what each output option means.
 -   If your audio includes long segments of silence and/or music, it may
     be beneficial to remove those segments before submitting the file to
@@ -192,9 +192,9 @@ are looking for. 
 There is one test in the AMP MGM Evaluation module for evaluating the
 accuracy of speech-to-text MGMs. 
 
-### [**Word error rate** ] <a id='SpeechtoText-Worderrorrate'></a>
+### **Word error rate**  <a id='SpeechtoText-Worderrorrate'></a>
 
-[*Word error rate* measures speech-to-text accuracy by aligning the
+*Word error rate* measures speech-to-text accuracy by aligning the
 generated transcript against a ground truth transcription and
 calculating the number of errors (substitutions, additions, and
 deletions) as the cost of restoring the output word sequence to the
@@ -205,13 +205,13 @@ Related to WER, *character error rate* (CER) is similar to WER, but
 based on characters. *Word information loss* (WIL) measures the
 proportion of word information lost in a transcription, and *word
 information processed* (WIP) measures the inverse of
-WIL.]
+WIL.
 
-**[Scores generated]**
+**Scores generated**
 
--   **Word error rate (WER):** The [proportion of transcription errors
+-   **Word error rate (WER):** The proportion of transcription errors
     that the MGM makes relative to the number of words spoken
-    ]
+    
 -   **Character error rate (CER):** Similar to WER, but calculated by
     characters. This can be a useful measure when spelling is not as
     important to quality for your use case, as homophone errors will
@@ -238,57 +238,34 @@ case. 
 
 Example:
 
-  ------------------ ------------ --------------
-  **ground_truth**   **mgm**      **error**
+  
+| ground_truth | mgm         | error         |
+|--------------|-------------|---------------|
+| you          | you         |               |
+| are          | are         |               |
+| here         | here        |               |
+| for          | for         |               |
+| the          | the         |               |
+| black        | black       |               |
+| filmmakers   | filmmakers  |               |
+| hall         | call        | substitution  |
+| of           | the         | substitution  |
+| fame         | plan        | substitution  |
+| yes          | okay        | substitution  |
+| yeah         |             | deletion      |
+| it           |             | deletion      |
+| is           |             | deletion      |
+| been         |             | deletion      |
+| a            |             | deletion      |
+| honor        |             | deletion      |
+| well         | well        |               |
+| the          | the         |               |
+| logical      | logical     |               |
+| question     | question    |               |
+| one          | one         |               |
+| must         | must        |               |
+| ask          | ask         |               |
 
-  you                you          \
-
-  are                are          \
-
-  here               here         \
-
-  for                for          \
-
-  the                the          \
-
-  black              black        \
-
-  filmmakers         filmmakers   \
-
-  hall               call         substitution
-
-  of                 the          substitution
-
-  fame               plan         substitution
-
-  yes                okay         substitution
-
-  yeah               \*\*         deletion
-
-  it                 \*\*         deletion
-
-  is                 \*\*         deletion
-
-  been               \*\*         deletion
-
-  a                  \*\*         deletion
-
-  honor              \*\*         deletion
-
-  well               well         \
-
-  the                the          \
-
-  logical            logical      \
-
-  question           question     \
-
-  one                one          \
-
-  must               must         \
-
-  ask                ask          \
-  ------------------ ------------ --------------
 
 #### Creating ground truth <a id='SpeechtoText-Creatinggroundtruth'></a>
 
@@ -354,28 +331,27 @@ Qualitative measures
 
 **Summary:** 
 
-  ------------------------------------- --------------------------------------- ------------------------------------------------- -----------------------------------------------------------------
-  **Element**                           **Datatype**                            **Obligation**                                    **Definition**
-  **media**                             object                                  required                                          Wrapper for metadata about the source media file.
-  **media.filename**                    string                                  required                                          Filename of the source file.
-  **media.duration**                    string                                  required                                          The duration of the source file audio.
-  **results**                           object                                  required                                          Wrapper for transcription results.
-  **results.transcript**                string                                  required                                          The full text string of the transcription.
-  **results.words**                     array                                   required                                          Wrapper for timecoded words in the transcript.
-  **results.words\[\*\].type**          string (pronunciation \| punctuation)   required                                          Type of text, pronunciation or punctuation.
-  **results.words\[\*\].text**          string                                  required                                          The text of the word.
-  **results.words\[\*\].offset**        integer                                 required                                          The offset of the first character of the word in the transcript
-  **results.words\[\*\].start**         string (s.fff)                          required if words\[\*\].type is "pronunciation"   Start time of the word, in seconds.
-  **results.words\[\*\].end**           string(s.fff)                           required if words\[\*\].type is "pronunciation"   End time of the word, in seconds.
-  **results.words\[\*\].score**         object                                  optional                                          A confidence or relevance score for the entity.
-  **results.words\[\*\].score.type**    string (confidence \| relevance)        required                                          The type of score, confidence or relevance. 
-  **results.words\[\*\].score.value**   number                                  required                                          The score value, typically a float in the range of 0-1.
-  ------------------------------------- --------------------------------------- ------------------------------------------------- -----------------------------------------------------------------
+| **Element**                         | **Datatype**                            | **Obligation**                                    | **Definition**                                                                 |
+|------------------------------------|-----------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------|
+| **media**                          | object                                  | required                                          | Wrapper for metadata about the source media file.                              |
+| **media.filename**                 | string                                  | required                                          | Filename of the source file.                                                   |
+| **media.duration**                 | string                                  | required                                          | The duration of the source file audio.                                         |
+| **results**                        | object                                  | required                                          | Wrapper for transcription results.                                             |
+| **results.transcript**            | string                                  | required                                          | The full text string of the transcription.                                     |
+| **results.words**                 | array                                   | required                                          | Wrapper for timecoded words in the transcript.                                 |
+| **results.words[*].type**         | string (pronunciation \| punctuation)   | required                                          | Type of text, pronunciation or punctuation.                                    |
+| **results.words[*].text**         | string                                  | required                                          | The text of the word.                                                          |
+| **results.words[*].offset**       | integer                                 | required                                          | The offset of the first character of the word in the transcript.              |
+| **results.words[*].start**        | string (s.fff)                          | required if words[*].type is "pronunciation"      | Start time of the word, in seconds.                                            |
+| **results.words[*].end**          | string (s.fff)                          | required if words[*].type is "pronunciation"      | End time of the word, in seconds.                                              |
+| **results.words[*].score**        | object                                  | optional                                          | A confidence or relevance score for the entity.                                |
+| **results.words[*].score.type**   | string (confidence \| relevance)        | required                                          | The type of score, confidence or relevance.                                    |
+| **results.words[*].score.value**  | number                                  | required                                          | The score value, typically a float in the range of 0–1.                        |
+
 
 ### Sample output <a id='SpeechtoText-Sampleoutput'></a>
 
-**Sample output**[[ ][Expand
-source]][]
+**Sample output**
 
 ``` 
 {      
