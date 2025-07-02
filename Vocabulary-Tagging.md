@@ -45,8 +45,7 @@ for occurrences of the vocabulary entries provided by the user.
 
 ## **Use Cases and Example Workflows** <a id='VocabularyTagging-UseCasesandExampleWorkflows'></a>
 
-**Use Case:\
-**
+**Use Case:**
 
 A collection manager has received a request for content with references
 to *John Doe* in the lecture series.
@@ -67,8 +66,6 @@ to *John Doe* in the lecture series.
 
 ## **Sample Output** <a id='VocabularyTagging-SampleOutput'></a>
 
-[[ ][Expand
-source]][]
 
 ``` 
 Word,Start

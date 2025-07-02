@@ -18,16 +18,14 @@
     MGMs](#AudioSegmentation-EvaluatingAudioSegmentationMGMs)
 -   [AMP JSON Output](#AudioSegmentation-AMPJSONOutput)
 
-[Audio segmentation is the classification of audio stream samples into
+Audio segmentation is the classification of audio stream samples into
 types of sound, such as speech or music, that when joined together,
 indicate distinct regions of homogeneous
-sound.]
+sound.
 
 ## **Inputs** <a id='AudioSegmentation-Inputs'></a>
 
-[Audio file (or audio extracted from a video file with
-the ]**Extract
-Audio**[ MGM)]
+Audio file (or audio extracted from a video file with the **Extract Audio** MGM)
 
 ## **Output Formats** <a id='AudioSegmentation-OutputFormats'></a>
 
@@ -58,7 +56,7 @@ segments are only counted if they are a minimum of 10 seconds.) 
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
     on.] See [Tips for Creating a
-    Workflow](Tips-for-Creating-a-Workflow){rel="nofollow"} for
+    Workflow](Tips-for-Creating-a-Workflow) for
     an explanation of what each output option means.
 
 ## **Use Cases and Example Workflows** <a id='AudioSegmentation-UseCasesandExampleWorkflows'></a>
@@ -173,23 +171,17 @@ your use case.
 
 Example:
 
-  ---------- --------- --------- --------- -------- ----------------
-  gt_start   gt_end    start     end       label    comparison
+| gt_start | gt_end  | start    | end      | label  | comparison     |
+|----------|---------|----------|----------|--------|----------------|
+| 0:00:00  | 0:00:29 | 0:00:00  | 0:00:29  | noise  | true positive  |
+| 0:00:29  | 0:01:05 | 0:00:29  | 0:01:05  | speech | true positive  |
+| 0:01:05  | 0:01:30 | 0:01:05  | 0:01:30  | music  | true positive  |
+| 0:01:30  | 0:15:42 |          |          | speech | false negative |
+|          |         | 0:01:30  | 0:13:11  | speech | false positive |
+|          |         | 0:13:11  | 0:15:33  | music  | false positive |
+|          |         | 0:15:33  | 0:15:42  | speech | false positive |
 
-  0:00:00    0:00:29   0:00:00   0:00:29   noise    true positive
 
-  0:00:29    0:01:05   0:00:29   0:01:05   speech   true positive
-
-  0:01:05    0:01:30   0:01:05   0:01:30   music    true positive
-
-  0:01:30    0:15:42   \         \         speech   false negative
-
-  \          \         0:01:30   0:13:11   speech   false positive
-
-  \          \         0:13:11   0:15:33   music    false positive
-
-  \          \         0:15:33   0:15:42   speech   false positive
-  ---------- --------- --------- --------- -------- ----------------
 
 #### Creating Ground Truth <a id='AudioSegmentation-CreatingGroundTruth'></a>
 
@@ -202,12 +194,12 @@ at 00:45:12.)
 
 Example:
 
-  ---------- ---------- ---------
-  start      end        label
-  00:00:00   00:01:19   silence
-  00:01:19   00:01:38   speech
-  00:01:38   00:02:33   music
-  ---------- ---------- ---------
+| start     | end       | label   |
+|-----------|-----------|---------|
+| 00:00:00  | 00:01:19  | silence |
+| 00:01:19  | 00:01:38  | speech  |
+| 00:01:38  | 00:02:33  | music   |
+
 
 ### **INA Speech Segmenter Precision/Recall (by seconds)** <a id='AudioSegmentation-INASpeechSegmenterPrecision/Recall(byseconds)'></a>
 
@@ -268,7 +260,7 @@ through audio segmentation to identify the segments containing speech so
 that AMP can separate those segments out for the speech-to-text tool,
 saving processing time.
 
-##### ***Success measures *** <a id='AudioSegmentation-Successmeasures'></a>
+##### ***Success measures*** <a id='AudioSegmentation-Successmeasures'></a>
 
 INA Speech Segmenter correctly classifies all speech segments as speech.
 False positives (audio classified as speech that is not speech) are kept
@@ -330,25 +322,24 @@ Start and end are timestamps in seconds. The label may be one of:
 \"speech\", \"music\", \"silence.\" If the label is \"speech,\" a
 gender\" may be specified as either \"male\" or \"female.\"
 
-  ----------------------------- -------------- ---------------- ----------------------------------------------------
-  **Element**                   **Datatype**   **Obligation**   **Definition**
-  media                         object         required         Wrapper for metadata about the source media file.
-  media.filename                string         required         Filename of the source file.
-  media.duration                string         required         The duration of the source file audio.
-  numSpeakers                   integer        optional         Number of speakers (if used for diarization).
-  segments                      array          required         Wrapper for segments of silence, speech, or audio.
-  segments\[\*\]                object         optional         A segment of silence, speech, or audio.
-  segments\[\*\].label          string         required         The type of segment: silence, speech, or audio.
-  segments\[\*\].start          string         required         Start time in seconds.
-  segments\[\*\].end            string         required         End time in seconds.
-  segments\[\*\].gender         string         optional         The classified gender of the speaker.
-  segments\[\*\].speakerLabel   string         optional         Speaker label from speaker diarization.
-  ----------------------------- -------------- ---------------- ----------------------------------------------------
+| **Element**                       | **Datatype**                       | **Obligation** | **Definition**                                                                                                     |
+|----------------------------------|------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------|
+| media                            | object                             | required       | Wrapper for metadata about the source media file.                                                                  |
+| media.filename                   | string                             | required       | Filename of the source file.                                                                                       |
+| media.duration                   | string                             | required       | The duration of the source file audio.                                                                             |
+| numSpeakers                      | integer                            | optional       | Number of speakers (if used for diarization).                                                                      |
+| segments                         | array                              | required       | Wrapper for segments of silence, speech, or audio.                                                                 |
+| segments[*]                      | object                             | optional       | A segment of silence, speech, or audio.                                                                            |
+| segments[*].label                | string                             | required       | The type of segment: silence, speech, or audio.                                                                    |
+| segments[*].start                | string                             | required       | Start time in seconds.                                                                                             |
+| segments[*].end                  | string                             | required       | End time in seconds.                                                                                               |
+| segments[*].gender              | string                             | optional       | The classified gender of the speaker.                                                                              |
+| segments[*].speakerLabel         | string                             | optional       | Speaker label from speaker diarization.                                                                            |
+
 
 ### Sample output <a id='AudioSegmentation-Sampleoutput'></a>
 
-**Sample segmentation output**[[ ][Expand
-source]][]
+**Sample segmentation output**
 
 ``` 
 {
